@@ -14,6 +14,16 @@ abstract final class AppStrings {
   // Isi sementara layar yang belum dibuat
   static const String comingSoon = 'Sebentar lagi ada di sini.';
 
+  // Pembaca
+  static const String readerNext = 'Lanjut';
+  static const String readerBack = 'Kembali';
+  static const String readerClose = 'Tutup cerita';
+  static const String readerToQuiz = 'Main kuis';
+  static const String readerTheEnd = 'Tamat';
+  static const String readerIllustration = 'Gambar cerita';
+  static const String readerLoading = 'Membuka cerita...';
+  static const String backToMap = 'Kembali ke peta';
+
   // Pesan error yang menenangkan, tanpa detail teknis
   static const String errorGeneric = 'Ups, ada yang belum siap. Coba lagi, ya.';
   static const String errorStoryLoad =

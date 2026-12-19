@@ -5,6 +5,8 @@ import '../features/collection/presentation/collection_screen.dart';
 import '../features/library/presentation/library_screen.dart';
 import '../features/map/presentation/map_screen.dart';
 import '../features/profile/presentation/profile_screen.dart';
+import '../features/quiz/presentation/quiz_screen.dart';
+import '../features/reader/presentation/reader_screen.dart';
 import 'home_shell.dart';
 
 /// Rute aplikasi (AGENTS.md bagian 8). Rute cerita ditambah di M2 dan seterusnya.
@@ -36,6 +38,16 @@ final appRouterProvider = Provider<GoRouter>((ref) {
             ),
           ]),
         ],
+      ),
+      GoRoute(
+        path: '/story/:storyId/read',
+        builder: (context, state) =>
+            ReaderScreen(storyId: state.pathParameters['storyId']!),
+      ),
+      GoRoute(
+        path: '/story/:storyId/quiz',
+        builder: (context, state) =>
+            QuizScreen(storyId: state.pathParameters['storyId']!),
       ),
     ],
   );

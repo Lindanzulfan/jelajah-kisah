@@ -8,9 +8,9 @@ Status yang dipakai: `belum`, `dikerjakan`, `selesai`, `terhambat`.
 
 ## Status Sekarang
 
-- **Milestone aktif:** M2
+- **Milestone aktif:** M3
 - **Terakhir diperbarui:** 2026-12-19
-- **Langkah berikutnya:** kerjakan M2 (pembaca dasar). Riverpod 3 dan `material_ui` masih menunggu konfirmasi pemilik proyek.
+- **Langkah berikutnya:** kerjakan M3 (narasi). Riverpod 3, `material_ui`, dan aturan batas 3 akhir masih menunggu keputusan pemilik proyek.
 
 ---
 
@@ -20,7 +20,7 @@ Status yang dipakai: `belum`, `dikerjakan`, `selesai`, `terhambat`.
 |---|---|---|---|---|
 | M0 | Setup: proyek Flutter, package, tema, font Andika, router kosong, Drift, `minSdk = 26` | - | `flutter analyze` dan `flutter test` bersih, aplikasi terbuka di HP | selesai (dicek di emulator Pixel 4 Android 17; HP Android 8 RAM 2 GB dicek di M8) |
 | M1 | Format cerita: domain, parser, validator, cerita uji, `tool/validate_stories.dart` | - | Setiap aturan di `docs/04-format-cerita.md` bagian 5 punya test | selesai |
-| M2 | Pembaca dasar: gambar, teks, Lanjut dan Kembali, cabang, simpan posisi | BCA-05, BCA-08 | Cerita uji bisa dibaca sampai halaman `end` lewat dua cabang berbeda | belum |
+| M2 | Pembaca dasar: gambar, teks, Lanjut dan Kembali, cabang, simpan posisi | BCA-05, BCA-08 | Cerita uji bisa dibaca sampai halaman `end` lewat dua cabang berbeda | selesai (widget test; belum ada cerita di `assets/` untuk dicoba di emulator) |
 | M3 | Narasi: TTS, file audio, sorotan kata, mode Dibacakan dan Baca sendiri, kecepatan dan ukuran huruf | BCA-01, BCA-02, BCA-07 | Selisih sorotan kata ≤ 150 ms di HP acuan | belum |
 | M4 | Interaksi: kamus sentuh, hotspot Rive | BCA-03, BCA-04 | Ketuk kata dan hotspot berjalan tanpa patah-patah | belum |
 | M5 | Kuis, layar hadiah, Koleksi | KUI-01, KUI-02, KUI-03, KOL-01 | Aturan kuis dan kartu terpenuhi | belum |
@@ -45,10 +45,10 @@ Setiap kebutuhan punya minimal satu test yang namanya diawali kode PRD, misalnya
 | BCA-02 | Mode Dibacakan dan Baca sendiri | M3 | | | belum |
 | BCA-03 | Kamus sentuh: arti, gambar, pengucapan | M4 | | | belum |
 | BCA-04 | Hotspot ilustrasi, minimal 3 per cerita | M4 | | | belum |
-| BCA-05 | Cerita bercabang, maksimal 3 akhir | M2 | | | belum |
+| BCA-05 | Cerita bercabang, maksimal 3 akhir | M2 | `reader/domain/reader_navigation.dart`, `reader/presentation/reader_controller.dart`, `choice_panel.dart` | `reader_navigation_test.dart`, `reader_screen_test.dart` | selesai (batas 3 akhir belum divalidasi, lihat Masalah Terbuka) |
 | BCA-06 | Mini-game template urutkan kejadian | M7 | | | belum |
 | BCA-07 | Ukuran huruf 3 tingkat dan kecepatan narasi 0,75x / 1x / 1,25x | M3 | | | belum |
-| BCA-08 | Simpan posisi halaman dan lanjutkan | M2 | | | belum |
+| BCA-08 | Simpan posisi halaman dan lanjutkan | M2 | `reader/data/drift_progress_repository.dart`, `reader_controller.dart` | `drift_progress_repository_test.dart`, `reader_navigation_test.dart`, `reader_screen_test.dart` | selesai |
 | KUI-01 | Kuis 3–5 soal: literal, inferensial, reflektif | M5 | | | belum |
 | KUI-02 | Soal dibacakan otomatis untuk jenjang A dan B | M5 | | | belum |
 | KUI-03 | Tanpa tanda merah, penjelasan, petunjuk halaman, satu kesempatan lagi | M5 | | | belum |
@@ -78,6 +78,8 @@ Kode `PRO-xx` khusus prototipe dan tidak ada di PRD.
 | 2026-12-19 | `flutter pub add` memasang `flutter_riverpod` 3.5 dan `go_router` 18 (versi stable terbaru). Pemilik proyek belum mengonfirmasi Riverpod 3. | API provider di M2 dan seterusnya mengikuti Riverpod 3 | menunggu pemilik proyek |
 | 2026-12-19 | Flutter 3.50 menandai `package:flutter/material.dart` deprecated. Kode memakai package resmi `material_ui`, yang belum ada di daftar `dependencies.instructions.md`. | Tanpa package ini `flutter analyze` tidak bersih | menunggu persetujuan pemilik proyek |
 | 2026-12-19 | Skrip setup `rive_native` gagal di Windows karena path folder pengguna mengandung spasi. Diakali dengan mengunduh library native Rive langsung ke pub cache. | Build Android gagal lagi di komputer lain atau setelah pub cache dibersihkan | terbuka |
+| 2026-12-19 | BCA-05 membatasi maksimal 3 akhir per cerita, tetapi aturan ini tidak ada di `docs/04-format-cerita.md` bagian 5, jadi validator belum mengeceknya. Menambah aturan validasi berarti mengubah spesifikasi format. | Cerita dengan 4 akhir atau lebih tetap lolos validator | menunggu persetujuan pemilik proyek |
+| 2026-12-19 | Posisi baca hanya disimpan jika ada profil aktif. Pemilihan profil baru dibuat di M6, jadi sebelum itu aplikasi tidak menyimpan posisi. | BCA-08 hanya terbukti lewat test sampai M6 selesai | terbuka |
 | 2026-12-19 | `just_audio` (media3) menambah izin `ACCESS_NETWORK_STATE` di manifest gabungan. Izin `INTERNET` hanya ada di manifest debug dan profile. | Tidak melanggar D-002, tetapi bisa dihapus lewat `tools:node="remove"` jika diinginkan | terbuka |
 
 ---
@@ -85,6 +87,13 @@ Kode `PRO-xx` khusus prototipe dan tidak ada di PRD.
 ## Log Sesi
 
 Entri terbaru di paling atas. Simpan 15 entri terakhir. Ringkas entri yang lebih lama menjadi satu baris di bagian bawah.
+
+### [2026-12-19] M2: pembaca dasar
+- Dikerjakan: `StoryRepository` + `AssetStoryRepository` (parse dan validasi di `Isolate.run`), `ProgressRepository` + `DriftProgressRepository`, navigasi murni `reader_navigation.dart` (next, cabang, kembali, pulihkan jalur), `ReaderController` (AsyncNotifier family), `ReaderScreen` (potret: ilustrasi atas; lanskap: ilustrasi kiri 60%), `ChoicePanel`, `ReaderNavBar`, `StoryIllustration` dengan ilustrasi pengganti, `ErrorView`, precache gambar halaman berikutnya. Rute `/story/:storyId/read` dan `/story/:storyId/quiz` (kuis masih kosong, M5). `activeProfileIdProvider` sementara bernilai null sampai M6.
+- Kode PRD yang terpenuhi: BCA-05, BCA-08.
+- Hasil perintah: flutter analyze (No issues found), flutter test (89 lulus), validate_stories (0 cerita, 0 error).
+- Belum selesai / masalah: mini-game setelah `afterPage` (M7), narasi (M3). Pembaca belum bisa dicoba di emulator karena `assets/stories/` belum berisi cerita. `story_validator.dart` 315 baris, sedikit di atas batas 300.
+- Langkah berikutnya: M3.
 
 ### [2026-12-19] M0: cek di emulator
 - Dikerjakan: APK debug dipasang di emulator Pixel 4 (Android 17). Layar profil tampil, tombol Mulai membuka Peta, ketiga tab bisa dibuka, dan tampilan lanskap tidak terpotong. Bug yang ditemukan: label tombol tidak memakai Andika, karena `textStyle` tombol menggantikan font bawaan tema. Bug diperbaiki di `app_theme.dart`, dan test di `app_test.dart` sekarang memeriksa font serta tinggi tombol minimal 64 dp. Test ini gagal sebelum perbaikan dan lulus sesudahnya.
