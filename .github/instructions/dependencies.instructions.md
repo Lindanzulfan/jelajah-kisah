@@ -6,7 +6,7 @@ applyTo: 'pubspec.yaml'
 # Dependensi dan Aset
 
 ## Package yang diizinkan
-- `dependencies`: `flutter_riverpod`, `go_router`, `drift`, `drift_flutter`, `just_audio`, `audio_session`, `flutter_tts`, `rive`, `flame`, `uuid`
+- `dependencies`: `flutter_riverpod`, `go_router`, `drift`, `drift_flutter`, `just_audio`, `audio_session`, `flutter_tts`, `rive`, `flame`, `uuid`, `material_ui` (D-011)
 - `dev_dependencies`: `flutter_test`, `integration_test`, `flutter_lints`, `drift_dev`, `build_runner`
 
 Tambahkan dengan `flutter pub add <nama>` atau `flutter pub add dev:<nama>`. Jangan menulis nomor versi secara manual.

@@ -10,7 +10,7 @@ Status yang dipakai: `belum`, `dikerjakan`, `selesai`, `terhambat`.
 
 - **Milestone aktif:** M3 (tinggal cek selisih sorotan di HP), lalu M4
 - **Terakhir diperbarui:** 2026-12-20
-- **Langkah berikutnya:** cek selisih sorotan kata dengan audio rekaman di HP acuan, lalu kerjakan M4 (kamus sentuh dan hotspot). Riverpod 3 dan `material_ui` masih menunggu keputusan pemilik proyek.
+- **Langkah berikutnya:** cek selisih sorotan kata dengan audio rekaman di HP acuan, lalu kerjakan M4 (kamus sentuh dan hotspot).
 
 ---
 
@@ -75,8 +75,8 @@ Kode `PRO-xx` khusus prototipe dan tidak ada di PRD.
 
 | Tanggal | Masalah | Dampak | Status |
 |---|---|---|---|
-| 2026-12-19 | `flutter pub add` memasang `flutter_riverpod` 3.5 dan `go_router` 18 (versi stable terbaru). Pemilik proyek belum mengonfirmasi Riverpod 3. | API provider di M2 dan seterusnya mengikuti Riverpod 3 | menunggu pemilik proyek |
-| 2026-12-19 | Flutter 3.50 menandai `package:flutter/material.dart` deprecated. Kode memakai package resmi `material_ui`, yang belum ada di daftar `dependencies.instructions.md`. | Tanpa package ini `flutter analyze` tidak bersih | menunggu persetujuan pemilik proyek |
+| 2026-12-19 | `flutter pub add` memasang `flutter_riverpod` 3.5 dan `go_router` 18 (versi stable terbaru). Pemilik proyek belum mengonfirmasi Riverpod 3. | API provider di M2 dan seterusnya mengikuti Riverpod 3 | selesai 2026-12-20: disetujui (D-010) |
+| 2026-12-19 | Flutter 3.50 menandai `package:flutter/material.dart` deprecated. Kode memakai package resmi `material_ui`, yang belum ada di daftar `dependencies.instructions.md`. | Tanpa package ini `flutter analyze` tidak bersih | selesai 2026-12-20: disetujui (D-011) |
 | 2026-12-19 | Skrip setup `rive_native` gagal di Windows karena path folder pengguna mengandung spasi. Diakali dengan mengunduh library native Rive langsung ke pub cache. | Build Android gagal lagi di komputer lain atau setelah pub cache dibersihkan | terbuka |
 | 2026-12-19 | BCA-05 membatasi maksimal 3 akhir per cerita, tetapi aturan ini tidak ada di `docs/04-format-cerita.md` bagian 5, jadi validator belum mengeceknya. Menambah aturan validasi berarti mengubah spesifikasi format. | Cerita dengan 4 akhir atau lebih tetap lolos validator | selesai 2026-12-20: aturan 14 ditambahkan (D-009) |
 | 2026-12-20 | `AudioFileNarration` (`just_audio` + `Ticker`) belum punya test otomatis dan belum dicoba, karena belum ada file audio rekaman. Logika sorotannya (`wordIndexAt`) sudah ditest. | Selisih ≤ 150 ms belum terbukti | terbuka |
@@ -89,6 +89,10 @@ Kode `PRO-xx` khusus prototipe dan tidak ada di PRD.
 ## Log Sesi
 
 Entri terbaru di paling atas. Simpan 15 entri terakhir. Ringkas entri yang lebih lama menjadi satu baris di bagian bawah.
+
+### [2026-12-20] Keputusan: Riverpod 3 dan material_ui
+- Dikerjakan: pemilik proyek menyetujui Riverpod 3 (D-010) dan `material_ui` (D-011). `docs/DECISIONS.md`, `AGENTS.md` bagian 5, dan `dependencies.instructions.md` diperbarui. Kode tidak berubah.
+- Langkah berikutnya: M4.
 
 ### [2026-12-20] Format cerita: aturan 14 (maksimal 3 akhir)
 - Dikerjakan: pemilik proyek menyetujui aturan batas 3 akhir per cerita (D-009). Aturan 14 ditambahkan di `docs/04-format-cerita.md` bagian 5, `story-data.instructions.md`, dan `story_validator.dart` (`kMaxEndings = 3`). Pemeriksaan `index.json` dipindah ke `catalog_validator.dart`, jadi `story_validator.dart` turun dari 315 ke 296 baris. Fixture cerita uji tidak berubah (2 akhir).

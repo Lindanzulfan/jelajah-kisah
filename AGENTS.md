@@ -78,7 +78,8 @@ Jika sebuah tugas butuh salah satu hal di atas, berhenti dan tanyakan.
 | Kebutuhan | Pilihan |
 |---|---|
 | Framework | Flutter stable terbaru, Dart null safety |
-| State | `flutter_riverpod`, tanpa code generation |
+| Widget Material | `material_ui`, bukan `package:flutter/material.dart` (D-011) |
+| State | `flutter_riverpod` 3.x, tanpa code generation (D-010) |
 | Navigasi | `go_router` |
 | Database lokal | `drift`, `drift_flutter` (dev: `drift_dev`, `build_runner`) |
 | Narasi | `just_audio` + `audio_session` untuk file audio, `flutter_tts` jika halaman tanpa audio |
