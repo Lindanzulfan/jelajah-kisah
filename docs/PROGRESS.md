@@ -10,7 +10,7 @@ Status yang dipakai: `belum`, `dikerjakan`, `selesai`, `terhambat`.
 
 - **Milestone aktif:** M3 (tinggal cek selisih sorotan di HP), lalu M4
 - **Terakhir diperbarui:** 2026-12-20
-- **Langkah berikutnya:** cek selisih sorotan kata dengan audio rekaman di HP acuan, lalu kerjakan M4 (kamus sentuh dan hotspot). Riverpod 3, `material_ui`, dan aturan batas 3 akhir masih menunggu keputusan pemilik proyek.
+- **Langkah berikutnya:** cek selisih sorotan kata dengan audio rekaman di HP acuan, lalu kerjakan M4 (kamus sentuh dan hotspot). Riverpod 3 dan `material_ui` masih menunggu keputusan pemilik proyek.
 
 ---
 
@@ -45,7 +45,7 @@ Setiap kebutuhan punya minimal satu test yang namanya diawali kode PRD, misalnya
 | BCA-02 | Mode Dibacakan dan Baca sendiri | M3 | `reader/domain/reader_settings.dart`, `narration_controller.dart`, `reader_settings_sheet.dart` | `reader_narration_test.dart`, `word_index_test.dart` | selesai |
 | BCA-03 | Kamus sentuh: arti, gambar, pengucapan | M4 | | | belum |
 | BCA-04 | Hotspot ilustrasi, minimal 3 per cerita | M4 | | | belum |
-| BCA-05 | Cerita bercabang, maksimal 3 akhir | M2 | `reader/domain/reader_navigation.dart`, `reader/presentation/reader_controller.dart`, `choice_panel.dart` | `reader_navigation_test.dart`, `reader_screen_test.dart` | selesai (batas 3 akhir belum divalidasi, lihat Masalah Terbuka) |
+| BCA-05 | Cerita bercabang, maksimal 3 akhir | M2 | `reader/domain/reader_navigation.dart`, `reader/presentation/reader_controller.dart`, `choice_panel.dart`, `story_validator.dart` (aturan 14) | `reader_navigation_test.dart`, `reader_screen_test.dart`, `story_validator_test.dart` | selesai |
 | BCA-06 | Mini-game template urutkan kejadian | M7 | | | belum |
 | BCA-07 | Ukuran huruf 3 tingkat dan kecepatan narasi 0,75x / 1x / 1,25x | M3 | `reader/data/narration/narration_speed.dart`, `reader_settings_controller.dart`, `reader_settings_sheet.dart` | `word_index_test.dart`, `tts_narration_test.dart`, `reader_narration_test.dart` | selesai |
 | BCA-08 | Simpan posisi halaman dan lanjutkan | M2 | `reader/data/drift_progress_repository.dart`, `reader_controller.dart` | `drift_progress_repository_test.dart`, `reader_navigation_test.dart`, `reader_screen_test.dart` | selesai |
@@ -78,7 +78,7 @@ Kode `PRO-xx` khusus prototipe dan tidak ada di PRD.
 | 2026-12-19 | `flutter pub add` memasang `flutter_riverpod` 3.5 dan `go_router` 18 (versi stable terbaru). Pemilik proyek belum mengonfirmasi Riverpod 3. | API provider di M2 dan seterusnya mengikuti Riverpod 3 | menunggu pemilik proyek |
 | 2026-12-19 | Flutter 3.50 menandai `package:flutter/material.dart` deprecated. Kode memakai package resmi `material_ui`, yang belum ada di daftar `dependencies.instructions.md`. | Tanpa package ini `flutter analyze` tidak bersih | menunggu persetujuan pemilik proyek |
 | 2026-12-19 | Skrip setup `rive_native` gagal di Windows karena path folder pengguna mengandung spasi. Diakali dengan mengunduh library native Rive langsung ke pub cache. | Build Android gagal lagi di komputer lain atau setelah pub cache dibersihkan | terbuka |
-| 2026-12-19 | BCA-05 membatasi maksimal 3 akhir per cerita, tetapi aturan ini tidak ada di `docs/04-format-cerita.md` bagian 5, jadi validator belum mengeceknya. Menambah aturan validasi berarti mengubah spesifikasi format. | Cerita dengan 4 akhir atau lebih tetap lolos validator | menunggu persetujuan pemilik proyek |
+| 2026-12-19 | BCA-05 membatasi maksimal 3 akhir per cerita, tetapi aturan ini tidak ada di `docs/04-format-cerita.md` bagian 5, jadi validator belum mengeceknya. Menambah aturan validasi berarti mengubah spesifikasi format. | Cerita dengan 4 akhir atau lebih tetap lolos validator | selesai 2026-12-20: aturan 14 ditambahkan (D-009) |
 | 2026-12-20 | `AudioFileNarration` (`just_audio` + `Ticker`) belum punya test otomatis dan belum dicoba, karena belum ada file audio rekaman. Logika sorotannya (`wordIndexAt`) sudah ditest. | Selisih ≤ 150 ms belum terbukti | terbuka |
 | 2026-12-20 | Ukuran huruf dan kecepatan narasi disimpan di memori saja. Penyimpanan ke kolom `fontScale` dan `narrationSpeed` di tabel profiles menunggu profil di M6. | Pengaturan kembali ke bawaan saat aplikasi dibuka ulang | terbuka |
 | 2026-12-19 | Posisi baca hanya disimpan jika ada profil aktif. Pemilihan profil baru dibuat di M6, jadi sebelum itu aplikasi tidak menyimpan posisi. | BCA-08 hanya terbukti lewat test sampai M6 selesai | terbuka |
@@ -89,6 +89,12 @@ Kode `PRO-xx` khusus prototipe dan tidak ada di PRD.
 ## Log Sesi
 
 Entri terbaru di paling atas. Simpan 15 entri terakhir. Ringkas entri yang lebih lama menjadi satu baris di bagian bawah.
+
+### [2026-12-20] Format cerita: aturan 14 (maksimal 3 akhir)
+- Dikerjakan: pemilik proyek menyetujui aturan batas 3 akhir per cerita (D-009). Aturan 14 ditambahkan di `docs/04-format-cerita.md` bagian 5, `story-data.instructions.md`, dan `story_validator.dart` (`kMaxEndings = 3`). Pemeriksaan `index.json` dipindah ke `catalog_validator.dart`, jadi `story_validator.dart` turun dari 315 ke 296 baris. Fixture cerita uji tidak berubah (2 akhir).
+- Kode PRD yang terpenuhi: BCA-05 (batas akhir).
+- Hasil perintah: flutter analyze (No issues found), flutter test (116 lulus; test aturan 14 terbukti gagal saat batas diubah ke 4), validate_stories (0 error).
+- Langkah berikutnya: M4.
 
 ### [2026-12-20] M3: narasi dan sorotan kata
 - Dikerjakan: `NarrationService` dengan `TtsNarration` (`id-ID`, dibacakan per kalimat supaya progres tidak berhenti setelah tanda titik, jeda mengulang kalimat), `AudioFileNarration` (`just_audio` + `audio_session`, `Ticker` untuk posisi per frame), `PageNarration` (memilih audio atau TTS per halaman, D-004), `narration_speed.dart`. Fungsi murni `wordIndexAt` (binary search), pemetaan offset TTS ke kata, `speakableWord`. `NarrationController`: putar otomatis di mode Dibacakan, tanpa pindah halaman otomatis, jeda/lanjut/ulangi, pertanyaan dan pilihan cabang ikut dibacakan, narasi gagal membuat halaman pindah ke Baca sendiri, cek suara `id-ID`. `HighlightedText` (`ValueListenableBuilder` + `RepaintBoundary`, sorotan latar + garis bawah, ketuk kata di mode Baca sendiri). `ReaderSettingsSheet` untuk mode, ukuran huruf, dan kecepatan. `FakeNarrationService` di `test/fakes/`.

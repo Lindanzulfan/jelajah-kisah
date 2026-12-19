@@ -13,6 +13,7 @@ applyTo: 'assets/stories/**,lib/features/story/**,tool/**,test/fixtures/**'
 - Halaman dengan `audio` wajib punya `s` dan `e` di setiap kata, urut naik dan tidak tumpang tindih.
 - Koordinat hotspot dan pin peta berupa pecahan 0–1.
 - `quiz.json` berisi 3–5 soal. Soal `reflective` tidak punya `answer`.
+- Cerita punya paling banyak 3 halaman `end` (BCA-05).
 - Setiap subfolder cerita didaftarkan di `pubspec.yaml`.
 
 ## Kode

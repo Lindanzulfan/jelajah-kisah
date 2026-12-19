@@ -7,7 +7,7 @@ import 'package:jelajah_kisah/features/story/domain/catalog.dart';
 
 import '../story_fixture.dart';
 
-// Satu group per aturan di docs/04-format-cerita.md bagian 5.
+// Satu group per aturan di docs/04-format-cerita.md bagian 5 (aturan 1–14).
 // Aturan 11 dan 12 ada di story_asset_rules_test.dart dan validate_stories_test.dart.
 void main() {
   test('M1: fixture cerita uji lolos semua aturan', () {
@@ -286,6 +286,52 @@ void main() {
     test('reflective tidak boleh punya answer', () {
       final issues = validateFixture(editQuiz: (q) => question(q, 2)['answer'] = 0);
       expect(ofRule(issues, 13).single.path, 'questions[2].answer');
+    });
+  });
+
+  group('BCA-05 aturan 14: paling banyak 3 akhir per cerita', () {
+    // Menambah cabang ketiga di p03 yang langsung berakhir.
+    void addEnding(Map<String, dynamic> s, String id) {
+      (s['pages'] as Map)[id] = {
+        'image': 'img/p04a.webp',
+        'words': [{'t': 'Tamat.'}],
+        'end': true,
+      };
+      ((page(s, 'p03')['choice'] as Map)['options'] as List)
+          .add({'label': 'Pilihan $id', 'next': id});
+    }
+
+    test('BCA-05: 2 dan 3 akhir lolos', () {
+      expect(ofRule(validateFixture(), 14), isEmpty);
+      expect(ofRule(validateFixture(editStory: (s) => addEnding(s, 'p04c')), 14),
+          isEmpty);
+    });
+
+    test('BCA-05: 4 akhir ditolak dan semua halaman end disebut', () {
+      final issues = validateFixture(editStory: (s) {
+        addEnding(s, 'p04c');
+        // Akhir keempat lewat p04b, yang tadinya lanjut ke p05b.
+        page(s, 'p04b')
+          ..remove('next')
+          ..['choice'] = {
+            'prompt': 'Lalu?',
+            'options': [
+              {'label': 'Ke seberang', 'next': 'p05b'},
+              {'label': 'Pulang', 'next': 'p05c'},
+            ],
+          };
+        (s['pages'] as Map)['p05c'] = {
+          'image': 'img/p05b.webp',
+          'words': [{'t': 'Pulang.'}],
+          'end': true,
+        };
+      });
+      final issue = ofRule(issues, 14).single;
+      expect(issue.path, 'pages');
+      expect(issue.message, contains('ada 4'));
+      expect(issue.message, contains('p05c'));
+      expect(issues.where((i) => i.rule != 14), isEmpty,
+          reason: 'cerita ini hanya melanggar aturan 14');
     });
   });
 

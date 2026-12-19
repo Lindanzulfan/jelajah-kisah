@@ -12,7 +12,7 @@ import 'story_parser.dart';
 import 'story_validator.dart';
 
 /// Membaca cerita dari aset yang dibundel (D-002). Parsing dan validasi
-/// (aturan 1–10 dan 13) berjalan di isolate terpisah supaya UI tidak patah.
+/// (aturan 1–10, 13, dan 14) berjalan di isolate terpisah supaya UI tidak patah.
 class AssetStoryRepository implements StoryRepository {
   AssetStoryRepository({
     AssetBundle? bundle,

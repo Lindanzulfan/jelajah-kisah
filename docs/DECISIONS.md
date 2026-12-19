@@ -21,6 +21,7 @@ File ini mencatat keputusan pemilik proyek. Isinya mengalahkan dokumen lain jika
 | D-006 | Kuis tanpa tanda silang merah dan tanpa kata "Salah". Jawaban keliru diberi penjelasan dan satu kesempatan lagi. | Anak tidak merasa dihukum. | Perencanaan awal | PRD KUI-03 |
 | D-007 | Mode Anak tidak punya streak, papan peringkat, pembelian dalam aplikasi, iklan, atau SDK analitik. | Keamanan anak dan aturan Google Play Families. | Perencanaan awal | PRD KOL-03, bagian 7 |
 | D-008 | Android 8.0 (API 26) ke atas, HP dan tablet. iOS belum. | Perangkat sekolah di Indonesia mayoritas Android. | Perencanaan awal | |
+| D-009 | Validator cerita menolak cerita yang punya lebih dari 3 halaman `end` (aturan 14 di `docs/04-format-cerita.md`). | Menegakkan batas maksimal 3 akhir per cerita di PRD BCA-05. | 2026-12-20 | Disetujui pemilik proyek |
 
 ---
 

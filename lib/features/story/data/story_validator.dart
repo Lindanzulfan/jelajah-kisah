@@ -1,5 +1,5 @@
 // Validator cerita. Dart murni.
-// Aturan 1–10 dan 13 dari docs/04-format-cerita.md bagian 5 ada di sini.
+// Aturan 1–10, 13, dan 14 dari docs/04-format-cerita.md bagian 5 ada di sini.
 // Aturan 11 dan 12 butuh akses file: daftar file dan folder disusun oleh
 // story_asset_rules.dart, lalu dicek oleh tool/validate_stories.dart.
 
@@ -7,8 +7,14 @@ import '../domain/catalog.dart';
 import '../domain/quiz.dart';
 import '../domain/story.dart';
 import '../domain/story_issue.dart';
+import 'catalog_validator.dart';
+
+export 'catalog_validator.dart' show validateCatalog;
 
 const int kSchemaVersion = 1;
+
+/// Aturan 14: maksimal 3 akhir per cerita (PRD BCA-05).
+const int kMaxEndings = 3;
 
 /// Aturan 1: `schemaVersion` dikenal aplikasi.
 StoryIssue? checkSchemaVersion(int version, String storyId, String file) {
@@ -22,41 +28,7 @@ StoryIssue? checkSchemaVersion(int version, String storyId, String file) {
   );
 }
 
-bool _inUnit(double v) => v >= 0 && v <= 1;
-
-/// Pemeriksaan index.json: id unik, provinsi ada, pin peta 0–1,
-/// folder cerita bernama sama dengan id.
-List<StoryIssue> validateCatalog(Catalog catalog) {
-  final issues = <StoryIssue>[];
-  void add(String path, String message) => issues.add(
-      StoryIssue(storyId: '', file: 'index.json', path: path, message: message));
-
-  final provinceIds = <String>{};
-  for (var i = 0; i < catalog.provinces.length; i++) {
-    final p = catalog.provinces[i];
-    if (!provinceIds.add(p.id)) add('provinces[$i].id', '"${p.id}" ganda');
-    if (!_inUnit(p.mapX) || !_inUnit(p.mapY)) {
-      add('provinces[$i]', 'mapX dan mapY harus di rentang 0–1');
-    }
-  }
-  final storyIds = <String>{};
-  for (var i = 0; i < catalog.stories.length; i++) {
-    final s = catalog.stories[i];
-    if (!storyIds.add(s.id)) add('stories[$i].id', '"${s.id}" ganda');
-    if (!RegExp(r'^[a-z0-9]+(-[a-z0-9]+)*$').hasMatch(s.id)) {
-      add('stories[$i].id', '"${s.id}" harus huruf kecil dan tanda hubung');
-    }
-    if (s.path != 'stories/${s.id}') {
-      add('stories[$i].path', 'harus "stories/${s.id}" (nama folder = id)');
-    }
-    if (!provinceIds.contains(s.provinceId)) {
-      add('stories[$i].province', '"${s.provinceId}" tidak ada di provinces');
-    }
-  }
-  return issues;
-}
-
-/// Aturan 2–10 dan 13 untuk satu cerita.
+/// Aturan 2–10, 13, dan 14 untuk satu cerita.
 List<StoryIssue> validateStory(
   Story story, {
   required CatalogStory entry,
@@ -71,6 +43,7 @@ List<StoryIssue> validateStory(
   v.dictionaryKeys(story); // aturan 9
   v.miniGames(story); // aturan 10
   v.quiz(story, quiz); // aturan 13
+  v.endingCount(story); // aturan 14
   return v.issues;
 }
 
@@ -216,7 +189,7 @@ class _Validator {
       for (var i = 0; i < page.hotspots.length; i++) {
         final h = page.hotspots[i];
         final path = 'pages.${page.id}.hotspots[$i]';
-        if (![h.x, h.y, h.w, h.h].every(_inUnit) || h.w <= 0 || h.h <= 0) {
+        if (![h.x, h.y, h.w, h.h].every(inUnitRange) || h.w <= 0 || h.h <= 0) {
           _add(8, path, 'x, y, w, h harus di rentang 0–1 dan w, h lebih dari 0');
         }
         if (h.x + h.w > 1) _add(8, path, 'x + w melebihi 1');
@@ -267,6 +240,14 @@ class _Validator {
         _add(10, '$path.params.correctOrder',
             'harus berisi semua id di items tepat satu kali');
       }
+    }
+  }
+
+  void endingCount(Story story) {
+    final ends = [for (final p in story.pages.values) if (p.isEnd) p.id];
+    if (ends.length > kMaxEndings) {
+      _add(14, 'pages',
+          'paling banyak $kMaxEndings halaman end, ada ${ends.length} (${ends.join(', ')})');
     }
   }
 
