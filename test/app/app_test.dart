@@ -2,14 +2,21 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:jelajah_kisah/app/app.dart';
 import 'package:jelajah_kisah/core/strings/app_strings.dart';
+import 'package:jelajah_kisah/features/story/data/asset_story_repository.dart';
+import 'package:jelajah_kisah/features/story/data/story_providers.dart';
 import 'package:material_ui/material_ui.dart';
+
+import '../fakes/fixture_asset_bundle.dart';
 
 void main() {
   Future<void> pumpApp(WidgetTester tester, Size size) async {
     tester.view.physicalSize = size;
     tester.view.devicePixelRatio = 1.0;
     addTearDown(tester.view.reset);
-    await tester.pumpWidget(const ProviderScope(child: JelajahKisahApp()));
+    await tester.pumpWidget(ProviderScope(overrides: [
+      storyRepositoryProvider.overrideWithValue(AssetStoryRepository(
+          bundle: FixtureAssetBundle(), useIsolate: false)),
+    ], child: const JelajahKisahApp()));
     await tester.pumpAndSettle();
   }
 

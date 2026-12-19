@@ -8,9 +8,9 @@ Status yang dipakai: `belum`, `dikerjakan`, `selesai`, `terhambat`.
 
 ## Status Sekarang
 
-- **Milestone aktif:** M5 (M3 dan M4 tinggal dicek di HP dengan audio dan file Rive sungguhan)
+- **Milestone aktif:** M6 (M3 dan M4 tinggal dicek di HP dengan audio dan file Rive sungguhan)
 - **Terakhir diperbarui:** 2026-12-20
-- **Langkah berikutnya:** kerjakan M5 (kuis, hadiah, Koleksi).
+- **Langkah berikutnya:** kerjakan M6 (profil lokal, peta, layar provinsi, detail cerita, Rak Buku). Setelah M6, posisi baca, jawaban kuis, dan kartu tersimpan di aplikasi.
 
 ---
 
@@ -23,7 +23,7 @@ Status yang dipakai: `belum`, `dikerjakan`, `selesai`, `terhambat`.
 | M2 | Pembaca dasar: gambar, teks, Lanjut dan Kembali, cabang, simpan posisi | BCA-05, BCA-08 | Cerita uji bisa dibaca sampai halaman `end` lewat dua cabang berbeda | selesai (widget test; belum ada cerita di `assets/` untuk dicoba di emulator) |
 | M3 | Narasi: TTS, file audio, sorotan kata, mode Dibacakan dan Baca sendiri, kecepatan dan ukuran huruf | BCA-01, BCA-02, BCA-07 | Selisih sorotan kata ≤ 150 ms di HP acuan | dikerjakan (fitur dan test selesai; selisih ≤ 150 ms perlu dicek di HP acuan dengan audio rekaman) |
 | M4 | Interaksi: kamus sentuh, hotspot Rive | BCA-03, BCA-04 | Ketuk kata dan hotspot berjalan tanpa patah-patah | dikerjakan (fitur dan test selesai; kelancaran dan animasi Rive sungguhan perlu dicek di HP dengan file .riv) |
-| M5 | Kuis, layar hadiah, Koleksi | KUI-01, KUI-02, KUI-03, KOL-01 | Aturan kuis dan kartu terpenuhi | belum |
+| M5 | Kuis, layar hadiah, Koleksi | KUI-01, KUI-02, KUI-03, KOL-01 | Aturan kuis dan kartu terpenuhi | selesai (penyimpanan kartu di aplikasi menunggu profil di M6) |
 | M6 | Profil lokal, Peta, layar provinsi, detail cerita, Rak Buku | BRD-01, BRD-03, BRD-05, PRO-01, PRO-02 | Alur dari buka aplikasi sampai membaca berjalan tanpa jalan pintas debug | belum |
 | M7 | Mini-game urutkan kejadian | BCA-06 | Mini-game muncul setelah `afterPage` dan cerita berlanjut | belum |
 | M8 | Rapikan: tata letak tablet, performa, integration test, 3 cerita asli | PRD bagian 5.1 dan 7 | Kriteria selesai prototipe di PRD bagian 5.1 terpenuhi, `core_flow_test` lulus | belum |
@@ -49,10 +49,10 @@ Setiap kebutuhan punya minimal satu test yang namanya diawali kode PRD, misalnya
 | BCA-06 | Mini-game template urutkan kejadian | M7 | | | belum |
 | BCA-07 | Ukuran huruf 3 tingkat dan kecepatan narasi 0,75x / 1x / 1,25x | M3 | `reader/data/narration/narration_speed.dart`, `reader_settings_controller.dart`, `reader_settings_sheet.dart` | `word_index_test.dart`, `tts_narration_test.dart`, `reader_narration_test.dart` | selesai |
 | BCA-08 | Simpan posisi halaman dan lanjutkan | M2 | `reader/data/drift_progress_repository.dart`, `reader_controller.dart` | `drift_progress_repository_test.dart`, `reader_navigation_test.dart`, `reader_screen_test.dart` | selesai |
-| KUI-01 | Kuis 3–5 soal: literal, inferensial, reflektif | M5 | | | belum |
-| KUI-02 | Soal dibacakan otomatis untuk jenjang A dan B | M5 | | | belum |
-| KUI-03 | Tanpa tanda merah, penjelasan, petunjuk halaman, satu kesempatan lagi | M5 | | | belum |
-| KOL-01 | Satu kartu tokoh per cerita, tidak bertambah saat cerita diulang | M5 | | | belum |
+| KUI-01 | Kuis 3–5 soal: literal, inferensial, reflektif | M5 | `quiz/domain/quiz_rules.dart`, `quiz/presentation/quiz_controller.dart`, `quiz_screen.dart` | `quiz_rules_test.dart`, `quiz_flow_test.dart` | selesai |
+| KUI-02 | Soal dibacakan otomatis untuk jenjang A dan B | M5 | `quiz_controller.dart` (`autoRead`), `narration_providers.dart` (`speechProvider`) | `quiz_flow_test.dart` | selesai |
+| KUI-03 | Tanpa tanda merah, penjelasan, petunjuk halaman, satu kesempatan lagi | M5 | `quiz_rules.dart`, `quiz_feedback.dart`, `quiz_option_button.dart`, `hint_page_sheet.dart`, `quiz/data/drift_quiz_attempt_repository.dart` | `quiz_rules_test.dart`, `quiz_and_card_repository_test.dart`, `quiz_flow_test.dart` | selesai |
+| KOL-01 | Satu kartu tokoh per cerita, tidak bertambah saat cerita diulang | M5 | `collection/data/card_repository.dart`, `collection/presentation/collection_providers.dart`, `reward_screen.dart`, `collection_screen.dart` | `quiz_and_card_repository_test.dart`, `quiz_flow_test.dart` | selesai |
 | PRO-01 | Profil lokal: nama panggilan, avatar, kelas, maksimal 6 profil | M6 | | | belum |
 | PRO-02 | Jenjang awal dari kelas: TK → A, kelas 1–3 → B, kelas 4–6 → C | M6 | | | belum |
 
@@ -79,6 +79,8 @@ Kode `PRO-xx` khusus prototipe dan tidak ada di PRD.
 | 2026-12-19 | Flutter 3.50 menandai `package:flutter/material.dart` deprecated. Kode memakai package resmi `material_ui`, yang belum ada di daftar `dependencies.instructions.md`. | Tanpa package ini `flutter analyze` tidak bersih | selesai 2026-12-20: disetujui (D-011) |
 | 2026-12-19 | Skrip setup `rive_native` gagal di Windows karena path folder pengguna mengandung spasi. Diakali dengan mengunduh library native Rive langsung ke pub cache. | Build Android gagal lagi di komputer lain atau setelah pub cache dibersihkan | terbuka |
 | 2026-12-19 | BCA-05 membatasi maksimal 3 akhir per cerita, tetapi aturan ini tidak ada di `docs/04-format-cerita.md` bagian 5, jadi validator belum mengeceknya. Menambah aturan validasi berarti mengubah spesifikasi format. | Cerita dengan 4 akhir atau lebih tetap lolos validator | selesai 2026-12-20: aturan 14 ditambahkan (D-009) |
+| 2026-12-20 | Di emulator, beberapa kali ketukan berbasis koordinat lewat `adb` membuat aplikasi pindah ke layar lain (Peta, hadiah) di tengah kuis. Kejadian ini tidak muncul lagi saat diulang dengan log navigasi menyala dan ketukan tepat di tombol; seluruh alur kuis sampai Koleksi berjalan benar. Penyebab belum ditemukan, kemungkinan ketukan mendarat di layar yang sudah berganti. | Bisa jadi bug navigasi yang belum terbukti | perlu dicek pemilik proyek di HP |
+| 2026-12-20 | Tanpa profil aktif (sampai M6), jawaban kuis, tanda selesai, dan kartu tidak disimpan. Layar hadiah tetap menampilkan kartu, tetapi Koleksi kosong. | KOL-01 hanya terbukti lewat test sampai M6 | terbuka |
 | 2026-12-20 | BCA-04 meminta minimal 3 hotspot per cerita, tetapi aturan ini tidak ada di `docs/04-format-cerita.md`. Menambahnya berarti mengubah spesifikasi format, dan fixture `cerita-uji` (1 hotspot) juga harus diubah. | Cerita dengan kurang dari 3 hotspot tetap lolos validator | selesai 2026-12-20: aturan 15 ditambahkan (D-012) |
 | 2026-12-20 | `RiveHotspotAnimation` belum dicoba dengan file `.riv` sungguhan, karena belum ada file animasi. Test memakai animasi palsu, karena Rive butuh library native. File `.riv` yang tidak ada sudah dicoba di emulator dan tidak membuat crash. | Pemicu trigger Rive belum terbukti | terbuka |
 | 2026-12-20 | `AudioFileNarration` (`just_audio` + `Ticker`) belum punya test otomatis dan belum dicoba, karena belum ada file audio rekaman. Logika sorotannya (`wordIndexAt`) sudah ditest. | Selisih ≤ 150 ms belum terbukti | terbuka |
@@ -91,6 +93,13 @@ Kode `PRO-xx` khusus prototipe dan tidak ada di PRD.
 ## Log Sesi
 
 Entri terbaru di paling atas. Simpan 15 entri terakhir. Ringkas entri yang lebih lama menjadi satu baris di bagian bawah.
+
+### [2026-12-20] M5: kuis, hadiah, Koleksi
+- Dikerjakan: `quiz_rules.dart` (fungsi murni `evaluateAnswer`, `isCorrectFor`, `QuizSession`): jawaban tepat, keliru pertama (penjelasan + tombol halaman petunjuk + satu kesempatan lagi, pilihan yang dicoba ditandai netral), keliru kedua (jawaban tepat ditunjukkan dengan nada menyemangati), reflektif (terima kasih). `QuizController`: soal dan pilihan dibacakan otomatis untuk jenjang A dan B, tombol speaker untuk semua jenjang, umpan balik dibacakan, setiap percobaan disimpan di `quiz_attempts`, cerita ditandai selesai setelah soal terakhir. `RewardScreen`: kartu tokoh hanya jika `completedAt` ada, "Kartu ini sudah ada di koleksimu" saat cerita diulang, tombol Lihat koleksi, Baca lagi (mulai dari awal), Kembali ke peta. `CollectionScreen`: kartu yang didapat, siluet untuk yang belum, cerita tetap bisa dibuka. `CardRepository` dan `QuizAttemptRepository` dengan Drift.
+- Kode PRD yang terpenuhi: KUI-01, KUI-02, KUI-03, KOL-01.
+- Hasil perintah: flutter analyze (No issues found), flutter test (148 lulus; pemeriksaan tanpa-merah terbukti gagal saat kotak umpan balik diberi warna merah, test KOL-01 terbukti gagal saat kartu ganda diizinkan), validate_stories (0 error).
+- Dicek di emulator dengan salinan sementara cerita uji (sudah dibatalkan): kuis sampai hadiah dan Koleksi berjalan. Bug ditemukan dan diperbaiki: label pilihan kuis tidak memakai Andika (test ditambah).
+- Langkah berikutnya: M6.
 
 ### [2026-12-20] Format cerita: aturan 15 (minimal 3 hotspot)
 - Dikerjakan: disetujui pemilik proyek (D-012). Aturan 15 di `docs/04-format-cerita.md`, `story-data.instructions.md`, dan `story_count_rules.dart` (aturan 14 ikut dipindah ke file ini, `story_validator.dart` 288 baris). Fixture `cerita-uji` diberi hotspot tambahan di p03 dan p04a (total 3).

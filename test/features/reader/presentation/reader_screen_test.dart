@@ -42,6 +42,7 @@ void main() {
       storyRepositoryProvider.overrideWithValue(AssetStoryRepository(
           bundle: FixtureAssetBundle(), useIsolate: false)),
       narrationProvider.overrideWith((ref, storyId) => narration),
+      speechProvider.overrideWithValue(narration),
       ttsAvailableProvider.overrideWith((ref) async => true),
     ]);
     if (profileId != null) {

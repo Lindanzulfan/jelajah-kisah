@@ -82,6 +82,11 @@ final ttsNarrationProvider = Provider<TtsNarration>((ref) {
   return tts;
 });
 
+/// Suara TTS untuk teks bebas di luar pembaca, misalnya soal kuis (KUI-02).
+/// Lewat interface supaya test bisa memakai narasi palsu.
+final speechProvider =
+    Provider<NarrationService>((ref) => ref.watch(ttsNarrationProvider));
+
 /// Hasil cek suara `id-ID`. Dibaca saat aplikasi dibuka.
 final ttsAvailableProvider = FutureProvider<bool>(
   (ref) => ref.watch(ttsNarrationProvider).isIndonesianAvailable(),

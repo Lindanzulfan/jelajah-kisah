@@ -49,6 +49,31 @@ abstract final class AppStrings {
   static const String dictionaryListen = 'Dengar';
   static const String hotspotLabel = 'Sentuh gambar ini';
 
+  // Kuis (KUI-01 s.d. KUI-03). Tanpa kata "Salah" (D-006).
+  static const String quizTitle = 'Kuis';
+  static String quizProgress(int current, int total) => 'Soal $current dari $total';
+  static const String quizListen = 'Dengarkan soal';
+  static const String quizCorrect = 'Hebat! Jawabanmu tepat.';
+  static const String quizTryAgain = 'Hmm, belum tepat. Ayo coba sekali lagi.';
+  static const String quizRevealIntro = 'Jawabannya adalah';
+  static const String quizRevealEncourage = 'Kamu sudah berusaha. Hebat!';
+  static const String quizThanks = 'Terima kasih sudah bercerita!';
+  static const String quizHint = 'Lihat halaman petunjuk';
+  static const String quizNext = 'Soal berikutnya';
+  static const String quizFinish = 'Lihat hadiah';
+  static const String quizAlreadyTried = 'Sudah dicoba';
+  static const String quizRightAnswer = 'Jawaban yang tepat';
+
+  // Hadiah dan Koleksi (KOL-01)
+  static const String rewardTitle = 'Kamu dapat kartu tokoh!';
+  static const String rewardAlreadyOwned = 'Kartu ini sudah ada di koleksimu';
+  static const String rewardNotYet = 'Selesaikan kuisnya dulu untuk mendapat kartu.';
+  static const String rewardToCollection = 'Lihat koleksi';
+  static const String rewardReadAgain = 'Baca lagi';
+  static const String collectionEmpty =
+      'Belum ada kartu. Selesaikan cerita dan kuisnya untuk mendapat kartu tokoh.';
+  static const String collectionLocked = 'Belum didapat';
+
   // Pesan error yang menenangkan, tanpa detail teknis
   static const String errorGeneric = 'Ups, ada yang belum siap. Coba lagi, ya.';
   static const String errorStoryLoad =

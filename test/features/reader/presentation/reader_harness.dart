@@ -6,6 +6,7 @@ import 'package:jelajah_kisah/app/app.dart';
 import 'package:jelajah_kisah/app/router.dart';
 import 'package:jelajah_kisah/core/database/app_database.dart' hide ReadingProgress;
 import 'package:jelajah_kisah/core/database/database_provider.dart';
+import 'package:jelajah_kisah/features/profile/data/active_profile_provider.dart';
 import 'package:jelajah_kisah/features/reader/data/narration/narration_providers.dart';
 import 'package:jelajah_kisah/features/reader/data/sound_player_provider.dart';
 import 'package:jelajah_kisah/features/reader/domain/word_index.dart';
@@ -25,6 +26,7 @@ class ReaderHarness {
     Set<String> failPages = const {},
     this.ttsAvailable = true,
     this.overrides = const {},
+    this.withProfile = false,
   }) : narration = FakeNarrationService(failPages: failPages);
 
   final FakeNarrationService narration;
@@ -34,16 +36,26 @@ class ReaderHarness {
 
   /// Isi pengganti file fixture, misalnya story.json dengan halaman beraudio.
   final Map<String, String> overrides;
+
+  /// Membuat profil `raka` dan menjadikannya profil aktif.
+  final bool withProfile;
   late final AppDatabase db;
   late final ProviderContainer container;
 
-  Future<void> open(WidgetTester tester) async {
+  Future<void> open(WidgetTester tester,
+      {String location = '/story/cerita-uji/read'}) async {
     db = AppDatabase(NativeDatabase.memory());
+    if (withProfile) {
+      await db.into(db.profiles).insert(ProfilesCompanion.insert(
+          id: 'raka', nickname: 'Raka', avatarId: 'avatar-01', grade: 2,
+          createdAt: DateTime(2026, 12, 20)));
+    }
     container = ProviderContainer(overrides: [
       appDatabaseProvider.overrideWithValue(db),
       storyRepositoryProvider.overrideWithValue(AssetStoryRepository(
           bundle: FixtureAssetBundle(overrides: overrides), useIsolate: false)),
       narrationProvider.overrideWith((ref, storyId) => narration),
+      speechProvider.overrideWithValue(narration),
       ttsAvailableProvider.overrideWith((ref) async => ttsAvailable),
       soundPlayerProvider.overrideWithValue(sound),
       hotspotAnimationBuilderProvider.overrideWithValue(animations.builder),
@@ -52,11 +64,19 @@ class ReaderHarness {
       container.dispose();
       await db.close();
     });
+    if (withProfile) container.read(activeProfileIdProvider.notifier).select('raka');
     await tester.pumpWidget(UncontrolledProviderScope(
         container: container, child: const JelajahKisahApp()));
-    container.read(appRouterProvider).go('/story/cerita-uji/read');
+    await go(tester, location);
+  }
+
+  Future<void> go(WidgetTester tester, String location) async {
+    container.read(appRouterProvider).go(location);
     await tester.pumpAndSettle();
   }
+
+  String get currentPath =>
+      container.read(appRouterProvider).routerDelegate.currentConfiguration.uri.path;
 
   HighlightedText text(WidgetTester tester) =>
       tester.widget<HighlightedText>(find.byKey(const ValueKey('page-text')));

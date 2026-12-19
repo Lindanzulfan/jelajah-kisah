@@ -2,6 +2,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
 import '../features/collection/presentation/collection_screen.dart';
+import '../features/collection/presentation/reward_screen.dart';
 import '../features/library/presentation/library_screen.dart';
 import '../features/map/presentation/map_screen.dart';
 import '../features/profile/presentation/profile_screen.dart';
@@ -48,6 +49,11 @@ final appRouterProvider = Provider<GoRouter>((ref) {
         path: '/story/:storyId/quiz',
         builder: (context, state) =>
             QuizScreen(storyId: state.pathParameters['storyId']!),
+      ),
+      GoRoute(
+        path: '/story/:storyId/reward',
+        builder: (context, state) =>
+            RewardScreen(storyId: state.pathParameters['storyId']!),
       ),
     ],
   );
