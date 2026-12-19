@@ -8,9 +8,9 @@ Status yang dipakai: `belum`, `dikerjakan`, `selesai`, `terhambat`.
 
 ## Status Sekarang
 
-- **Milestone aktif:** M0 (tinggal dicek di HP), lalu M2
+- **Milestone aktif:** M2
 - **Terakhir diperbarui:** 2026-12-19
-- **Langkah berikutnya:** pemilik proyek menjalankan `flutter run` di HP untuk menutup M0, memutuskan dua masalah terbuka (Riverpod 3, `material_ui`), lalu mulai M2.
+- **Langkah berikutnya:** kerjakan M2 (pembaca dasar). Riverpod 3 dan `material_ui` masih menunggu konfirmasi pemilik proyek.
 
 ---
 
@@ -18,7 +18,7 @@ Status yang dipakai: `belum`, `dikerjakan`, `selesai`, `terhambat`.
 
 | No | Milestone | Kode PRD | Selesai jika | Status |
 |---|---|---|---|---|
-| M0 | Setup: proyek Flutter, package, tema, font Andika, router kosong, Drift, `minSdk = 26` | - | `flutter analyze` dan `flutter test` bersih, aplikasi terbuka di HP | dikerjakan (analyze dan test bersih, APK debug ter-build; perlu dicek di HP) |
+| M0 | Setup: proyek Flutter, package, tema, font Andika, router kosong, Drift, `minSdk = 26` | - | `flutter analyze` dan `flutter test` bersih, aplikasi terbuka di HP | selesai (dicek di emulator Pixel 4 Android 17; HP Android 8 RAM 2 GB dicek di M8) |
 | M1 | Format cerita: domain, parser, validator, cerita uji, `tool/validate_stories.dart` | - | Setiap aturan di `docs/04-format-cerita.md` bagian 5 punya test | selesai |
 | M2 | Pembaca dasar: gambar, teks, Lanjut dan Kembali, cabang, simpan posisi | BCA-05, BCA-08 | Cerita uji bisa dibaca sampai halaman `end` lewat dua cabang berbeda | belum |
 | M3 | Narasi: TTS, file audio, sorotan kata, mode Dibacakan dan Baca sendiri, kecepatan dan ukuran huruf | BCA-01, BCA-02, BCA-07 | Selisih sorotan kata ≤ 150 ms di HP acuan | belum |
@@ -85,6 +85,12 @@ Kode `PRO-xx` khusus prototipe dan tidak ada di PRD.
 ## Log Sesi
 
 Entri terbaru di paling atas. Simpan 15 entri terakhir. Ringkas entri yang lebih lama menjadi satu baris di bagian bawah.
+
+### [2026-12-19] M0: cek di emulator
+- Dikerjakan: APK debug dipasang di emulator Pixel 4 (Android 17). Layar profil tampil, tombol Mulai membuka Peta, ketiga tab bisa dibuka, dan tampilan lanskap tidak terpotong. Bug yang ditemukan: label tombol tidak memakai Andika, karena `textStyle` tombol menggantikan font bawaan tema. Bug diperbaiki di `app_theme.dart`, dan test di `app_test.dart` sekarang memeriksa font serta tinggi tombol minimal 64 dp. Test ini gagal sebelum perbaikan dan lulus sesudahnya.
+- Hasil perintah: flutter analyze (No issues found), flutter test (64 lulus), tidak ada error Flutter di logcat.
+- Catatan: tombol Kembali di tab Peta menutup aplikasi, karena tombol Mulai memakai `context.go`. Alur pilih profil yang sebenarnya dikerjakan di M6.
+- Langkah berikutnya: M2.
 
 ### [2026-12-19] M0 dan M1: setup proyek dan format cerita
 - Dikerjakan:

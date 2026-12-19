@@ -42,6 +42,15 @@ void main() {
     final context = tester.element(find.text(AppStrings.profileTitle));
     final theme = Theme.of(context);
     expect(theme.textTheme.bodyMedium!.fontFamily, 'Andika');
+
+    // Teks di tombol juga harus Andika, dan tombol utama minimal 64 dp.
+    final label = tester.widget<RichText>(find.descendant(
+      of: find.text(AppStrings.startReading),
+      matching: find.byType(RichText),
+    ));
+    expect(label.text.style!.fontFamily, 'Andika');
+    expect(tester.getSize(find.byType(FilledButton)).height,
+        greaterThanOrEqualTo(64));
     final error = theme.colorScheme.error;
     // Merah dominan: komponen merah jauh di atas hijau dan biru.
     expect(error.r > 0.6 && error.g < 0.3 && error.b < 0.3, isFalse);

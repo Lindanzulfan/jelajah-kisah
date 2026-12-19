@@ -19,7 +19,12 @@ abstract final class AppTheme {
     );
 
     const buttonSize = Size(88, kPrimaryButtonMinHeight);
-    const buttonText = TextStyle(fontSize: 22, fontWeight: FontWeight.w700);
+    // textStyle tombol menggantikan gaya bawaan, jadi fontFamily wajib ditulis.
+    const buttonText = TextStyle(
+      fontFamily: AppTextStyles.fontFamily,
+      fontSize: 22,
+      fontWeight: FontWeight.w700,
+    );
 
     return ThemeData(
       useMaterial3: true,
