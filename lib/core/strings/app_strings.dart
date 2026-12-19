@@ -45,6 +45,10 @@ abstract final class AppStrings {
   static const String speedNormal = '1x';
   static const String speedFast = '1,25x';
 
+  // Kamus sentuh dan hotspot (BCA-03, BCA-04)
+  static const String dictionaryListen = 'Dengar';
+  static const String hotspotLabel = 'Sentuh gambar ini';
+
   // Pesan error yang menenangkan, tanpa detail teknis
   static const String errorGeneric = 'Ups, ada yang belum siap. Coba lagi, ya.';
   static const String errorStoryLoad =

@@ -3,9 +3,11 @@ import 'package:material_ui/material_ui.dart';
 
 import '../../../app/theme/app_text_styles.dart';
 import '../../../core/strings/app_strings.dart';
+import '../../story/domain/story.dart';
 import '../domain/reader_settings.dart';
 import 'choice_panel.dart';
 import 'highlighted_text.dart';
+import 'hotspot_layer.dart';
 import 'narration_bar.dart';
 import 'narration_controller.dart';
 import 'reader_controller.dart';
@@ -25,6 +27,8 @@ class ReaderPageView extends StatelessWidget {
     required this.reader,
     required this.narration,
     required this.onFinish,
+    required this.onOpenDictionary,
+    required this.onSound,
   });
 
   final ReaderState state;
@@ -35,6 +39,12 @@ class ReaderPageView extends StatelessWidget {
   final ReaderController reader;
   final NarrationController narration;
   final VoidCallback onFinish;
+
+  /// Membuka kamus sentuh untuk kata yang punya `dict` (BCA-03).
+  final void Function(Word word, DictionaryEntry entry) onOpenDictionary;
+
+  /// Memutar suara hotspot (BCA-04). Menerima path aset lengkap.
+  final ValueChanged<String> onSound;
 
   void _precacheUpcoming(BuildContext context) {
     // Hanya halaman berikutnya, atau semua tujuan cabang.
@@ -71,7 +81,25 @@ class ReaderPageView extends StatelessWidget {
     final illustration = StoryIllustration(
       key: ValueKey('illustration-${page.id}'),
       assetPath: assetPath(page.image),
+      overlay: page.hotspots.isEmpty
+          ? null
+          : HotspotLayer(
+              key: ValueKey('hotspots-${page.id}'),
+              hotspots: page.hotspots,
+              assetPath: assetPath,
+              onSound: onSound,
+            ),
     );
+
+    void onWordTap(int i) {
+      final word = page.words[i];
+      final entry = state.story.dictionary[word.dictKey];
+      if (entry != null) {
+        onOpenDictionary(word, entry);
+      } else if (canTapWords) {
+        narration.speakWord(word);
+      }
+    }
 
     final textPanel = Padding(
       padding: const EdgeInsets.fromLTRB(24, 16, 24, 16),
@@ -100,9 +128,7 @@ class ReaderPageView extends StatelessWidget {
                     activeWordIndex: activeWordIndex,
                     style: AppTextStyles.story(level,
                         fontScale: settings.fontScale.factor),
-                    onWordTap: canTapWords
-                        ? (i) => narration.speakWord(page.words[i])
-                        : null,
+                    onWordTap: onWordTap,
                   ),
                   if (choice != null) ...[
                     const SizedBox(height: 24),

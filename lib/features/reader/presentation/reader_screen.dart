@@ -5,7 +5,10 @@ import 'package:material_ui/material_ui.dart';
 import '../../../core/strings/app_strings.dart';
 import '../../../core/widgets/error_view.dart';
 import '../../story/data/story_providers.dart';
+import '../../story/domain/story.dart';
 import '../data/narration/narration_providers.dart';
+import '../data/sound_player_provider.dart';
+import 'dictionary_sheet.dart';
 import 'narration_controller.dart';
 import 'reader_controller.dart';
 import 'reader_page_view.dart';
@@ -89,6 +92,45 @@ class _Loaded extends ConsumerWidget {
       reader: ref.read(readerControllerProvider(storyId).notifier),
       narration: narration,
       onFinish: () => context.go('/story/$storyId/quiz'),
+      onOpenDictionary: (word, entry) => _openDictionary(context, ref, word, entry),
+      onSound: (path) => ref.read(soundPlayerProvider).play(path),
     );
+  }
+
+  /// Mengetuk kata kamus menjeda narasi dan membuka kamus (BCA-03). Setelah
+  /// kamus ditutup, narasi yang dijeda dilanjutkan.
+  Future<void> _openDictionary(BuildContext context, WidgetRef ref, Word word,
+      DictionaryEntry entry) async {
+    final provider = narrationControllerProvider(storyId);
+    final narration = ref.read(provider.notifier);
+    final wasPlaying = ref.read(provider).status == NarrationStatus.playing;
+    await narration.pause();
+    if (!context.mounted) return;
+
+    final repo = ref.read(storyRepositoryProvider);
+    final sound = ref.read(soundPlayerProvider);
+    final audio = entry.audio;
+    final image = entry.image;
+    final VoidCallback? listen = audio != null
+        ? () => sound.play(repo.assetPath(storyId, audio))
+        : ref.read(provider).ttsUnavailable
+            ? null
+            : () => narration.speakWord(Word(text: entry.key));
+
+    await showModalBottomSheet<void>(
+      context: context,
+      showDragHandle: true,
+      isScrollControlled: true,
+      builder: (_) => DictionarySheet(
+        entry: entry,
+        word: word,
+        imagePath: image == null ? null : repo.assetPath(storyId, image),
+        onListen: listen,
+      ),
+    );
+    if (!context.mounted) return;
+    if (wasPlaying && ref.read(provider).status == NarrationStatus.paused) {
+      await narration.resume();
+    }
   }
 }

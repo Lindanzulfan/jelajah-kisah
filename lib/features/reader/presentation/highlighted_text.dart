@@ -64,6 +64,13 @@ class _HighlightedTextState extends State<HighlightedText> {
       decorationColor: scheme.onSecondaryContainer,
       decorationThickness: 2,
     );
+    // Kata kamus diberi garis bawah putus-putus dan bisa diketuk (BCA-03).
+    final dictionaryStyle = widget.style.copyWith(
+      decoration: TextDecoration.underline,
+      decorationStyle: TextDecorationStyle.dashed,
+      decorationColor: scheme.primary,
+      decorationThickness: 2,
+    );
     return Semantics(
       label: widget.words.map((w) => w.text).join(' '),
       excludeSemantics: true,
@@ -81,7 +88,11 @@ class _HighlightedTextState extends State<HighlightedText> {
                   if (i > 0) const TextSpan(text: ' '),
                   TextSpan(
                     text: widget.words[i].text,
-                    style: i == active ? activeStyle : null,
+                    style: i == active
+                        ? activeStyle
+                        : widget.words[i].dictKey != null
+                            ? dictionaryStyle
+                            : null,
                   ),
                 ],
               ]),
