@@ -7,7 +7,7 @@ import 'package:jelajah_kisah/features/story/domain/catalog.dart';
 
 import '../story_fixture.dart';
 
-// Satu group per aturan di docs/04-format-cerita.md bagian 5 (aturan 1–14).
+// Satu group per aturan di docs/04-format-cerita.md bagian 5 (aturan 1–15).
 // Aturan 11 dan 12 ada di story_asset_rules_test.dart dan validate_stories_test.dart.
 void main() {
   test('M1: fixture cerita uji lolos semua aturan', () {
@@ -332,6 +332,29 @@ void main() {
       expect(issue.message, contains('p05c'));
       expect(issues.where((i) => i.rule != 14), isEmpty,
           reason: 'cerita ini hanya melanggar aturan 14');
+    });
+  });
+
+  group('BCA-04 aturan 15: minimal 3 hotspot per cerita', () {
+    test('BCA-04: fixture dengan 3 hotspot di halaman berbeda lolos', () {
+      expect(ofRule(validateFixture(), 15), isEmpty);
+    });
+
+    test('BCA-04: 2 hotspot ditolak', () {
+      final issues = validateFixture(editStory: (s) => page(s, 'p04a').remove('hotspots'));
+      final issue = ofRule(issues, 15).single;
+      expect(issue.path, 'pages');
+      expect(issue.message, 'minimal 3 hotspot per cerita, ada 2');
+      expect(issues.where((i) => i.rule != 15), isEmpty);
+    });
+
+    test('BCA-04: cerita tanpa hotspot ditolak', () {
+      final issues = validateFixture(editStory: (s) {
+        for (final p in (s['pages'] as Map).values) {
+          (p as Map).remove('hotspots');
+        }
+      });
+      expect(ofRule(issues, 15).single.message, contains('ada 0'));
     });
   });
 

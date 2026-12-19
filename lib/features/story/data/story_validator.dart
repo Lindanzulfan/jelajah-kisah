@@ -1,5 +1,5 @@
 // Validator cerita. Dart murni.
-// Aturan 1–10, 13, dan 14 dari docs/04-format-cerita.md bagian 5 ada di sini.
+// Aturan 1–10 dan 13–15 dari docs/04-format-cerita.md bagian 5 ada di sini.
 // Aturan 11 dan 12 butuh akses file: daftar file dan folder disusun oleh
 // story_asset_rules.dart, lalu dicek oleh tool/validate_stories.dart.
 
@@ -8,13 +8,13 @@ import '../domain/quiz.dart';
 import '../domain/story.dart';
 import '../domain/story_issue.dart';
 import 'catalog_validator.dart';
+import 'story_count_rules.dart';
 
 export 'catalog_validator.dart' show validateCatalog;
+export 'story_count_rules.dart' show kMaxEndings, kMinHotspots;
 
 const int kSchemaVersion = 1;
 
-/// Aturan 14: maksimal 3 akhir per cerita (PRD BCA-05).
-const int kMaxEndings = 3;
 
 /// Aturan 1: `schemaVersion` dikenal aplikasi.
 StoryIssue? checkSchemaVersion(int version, String storyId, String file) {
@@ -28,7 +28,7 @@ StoryIssue? checkSchemaVersion(int version, String storyId, String file) {
   );
 }
 
-/// Aturan 2–10, 13, dan 14 untuk satu cerita.
+/// Aturan 2–10 dan 13–15 untuk satu cerita.
 List<StoryIssue> validateStory(
   Story story, {
   required CatalogStory entry,
@@ -43,8 +43,8 @@ List<StoryIssue> validateStory(
   v.dictionaryKeys(story); // aturan 9
   v.miniGames(story); // aturan 10
   v.quiz(story, quiz); // aturan 13
-  v.endingCount(story); // aturan 14
-  return v.issues;
+  // aturan 14 dan 15 di story_count_rules.dart
+  return [...v.issues, ...countRules(story)];
 }
 
 class _Validator {
@@ -240,14 +240,6 @@ class _Validator {
         _add(10, '$path.params.correctOrder',
             'harus berisi semua id di items tepat satu kali');
       }
-    }
-  }
-
-  void endingCount(Story story) {
-    final ends = [for (final p in story.pages.values) if (p.isEnd) p.id];
-    if (ends.length > kMaxEndings) {
-      _add(14, 'pages',
-          'paling banyak $kMaxEndings halaman end, ada ${ends.length} (${ends.join(', ')})');
     }
   }
 

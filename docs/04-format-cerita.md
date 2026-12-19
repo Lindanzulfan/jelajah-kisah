@@ -187,6 +187,7 @@ Template yang tersedia di prototipe: `sequence` (urutkan kejadian). Mini-game ta
 12. Setiap subfolder cerita terdaftar di `pubspec.yaml`.
 13. `quiz.json` berisi 3–5 soal. Soal `literal` dan `inferential` wajib punya `answer`, `explanation`, dan `hintPage` yang valid. Soal `reflective` tidak boleh punya `answer`.
 14. Cerita punya paling banyak 3 halaman `end` (PRD BCA-05). Cerita tanpa cabang biasanya punya 1.
+15. Cerita punya minimal 3 hotspot, dihitung dari semua halaman (PRD BCA-04).
 
 Aturan 11 dan 12 butuh akses file, jadi hanya dijalankan oleh `tool/validate_stories.dart`. Aturan lainnya juga dipakai aplikasi saat memuat cerita.
 

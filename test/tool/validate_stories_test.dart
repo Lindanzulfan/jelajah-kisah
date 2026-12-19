@@ -6,15 +6,17 @@ import '../../tool/validate_stories.dart';
 
 void main() {
   group('M1 tool/validate_stories.dart', () {
-    test('fixture cerita uji: tanpa error, satu file audio belum ada', () {
+    test('fixture cerita uji: error hanya untuk file suara hotspot yang belum ada', () {
       final report = validateStoriesAt(
         indexPath: 'test/fixtures/stories/index.json',
         pubspecPath: null,
         draft: false,
       );
       expect(report.storyCount, 1);
-      expect(report.errors.single.toString(),
-          'cerita-uji/story.json: pages.p01.hotspots[0].sound file "audio/ketuk.m4a" tidak ada');
+      expect(report.errors.map((i) => i.toString()), unorderedEquals([
+        for (final p in ['p01', 'p03', 'p04a'])
+          'cerita-uji/story.json: pages.$p.hotspots[0].sound file "audio/ketuk.m4a" tidak ada',
+      ]));
     });
 
     test('mode draf mengubah file yang belum ada menjadi peringatan', () {
@@ -24,7 +26,8 @@ void main() {
         draft: true,
       );
       expect(report.errors, isEmpty);
-      expect(report.warnings.single.rule, 11);
+      expect(report.warnings, hasLength(3));
+      expect(report.warnings.every((i) => i.rule == 11), isTrue);
     });
 
     test('aturan 12: folder fixture tidak terdaftar di pubspec.yaml', () {

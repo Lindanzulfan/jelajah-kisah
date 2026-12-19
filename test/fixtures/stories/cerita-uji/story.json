@@ -34,6 +34,9 @@
       "words": [
         { "t": "Ada" }, { "t": "dua" }, { "t": "jalan" }, { "t": "di" }, { "t": "depannya." }
       ],
+      "hotspots": [
+        { "x": 0.1, "y": 0.6, "w": 0.3, "h": 0.3, "sound": "audio/ketuk.m4a" }
+      ],
       "choice": {
         "prompt": "Jalan mana yang dipilih Tokoh Uji?",
         "options": [
@@ -45,6 +48,9 @@
     "p04a": {
       "image": "img/p04a.webp",
       "words": [ { "t": "Ia" }, { "t": "menyeberang" }, { "t": "lewat" }, { "t": "jembatan." }, { "t": "Tamat." } ],
+      "hotspots": [
+        { "x": 0.6, "y": 0.2, "w": 0.3, "h": 0.2, "sound": "audio/ketuk.m4a" }
+      ],
       "end": true
     },
     "p04b": {

@@ -22,6 +22,7 @@ File ini mencatat keputusan pemilik proyek. Isinya mengalahkan dokumen lain jika
 | D-007 | Mode Anak tidak punya streak, papan peringkat, pembelian dalam aplikasi, iklan, atau SDK analitik. | Keamanan anak dan aturan Google Play Families. | Perencanaan awal | PRD KOL-03, bagian 7 |
 | D-008 | Android 8.0 (API 26) ke atas, HP dan tablet. iOS belum. | Perangkat sekolah di Indonesia mayoritas Android. | Perencanaan awal | |
 | D-009 | Validator cerita menolak cerita yang punya lebih dari 3 halaman `end` (aturan 14 di `docs/04-format-cerita.md`). | Menegakkan batas maksimal 3 akhir per cerita di PRD BCA-05. | 2026-12-20 | Disetujui pemilik proyek |
+| D-012 | Validator cerita menolak cerita yang punya kurang dari 3 hotspot (aturan 15 di `docs/04-format-cerita.md`). | Menegakkan minimal 3 hotspot per cerita di PRD BCA-04. | 2026-12-20 | Disetujui pemilik proyek |
 | D-010 | Memakai `flutter_riverpod` 3.x (tanpa code generation) dan `go_router` versi stable terbaru. | Versi terbaru saat proyek dibuat. Kode sudah ditulis dengan API Riverpod 3. | 2026-12-20 | Disetujui pemilik proyek. Melengkapi D-003. |
 | D-011 | Memakai package resmi `material_ui` sebagai pengganti `package:flutter/material.dart`. | Flutter 3.50 menandai `package:flutter/material.dart` deprecated. Tanpa `material_ui`, `flutter analyze` tidak bersih. | 2026-12-20 | Disetujui pemilik proyek |
 

@@ -10,7 +10,7 @@ Status yang dipakai: `belum`, `dikerjakan`, `selesai`, `terhambat`.
 
 - **Milestone aktif:** M5 (M3 dan M4 tinggal dicek di HP dengan audio dan file Rive sungguhan)
 - **Terakhir diperbarui:** 2026-12-20
-- **Langkah berikutnya:** kerjakan M5 (kuis, hadiah, Koleksi). Pemilik proyek memutuskan apakah "minimal 3 hotspot per cerita" dijadikan aturan validasi.
+- **Langkah berikutnya:** kerjakan M5 (kuis, hadiah, Koleksi).
 
 ---
 
@@ -44,7 +44,7 @@ Setiap kebutuhan punya minimal satu test yang namanya diawali kode PRD, misalnya
 | BCA-01 | Narasi dengan sorotan kata | M3 | `reader/data/narration/`, `reader/domain/word_index.dart`, `page_speech.dart`, `highlighted_text.dart`, `narration_controller.dart` | `word_index_test.dart`, `tts_narration_test.dart`, `reader_narration_test.dart` | selesai (selisih ≤ 150 ms perlu dicek di HP) |
 | BCA-02 | Mode Dibacakan dan Baca sendiri | M3 | `reader/domain/reader_settings.dart`, `narration_controller.dart`, `reader_settings_sheet.dart` | `reader_narration_test.dart`, `word_index_test.dart` | selesai |
 | BCA-03 | Kamus sentuh: arti, gambar, pengucapan | M4 | `reader/presentation/dictionary_sheet.dart`, `highlighted_text.dart`, `reader_screen.dart` | `reader_interaction_test.dart` | selesai |
-| BCA-04 | Hotspot ilustrasi, minimal 3 per cerita | M4 | `reader/presentation/hotspot_layer.dart`, `hotspot_animation.dart`, `story_illustration.dart`, `reader/data/sound_player_provider.dart` | `reader_interaction_test.dart` | dikerjakan (minimal 3 per cerita belum dicek validator; Rive sungguhan belum dicoba) |
+| BCA-04 | Hotspot ilustrasi, minimal 3 per cerita | M4 | `reader/presentation/hotspot_layer.dart`, `hotspot_animation.dart`, `story_illustration.dart`, `reader/data/sound_player_provider.dart`, `story/data/story_count_rules.dart` | `reader_interaction_test.dart`, `story_validator_test.dart` | selesai (aturan 15; animasi Rive sungguhan perlu dicek di HP) |
 | BCA-05 | Cerita bercabang, maksimal 3 akhir | M2 | `reader/domain/reader_navigation.dart`, `reader/presentation/reader_controller.dart`, `choice_panel.dart`, `story_validator.dart` (aturan 14) | `reader_navigation_test.dart`, `reader_screen_test.dart`, `story_validator_test.dart` | selesai |
 | BCA-06 | Mini-game template urutkan kejadian | M7 | | | belum |
 | BCA-07 | Ukuran huruf 3 tingkat dan kecepatan narasi 0,75x / 1x / 1,25x | M3 | `reader/data/narration/narration_speed.dart`, `reader_settings_controller.dart`, `reader_settings_sheet.dart` | `word_index_test.dart`, `tts_narration_test.dart`, `reader_narration_test.dart` | selesai |
@@ -64,7 +64,7 @@ Kode `PRO-xx` khusus prototipe dan tidak ada di PRD.
 
 | Cerita | Provinsi | Jenjang | Bercabang | Teks | Ilustrasi | Audio | Tinjauan pedagogi | Tinjauan budaya |
 |---|---|---|---|---|---|---|---|---|
-| cerita-uji (fixture test) | provinsi-uji | B | Ya | selesai | pengganti (WebP 1×1) | TTS, `audio/ketuk.m4a` hotspot sengaja belum ada | - | - |
+| cerita-uji (fixture test) | provinsi-uji | B | Ya | selesai | pengganti (WebP 1×1) | TTS, `audio/ketuk.m4a` (3 hotspot) sengaja belum ada | - | - |
 | (cerita 1) | | A | | belum | belum | TTS | belum | belum |
 | (cerita 2) | | B | | belum | belum | TTS | belum | belum |
 | (cerita 3) | | C | | belum | belum | TTS | belum | belum |
@@ -79,7 +79,7 @@ Kode `PRO-xx` khusus prototipe dan tidak ada di PRD.
 | 2026-12-19 | Flutter 3.50 menandai `package:flutter/material.dart` deprecated. Kode memakai package resmi `material_ui`, yang belum ada di daftar `dependencies.instructions.md`. | Tanpa package ini `flutter analyze` tidak bersih | selesai 2026-12-20: disetujui (D-011) |
 | 2026-12-19 | Skrip setup `rive_native` gagal di Windows karena path folder pengguna mengandung spasi. Diakali dengan mengunduh library native Rive langsung ke pub cache. | Build Android gagal lagi di komputer lain atau setelah pub cache dibersihkan | terbuka |
 | 2026-12-19 | BCA-05 membatasi maksimal 3 akhir per cerita, tetapi aturan ini tidak ada di `docs/04-format-cerita.md` bagian 5, jadi validator belum mengeceknya. Menambah aturan validasi berarti mengubah spesifikasi format. | Cerita dengan 4 akhir atau lebih tetap lolos validator | selesai 2026-12-20: aturan 14 ditambahkan (D-009) |
-| 2026-12-20 | BCA-04 meminta minimal 3 hotspot per cerita, tetapi aturan ini tidak ada di `docs/04-format-cerita.md`. Menambahnya berarti mengubah spesifikasi format, dan fixture `cerita-uji` (1 hotspot) juga harus diubah. | Cerita dengan kurang dari 3 hotspot tetap lolos validator | menunggu keputusan pemilik proyek |
+| 2026-12-20 | BCA-04 meminta minimal 3 hotspot per cerita, tetapi aturan ini tidak ada di `docs/04-format-cerita.md`. Menambahnya berarti mengubah spesifikasi format, dan fixture `cerita-uji` (1 hotspot) juga harus diubah. | Cerita dengan kurang dari 3 hotspot tetap lolos validator | selesai 2026-12-20: aturan 15 ditambahkan (D-012) |
 | 2026-12-20 | `RiveHotspotAnimation` belum dicoba dengan file `.riv` sungguhan, karena belum ada file animasi. Test memakai animasi palsu, karena Rive butuh library native. File `.riv` yang tidak ada sudah dicoba di emulator dan tidak membuat crash. | Pemicu trigger Rive belum terbukti | terbuka |
 | 2026-12-20 | `AudioFileNarration` (`just_audio` + `Ticker`) belum punya test otomatis dan belum dicoba, karena belum ada file audio rekaman. Logika sorotannya (`wordIndexAt`) sudah ditest. | Selisih ≤ 150 ms belum terbukti | terbuka |
 | 2026-12-20 | Ukuran huruf dan kecepatan narasi disimpan di memori saja. Penyimpanan ke kolom `fontScale` dan `narrationSpeed` di tabel profiles menunggu profil di M6. | Pengaturan kembali ke bawaan saat aplikasi dibuka ulang | terbuka |
@@ -91,6 +91,10 @@ Kode `PRO-xx` khusus prototipe dan tidak ada di PRD.
 ## Log Sesi
 
 Entri terbaru di paling atas. Simpan 15 entri terakhir. Ringkas entri yang lebih lama menjadi satu baris di bagian bawah.
+
+### [2026-12-20] Format cerita: aturan 15 (minimal 3 hotspot)
+- Dikerjakan: disetujui pemilik proyek (D-012). Aturan 15 di `docs/04-format-cerita.md`, `story-data.instructions.md`, dan `story_count_rules.dart` (aturan 14 ikut dipindah ke file ini, `story_validator.dart` 288 baris). Fixture `cerita-uji` diberi hotspot tambahan di p03 dan p04a (total 3).
+- Hasil perintah: flutter analyze (No issues found), flutter test (132 lulus; test aturan 15 terbukti gagal saat batas diubah ke 2), validate_stories fixture `--draft` (0 error, 3 peringatan file suara).
 
 ### [2026-12-20] M4: kamus sentuh dan hotspot
 - Dikerjakan: kata kamus bergaris bawah putus-putus; mengetuk kata kamus (di kedua mode) menjeda narasi dan membuka `DictionarySheet` (gambar, arti, tombol Dengar lewat file `audio` atau TTS), narasi lanjut setelah ditutup. `HotspotLayer` di atas ilustrasi: koordinat 0–1 dipetakan ke area gambar (`StoryIllustration` kini membaca rasio gambar), kotak sentuh minimal 48 dp, penanda kecil ikon sentuh, label Semantics. Hotspot `sound` diputar lewat `SoundPlayer` terpisah dari narasi; hotspot `rive` memicu trigger lewat data binding atau input state machine, paling banyak 2 animasi per halaman. File Rive yang hilang dicatat tanpa crash.
