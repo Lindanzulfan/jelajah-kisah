@@ -8,9 +8,9 @@ Status yang dipakai: `belum`, `dikerjakan`, `selesai`, `terhambat`.
 
 ## Status Sekarang
 
-- **Milestone aktif:** M0
-- **Terakhir diperbarui:** (belum ada sesi)
-- **Langkah berikutnya:** buat proyek Flutter dan kerjakan M0.
+- **Milestone aktif:** M0 (tinggal dicek di HP), lalu M2
+- **Terakhir diperbarui:** 2026-12-19
+- **Langkah berikutnya:** pemilik proyek menjalankan `flutter run` di HP untuk menutup M0, memutuskan dua masalah terbuka (Riverpod 3, `material_ui`), lalu mulai M2.
 
 ---
 
@@ -18,8 +18,8 @@ Status yang dipakai: `belum`, `dikerjakan`, `selesai`, `terhambat`.
 
 | No | Milestone | Kode PRD | Selesai jika | Status |
 |---|---|---|---|---|
-| M0 | Setup: proyek Flutter, package, tema, font Andika, router kosong, Drift, `minSdk = 26` | - | `flutter analyze` dan `flutter test` bersih, aplikasi terbuka di HP | belum |
-| M1 | Format cerita: domain, parser, validator, cerita uji, `tool/validate_stories.dart` | - | Setiap aturan di `docs/04-format-cerita.md` bagian 5 punya test | belum |
+| M0 | Setup: proyek Flutter, package, tema, font Andika, router kosong, Drift, `minSdk = 26` | - | `flutter analyze` dan `flutter test` bersih, aplikasi terbuka di HP | dikerjakan (analyze dan test bersih, APK debug ter-build; perlu dicek di HP) |
+| M1 | Format cerita: domain, parser, validator, cerita uji, `tool/validate_stories.dart` | - | Setiap aturan di `docs/04-format-cerita.md` bagian 5 punya test | selesai |
 | M2 | Pembaca dasar: gambar, teks, Lanjut dan Kembali, cabang, simpan posisi | BCA-05, BCA-08 | Cerita uji bisa dibaca sampai halaman `end` lewat dua cabang berbeda | belum |
 | M3 | Narasi: TTS, file audio, sorotan kata, mode Dibacakan dan Baca sendiri, kecepatan dan ukuran huruf | BCA-01, BCA-02, BCA-07 | Selisih sorotan kata ≤ 150 ms di HP acuan | belum |
 | M4 | Interaksi: kamus sentuh, hotspot Rive | BCA-03, BCA-04 | Ketuk kata dan hotspot berjalan tanpa patah-patah | belum |
@@ -64,7 +64,7 @@ Kode `PRO-xx` khusus prototipe dan tidak ada di PRD.
 
 | Cerita | Provinsi | Jenjang | Bercabang | Teks | Ilustrasi | Audio | Tinjauan pedagogi | Tinjauan budaya |
 |---|---|---|---|---|---|---|---|---|
-| cerita-uji (fixture test) | - | B | Ya | selesai | pengganti | TTS | - | - |
+| cerita-uji (fixture test) | provinsi-uji | B | Ya | selesai | pengganti (WebP 1×1) | TTS, `audio/ketuk.m4a` hotspot sengaja belum ada | - | - |
 | (cerita 1) | | A | | belum | belum | TTS | belum | belum |
 | (cerita 2) | | B | | belum | belum | TTS | belum | belum |
 | (cerita 3) | | C | | belum | belum | TTS | belum | belum |
@@ -75,13 +75,26 @@ Kode `PRO-xx` khusus prototipe dan tidak ada di PRD.
 
 | Tanggal | Masalah | Dampak | Status |
 |---|---|---|---|
-| | | | |
+| 2026-12-19 | `flutter pub add` memasang `flutter_riverpod` 3.5 dan `go_router` 18 (versi stable terbaru). Pemilik proyek belum mengonfirmasi Riverpod 3. | API provider di M2 dan seterusnya mengikuti Riverpod 3 | menunggu pemilik proyek |
+| 2026-12-19 | Flutter 3.50 menandai `package:flutter/material.dart` deprecated. Kode memakai package resmi `material_ui`, yang belum ada di daftar `dependencies.instructions.md`. | Tanpa package ini `flutter analyze` tidak bersih | menunggu persetujuan pemilik proyek |
+| 2026-12-19 | Skrip setup `rive_native` gagal di Windows karena path folder pengguna mengandung spasi. Diakali dengan mengunduh library native Rive langsung ke pub cache. | Build Android gagal lagi di komputer lain atau setelah pub cache dibersihkan | terbuka |
+| 2026-12-19 | `just_audio` (media3) menambah izin `ACCESS_NETWORK_STATE` di manifest gabungan. Izin `INTERNET` hanya ada di manifest debug dan profile. | Tidak melanggar D-002, tetapi bisa dihapus lewat `tools:node="remove"` jika diinginkan | terbuka |
 
 ---
 
 ## Log Sesi
 
 Entri terbaru di paling atas. Simpan 15 entri terakhir. Ringkas entri yang lebih lama menjadi satu baris di bagian bawah.
+
+### [2026-12-19] M0 dan M1: setup proyek dan format cerita
+- Dikerjakan:
+  - Audit kode sesi sebelumnya: proyek Flutter belum dibuat, versi package tidak ada di pub.dev, dan banyak error kompilasi. File lama dibackup di luar repo sebelum diubah.
+  - M0: `flutter create`, dependensi dipasang ulang lewat `flutter pub add`, font Andika, tema (`lib/app/theme/`), `window_size.dart`, router `/` dan 3 tab (`StatefulShellRoute`), 4 tabel Drift (`lib/core/database/`), `minSdk = 26`, query TTS di manifest.
+  - M1: model domain (`catalog.dart`, `story.dart`, `quiz.dart`, `story_issue.dart`), `story_parser.dart` dan `story_page_parser.dart` dengan pesan error berpath, `story_validator.dart` (aturan 1–10, 13), `story_asset_rules.dart` (aturan 11, 12), `tool/validate_stories.dart` dengan `--draft` dan `--skip-pubspec`, fixture `cerita-uji` baru di `test/fixtures/stories/`.
+- Kode PRD yang terpenuhi: belum ada (M0 dan M1 tidak punya kode PRD).
+- Hasil perintah: flutter analyze (No issues found), flutter test (64 lulus), validate_stories (0 cerita, 0 error; fixture `--draft`: 0 error, 1 peringatan), flutter build apk --debug (berhasil, `sdkVersion:'26'`).
+- Belum selesai / masalah: M0 perlu dicek di HP. Empat masalah terbuka di atas.
+- Langkah berikutnya: `flutter run` di HP, putuskan Riverpod 3 dan `material_ui`, lalu `/kerjakan-milestone M2`.
 
 <!-- Templat entri:
 ### [YYYY-MM-DD] Mx: judul singkat

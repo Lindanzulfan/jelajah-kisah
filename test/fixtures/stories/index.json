@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "provinces": [
+    { "id": "provinsi-uji", "name": "Provinsi Uji", "mapX": 0.45, "mapY": 0.78 }
+  ],
+  "stories": [
+    {
+      "id": "cerita-uji",
+      "path": "stories/cerita-uji",
+      "title": "Cerita Uji",
+      "province": "provinsi-uji",
+      "level": "B",
+      "durationMin": 5,
+      "cover": "img/cover.webp"
+    }
+  ]
+}

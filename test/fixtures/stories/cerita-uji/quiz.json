@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "storyId": "cerita-uji",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "literal",
+      "prompt": "Ke mana Tokoh Uji berjalan?",
+      "options": ["Ke tepi sungai", "Ke pasar", "Ke sekolah"],
+      "answer": 0,
+      "explanation": "Tokoh Uji berjalan ke tepi sungai.",
+      "hintPage": "p01"
+    },
+    {
+      "id": "q2",
+      "type": "inferential",
+      "prompt": "Mengapa Tokoh Uji harus memilih?",
+      "options": ["Karena ada dua jalan", "Karena hujan", "Karena ia lapar"],
+      "answer": 0,
+      "explanation": "Ada dua jalan di depannya, jadi ia harus memilih satu.",
+      "hintPage": "p03"
+    },
+    {
+      "id": "q3",
+      "type": "reflective",
+      "prompt": "Kalau kamu Tokoh Uji, jalan mana yang kamu pilih?",
+      "options": ["Jembatan", "Perahu", "Belum tahu"]
+    }
+  ]
+}

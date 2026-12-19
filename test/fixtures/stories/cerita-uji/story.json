@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "id": "cerita-uji",
+  "title": "Cerita Uji",
+  "lang": "id",
+  "level": "B",
+  "startPage": "p01",
+  "characterCard": { "id": "cerita-uji", "name": "Tokoh Uji", "image": "img/card.webp" },
+  "dictionary": {
+    "sungai": { "meaning": "Aliran air yang panjang dan besar." }
+  },
+  "pages": {
+    "p01": {
+      "image": "img/p01.webp",
+      "words": [
+        { "t": "Tokoh" }, { "t": "Uji" }, { "t": "berjalan" }, { "t": "ke" },
+        { "t": "tepi" }, { "t": "sungai.", "dict": "sungai" }
+      ],
+      "hotspots": [
+        { "x": 0.5, "y": 0.4, "w": 0.2, "h": 0.2, "sound": "audio/ketuk.m4a" }
+      ],
+      "next": "p02"
+    },
+    "p02": {
+      "image": "img/p02.webp",
+      "words": [
+        { "t": "Ia" }, { "t": "membawa" }, { "t": "topi," }, { "t": "tas," },
+        { "t": "dan" }, { "t": "bekal." }
+      ],
+      "next": "p03"
+    },
+    "p03": {
+      "image": "img/p03.webp",
+      "words": [
+        { "t": "Ada" }, { "t": "dua" }, { "t": "jalan" }, { "t": "di" }, { "t": "depannya." }
+      ],
+      "choice": {
+        "prompt": "Jalan mana yang dipilih Tokoh Uji?",
+        "options": [
+          { "label": "Jalan ke jembatan", "next": "p04a" },
+          { "label": "Jalan ke perahu", "next": "p04b" }
+        ]
+      }
+    },
+    "p04a": {
+      "image": "img/p04a.webp",
+      "words": [ { "t": "Ia" }, { "t": "menyeberang" }, { "t": "lewat" }, { "t": "jembatan." }, { "t": "Tamat." } ],
+      "end": true
+    },
+    "p04b": {
+      "image": "img/p04b.webp",
+      "words": [ { "t": "Ia" }, { "t": "naik" }, { "t": "perahu" }, { "t": "kecil." } ],
+      "next": "p05b"
+    },
+    "p05b": {
+      "image": "img/p05b.webp",
+      "words": [ { "t": "Perahu" }, { "t": "sampai" }, { "t": "di" }, { "t": "seberang." }, { "t": "Tamat." } ],
+      "end": true
+    }
+  },
+  "minigames": [
+    {
+      "afterPage": "p02",
+      "template": "sequence",
+      "params": {
+        "prompt": "Urutkan barang yang dibawa Tokoh Uji!",
+        "items": [
+          { "id": "topi", "label": "Topi" },
+          { "id": "tas", "label": "Tas" },
+          { "id": "bekal", "label": "Bekal" }
+        ],
+        "correctOrder": ["topi", "tas", "bekal"]
+      }
+    }
+  ]
+}
