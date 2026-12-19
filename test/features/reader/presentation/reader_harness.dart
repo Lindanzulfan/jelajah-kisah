@@ -1,0 +1,75 @@
+import 'package:drift/native.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:flutter_test/flutter_test.dart';
+import 'package:jelajah_kisah/app/app.dart';
+import 'package:jelajah_kisah/app/router.dart';
+import 'package:jelajah_kisah/core/database/app_database.dart' hide ReadingProgress;
+import 'package:jelajah_kisah/core/database/database_provider.dart';
+import 'package:jelajah_kisah/features/reader/data/narration/narration_providers.dart';
+import 'package:jelajah_kisah/features/reader/presentation/highlighted_text.dart';
+import 'package:jelajah_kisah/features/story/data/asset_story_repository.dart';
+import 'package:jelajah_kisah/features/story/data/story_providers.dart';
+import 'package:material_ui/material_ui.dart';
+
+import '../../../fakes/fake_narration_service.dart';
+import '../../../fakes/fixture_asset_bundle.dart';
+
+/// Membuka pembaca cerita uji dengan narasi palsu dan database in-memory.
+class ReaderHarness {
+  ReaderHarness({
+    Set<String> failPages = const {},
+    this.ttsAvailable = true,
+    this.overrides = const {},
+  }) : narration = FakeNarrationService(failPages: failPages);
+
+  final FakeNarrationService narration;
+  final bool ttsAvailable;
+
+  /// Isi pengganti file fixture, misalnya story.json dengan halaman beraudio.
+  final Map<String, String> overrides;
+  late final AppDatabase db;
+  late final ProviderContainer container;
+
+  Future<void> open(WidgetTester tester) async {
+    db = AppDatabase(NativeDatabase.memory());
+    container = ProviderContainer(overrides: [
+      appDatabaseProvider.overrideWithValue(db),
+      storyRepositoryProvider.overrideWithValue(AssetStoryRepository(
+          bundle: FixtureAssetBundle(overrides: overrides), useIsolate: false)),
+      narrationProvider.overrideWith((ref, storyId) => narration),
+      ttsAvailableProvider.overrideWith((ref) async => ttsAvailable),
+    ]);
+    addTearDown(() async {
+      container.dispose();
+      await db.close();
+    });
+    await tester.pumpWidget(UncontrolledProviderScope(
+        container: container, child: const JelajahKisahApp()));
+    container.read(appRouterProvider).go('/story/cerita-uji/read');
+    await tester.pumpAndSettle();
+  }
+
+  HighlightedText text(WidgetTester tester) =>
+      tester.widget<HighlightedText>(find.byKey(const ValueKey('page-text')));
+
+  String pageText(WidgetTester tester) =>
+      text(tester).words.map((w) => w.text).join(' ');
+
+  Future<void> tapKey(WidgetTester tester, String key) async {
+    await tester.tap(find.byKey(ValueKey(key)));
+    await tester.pumpAndSettle();
+  }
+
+  /// Gaya kata ke-[index] di teks halaman.
+  TextStyle? wordStyle(WidgetTester tester, int index) {
+    final rich = tester.widget<RichText>(find.descendant(
+        of: find.byKey(const ValueKey('page-text')),
+        matching: find.byType(RichText)));
+    final words = (rich.text as TextSpan)
+        .children!
+        .cast<TextSpan>()
+        .where((s) => s.text != ' ')
+        .toList();
+    return words[index].style;
+  }
+}

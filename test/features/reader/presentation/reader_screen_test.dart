@@ -7,19 +7,24 @@ import 'package:jelajah_kisah/core/database/app_database.dart' hide ReadingProgr
 import 'package:jelajah_kisah/core/database/database_provider.dart';
 import 'package:jelajah_kisah/core/strings/app_strings.dart';
 import 'package:jelajah_kisah/features/profile/data/active_profile_provider.dart';
+import 'package:jelajah_kisah/features/reader/data/narration/narration_providers.dart';
+import 'package:jelajah_kisah/features/reader/presentation/highlighted_text.dart';
 import 'package:jelajah_kisah/features/reader/data/drift_progress_repository.dart';
 import 'package:jelajah_kisah/features/reader/presentation/choice_panel.dart';
 import 'package:jelajah_kisah/features/story/data/asset_story_repository.dart';
 import 'package:jelajah_kisah/features/story/data/story_providers.dart';
 import 'package:material_ui/material_ui.dart';
 
+import '../../../fakes/fake_narration_service.dart';
 import '../../../fakes/fixture_asset_bundle.dart';
 
 void main() {
   late AppDatabase db;
   late ProviderContainer container;
+  late FakeNarrationService narration;
 
   setUp(() async {
+    narration = FakeNarrationService();
     db = AppDatabase(NativeDatabase.memory());
     await db.into(db.profiles).insert(ProfilesCompanion.insert(
         id: 'raka', nickname: 'Raka', avatarId: 'avatar-01', grade: 2,
@@ -36,6 +41,8 @@ void main() {
       appDatabaseProvider.overrideWithValue(db),
       storyRepositoryProvider.overrideWithValue(AssetStoryRepository(
           bundle: FixtureAssetBundle(), useIsolate: false)),
+      narrationProvider.overrideWith((ref, storyId) => narration),
+      ttsAvailableProvider.overrideWith((ref) async => true),
     ]);
     if (profileId != null) {
       container.read(activeProfileIdProvider.notifier).select(profileId);
@@ -53,8 +60,11 @@ void main() {
       .uri
       .path;
 
-  String pageText(WidgetTester tester) =>
-      tester.widget<Text>(find.byKey(const ValueKey('page-text'))).data!;
+  String pageText(WidgetTester tester) => tester
+      .widget<HighlightedText>(find.byKey(const ValueKey('page-text')))
+      .words
+      .map((w) => w.text)
+      .join(' ');
 
   Future<void> tapKey(WidgetTester tester, String key) async {
     await tester.tap(find.byKey(ValueKey(key)));

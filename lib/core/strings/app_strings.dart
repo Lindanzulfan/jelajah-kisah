@@ -24,6 +24,28 @@ abstract final class AppStrings {
   static const String readerLoading = 'Membuka cerita...';
   static const String backToMap = 'Kembali ke peta';
 
+  // Narasi dan pengaturan baca (BCA-01, BCA-02, BCA-07)
+  static const String narrationPlay = 'Putar suara';
+  static const String narrationPause = 'Jeda suara';
+  static const String narrationReplay = 'Ulangi suara';
+  static const String narrationFailed =
+      'Suaranya belum bisa diputar. Kamu bisa baca sendiri, ya.';
+  static const String ttsUnavailable =
+      'Suara pembaca belum ada di HP ini. Kamu bisa baca sendiri, ya.';
+  static const String settingsOpen = 'Pengaturan baca';
+  static const String settingsMode = 'Cara membaca';
+  static const String modeReadAloud = 'Dibacakan';
+  static const String modeSelfRead = 'Baca sendiri';
+  static const String settingsFontSize = 'Ukuran huruf';
+  static const String fontNormal = 'Biasa';
+  static const String fontLarge = 'Besar';
+  static const String fontLarger = 'Lebih besar';
+  static const String settingsSpeed = 'Kecepatan suara';
+  static const String speedSlow = '0,75x';
+  static const String speedNormal = '1x';
+  static const String speedFast = '1,25x';
+  static const String tapWordHint = 'Ketuk kata untuk mendengarnya.';
+
   // Pesan error yang menenangkan, tanpa detail teknis
   static const String errorGeneric = 'Ups, ada yang belum siap. Coba lagi, ya.';
   static const String errorStoryLoad =
