@@ -8,9 +8,9 @@ Status yang dipakai: `belum`, `dikerjakan`, `selesai`, `terhambat`.
 
 ## Status Sekarang
 
-- **Milestone aktif:** M3
-- **Terakhir diperbarui:** 2026-12-19
-- **Langkah berikutnya:** kerjakan M3 (narasi). Riverpod 3, `material_ui`, dan aturan batas 3 akhir masih menunggu keputusan pemilik proyek.
+- **Milestone aktif:** M3 (tinggal cek selisih sorotan di HP), lalu M4
+- **Terakhir diperbarui:** 2026-12-20
+- **Langkah berikutnya:** cek selisih sorotan kata dengan audio rekaman di HP acuan, lalu kerjakan M4 (kamus sentuh dan hotspot). Riverpod 3, `material_ui`, dan aturan batas 3 akhir masih menunggu keputusan pemilik proyek.
 
 ---
 
@@ -21,7 +21,7 @@ Status yang dipakai: `belum`, `dikerjakan`, `selesai`, `terhambat`.
 | M0 | Setup: proyek Flutter, package, tema, font Andika, router kosong, Drift, `minSdk = 26` | - | `flutter analyze` dan `flutter test` bersih, aplikasi terbuka di HP | selesai (dicek di emulator Pixel 4 Android 17; HP Android 8 RAM 2 GB dicek di M8) |
 | M1 | Format cerita: domain, parser, validator, cerita uji, `tool/validate_stories.dart` | - | Setiap aturan di `docs/04-format-cerita.md` bagian 5 punya test | selesai |
 | M2 | Pembaca dasar: gambar, teks, Lanjut dan Kembali, cabang, simpan posisi | BCA-05, BCA-08 | Cerita uji bisa dibaca sampai halaman `end` lewat dua cabang berbeda | selesai (widget test; belum ada cerita di `assets/` untuk dicoba di emulator) |
-| M3 | Narasi: TTS, file audio, sorotan kata, mode Dibacakan dan Baca sendiri, kecepatan dan ukuran huruf | BCA-01, BCA-02, BCA-07 | Selisih sorotan kata ≤ 150 ms di HP acuan | belum |
+| M3 | Narasi: TTS, file audio, sorotan kata, mode Dibacakan dan Baca sendiri, kecepatan dan ukuran huruf | BCA-01, BCA-02, BCA-07 | Selisih sorotan kata ≤ 150 ms di HP acuan | dikerjakan (fitur dan test selesai; selisih ≤ 150 ms perlu dicek di HP acuan dengan audio rekaman) |
 | M4 | Interaksi: kamus sentuh, hotspot Rive | BCA-03, BCA-04 | Ketuk kata dan hotspot berjalan tanpa patah-patah | belum |
 | M5 | Kuis, layar hadiah, Koleksi | KUI-01, KUI-02, KUI-03, KOL-01 | Aturan kuis dan kartu terpenuhi | belum |
 | M6 | Profil lokal, Peta, layar provinsi, detail cerita, Rak Buku | BRD-01, BRD-03, BRD-05, PRO-01, PRO-02 | Alur dari buka aplikasi sampai membaca berjalan tanpa jalan pintas debug | belum |
@@ -41,13 +41,13 @@ Setiap kebutuhan punya minimal satu test yang namanya diawali kode PRD, misalnya
 | BRD-01 | Peta dengan pin provinsi, provinsi berubah warna setelah cerita pertama selesai | M6 | | | belum |
 | BRD-03 | Tidak ada cerita dikunci, label "Tantangan" untuk cerita di atas jenjang | M6 | | | belum |
 | BRD-05 | Navigasi bawah dengan ikon dan label suara. Prototipe: 3 tab (Peta, Rak Buku, Koleksi) | M6 | | | belum |
-| BCA-01 | Narasi dengan sorotan kata | M3 | | | belum |
-| BCA-02 | Mode Dibacakan dan Baca sendiri | M3 | | | belum |
+| BCA-01 | Narasi dengan sorotan kata | M3 | `reader/data/narration/`, `reader/domain/word_index.dart`, `page_speech.dart`, `highlighted_text.dart`, `narration_controller.dart` | `word_index_test.dart`, `tts_narration_test.dart`, `reader_narration_test.dart` | selesai (selisih ≤ 150 ms perlu dicek di HP) |
+| BCA-02 | Mode Dibacakan dan Baca sendiri | M3 | `reader/domain/reader_settings.dart`, `narration_controller.dart`, `reader_settings_sheet.dart` | `reader_narration_test.dart`, `word_index_test.dart` | selesai |
 | BCA-03 | Kamus sentuh: arti, gambar, pengucapan | M4 | | | belum |
 | BCA-04 | Hotspot ilustrasi, minimal 3 per cerita | M4 | | | belum |
 | BCA-05 | Cerita bercabang, maksimal 3 akhir | M2 | `reader/domain/reader_navigation.dart`, `reader/presentation/reader_controller.dart`, `choice_panel.dart` | `reader_navigation_test.dart`, `reader_screen_test.dart` | selesai (batas 3 akhir belum divalidasi, lihat Masalah Terbuka) |
 | BCA-06 | Mini-game template urutkan kejadian | M7 | | | belum |
-| BCA-07 | Ukuran huruf 3 tingkat dan kecepatan narasi 0,75x / 1x / 1,25x | M3 | | | belum |
+| BCA-07 | Ukuran huruf 3 tingkat dan kecepatan narasi 0,75x / 1x / 1,25x | M3 | `reader/data/narration/narration_speed.dart`, `reader_settings_controller.dart`, `reader_settings_sheet.dart` | `word_index_test.dart`, `tts_narration_test.dart`, `reader_narration_test.dart` | selesai |
 | BCA-08 | Simpan posisi halaman dan lanjutkan | M2 | `reader/data/drift_progress_repository.dart`, `reader_controller.dart` | `drift_progress_repository_test.dart`, `reader_navigation_test.dart`, `reader_screen_test.dart` | selesai |
 | KUI-01 | Kuis 3–5 soal: literal, inferensial, reflektif | M5 | | | belum |
 | KUI-02 | Soal dibacakan otomatis untuk jenjang A dan B | M5 | | | belum |
@@ -79,6 +79,8 @@ Kode `PRO-xx` khusus prototipe dan tidak ada di PRD.
 | 2026-12-19 | Flutter 3.50 menandai `package:flutter/material.dart` deprecated. Kode memakai package resmi `material_ui`, yang belum ada di daftar `dependencies.instructions.md`. | Tanpa package ini `flutter analyze` tidak bersih | menunggu persetujuan pemilik proyek |
 | 2026-12-19 | Skrip setup `rive_native` gagal di Windows karena path folder pengguna mengandung spasi. Diakali dengan mengunduh library native Rive langsung ke pub cache. | Build Android gagal lagi di komputer lain atau setelah pub cache dibersihkan | terbuka |
 | 2026-12-19 | BCA-05 membatasi maksimal 3 akhir per cerita, tetapi aturan ini tidak ada di `docs/04-format-cerita.md` bagian 5, jadi validator belum mengeceknya. Menambah aturan validasi berarti mengubah spesifikasi format. | Cerita dengan 4 akhir atau lebih tetap lolos validator | menunggu persetujuan pemilik proyek |
+| 2026-12-20 | `AudioFileNarration` (`just_audio` + `Ticker`) belum punya test otomatis dan belum dicoba, karena belum ada file audio rekaman. Logika sorotannya (`wordIndexAt`) sudah ditest. | Selisih ≤ 150 ms belum terbukti | terbuka |
+| 2026-12-20 | Ukuran huruf dan kecepatan narasi disimpan di memori saja. Penyimpanan ke kolom `fontScale` dan `narrationSpeed` di tabel profiles menunggu profil di M6. | Pengaturan kembali ke bawaan saat aplikasi dibuka ulang | terbuka |
 | 2026-12-19 | Posisi baca hanya disimpan jika ada profil aktif. Pemilihan profil baru dibuat di M6, jadi sebelum itu aplikasi tidak menyimpan posisi. | BCA-08 hanya terbukti lewat test sampai M6 selesai | terbuka |
 | 2026-12-19 | `just_audio` (media3) menambah izin `ACCESS_NETWORK_STATE` di manifest gabungan. Izin `INTERNET` hanya ada di manifest debug dan profile. | Tidak melanggar D-002, tetapi bisa dihapus lewat `tools:node="remove"` jika diinginkan | terbuka |
 
@@ -87,6 +89,14 @@ Kode `PRO-xx` khusus prototipe dan tidak ada di PRD.
 ## Log Sesi
 
 Entri terbaru di paling atas. Simpan 15 entri terakhir. Ringkas entri yang lebih lama menjadi satu baris di bagian bawah.
+
+### [2026-12-20] M3: narasi dan sorotan kata
+- Dikerjakan: `NarrationService` dengan `TtsNarration` (`id-ID`, dibacakan per kalimat supaya progres tidak berhenti setelah tanda titik, jeda mengulang kalimat), `AudioFileNarration` (`just_audio` + `audio_session`, `Ticker` untuk posisi per frame), `PageNarration` (memilih audio atau TTS per halaman, D-004), `narration_speed.dart`. Fungsi murni `wordIndexAt` (binary search), pemetaan offset TTS ke kata, `speakableWord`. `NarrationController`: putar otomatis di mode Dibacakan, tanpa pindah halaman otomatis, jeda/lanjut/ulangi, pertanyaan dan pilihan cabang ikut dibacakan, narasi gagal membuat halaman pindah ke Baca sendiri, cek suara `id-ID`. `HighlightedText` (`ValueListenableBuilder` + `RepaintBoundary`, sorotan latar + garis bawah, ketuk kata di mode Baca sendiri). `ReaderSettingsSheet` untuk mode, ukuran huruf, dan kecepatan. `FakeNarrationService` di `test/fakes/`.
+- Kode PRD yang terpenuhi: BCA-01 (kecuali cek selisih di HP), BCA-02, BCA-07.
+- Hasil perintah: flutter analyze (No issues found), flutter test (114 lulus), validate_stories (0 cerita, 0 error).
+- Dicek di emulator Pixel 4 (Android 17), memakai salinan cerita uji di `assets/` yang sudah dibatalkan dan tidak di-commit: TTS bahasa Indonesia berbunyi, sorotan berpindah dari kata pertama ke kata terakhir, lembar pengaturan berfungsi, huruf "Lebih besar" dan mode Baca sendiri diterapkan.
+- Belum selesai / masalah: selisih sorotan ≤ 150 ms dengan audio rekaman (butuh file audio dan HP acuan). Pengaturan belum disimpan per profil (M6).
+- Langkah berikutnya: M4.
 
 ### [2026-12-19] M2: pembaca dasar
 - Dikerjakan: `StoryRepository` + `AssetStoryRepository` (parse dan validasi di `Isolate.run`), `ProgressRepository` + `DriftProgressRepository`, navigasi murni `reader_navigation.dart` (next, cabang, kembali, pulihkan jalur), `ReaderController` (AsyncNotifier family), `ReaderScreen` (potret: ilustrasi atas; lanskap: ilustrasi kiri 60%), `ChoicePanel`, `ReaderNavBar`, `StoryIllustration` dengan ilustrasi pengganti, `ErrorView`, precache gambar halaman berikutnya. Rute `/story/:storyId/read` dan `/story/:storyId/quiz` (kuis masih kosong, M5). `activeProfileIdProvider` sementara bernilai null sampai M6.

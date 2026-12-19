@@ -118,6 +118,14 @@ class NarrationController extends Notifier<NarrationState> {
     state = state.copyWith(status: NarrationStatus.playing);
     try {
       await _narration.playPage(page);
+      // Halaman cabang: pertanyaan dan setiap pilihan ikut dibacakan.
+      final choice = page.choice;
+      if (choice != null && !state.ttsUnavailable) {
+        for (final text in [choice.prompt, ...choice.options.map((o) => o.label)]) {
+          if (!ref.mounted || token != _token) return;
+          await _narration.speak(text);
+        }
+      }
     } on NarrationFailure catch (e) {
       debugPrint('Narasi ${page.id} gagal, pindah ke Baca sendiri: $e');
       if (ref.mounted && token == _token) {

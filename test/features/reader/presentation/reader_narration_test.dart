@@ -45,6 +45,24 @@ void main() {
     expect(h.narration.playedPages, ['p01', 'p02', 'p01']);
   });
 
+  testWidgets('BCA-05: di mode Dibacakan, pertanyaan dan pilihan cabang ikut dibacakan',
+      (tester) async {
+    final h = ReaderHarness();
+    await h.open(tester);
+    await h.tapKey(tester, 'reader-next');
+    await h.tapKey(tester, 'reader-next');
+    expect(h.narration.playedPages.last, 'p03');
+    expect(h.narration.spoken, isEmpty, reason: 'menunggu narasi halaman selesai');
+
+    h.narration.finishPage();
+    await tester.pumpAndSettle();
+    expect(h.narration.spoken, [
+      'Jalan mana yang dipilih Tokoh Uji?',
+      'Jalan ke jembatan',
+      'Jalan ke perahu',
+    ]);
+  });
+
   testWidgets('BCA-02: tombol jeda, lanjutkan, dan ulangi narasi', (tester) async {
     final h = ReaderHarness();
     await h.open(tester);

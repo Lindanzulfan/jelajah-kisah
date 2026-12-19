@@ -44,7 +44,6 @@ abstract final class AppStrings {
   static const String speedSlow = '0,75x';
   static const String speedNormal = '1x';
   static const String speedFast = '1,25x';
-  static const String tapWordHint = 'Ketuk kata untuk mendengarnya.';
 
   // Pesan error yang menenangkan, tanpa detail teknis
   static const String errorGeneric = 'Ups, ada yang belum siap. Coba lagi, ya.';
