@@ -44,6 +44,14 @@ abstract final class AppTheme {
           textStyle: buttonText,
         ),
       ),
+      // Tombol sekunder (Baca sendiri, Kembali, Baca lagi) sama besar dengan
+      // tombol utama, supaya mudah dibaca dan diketuk anak.
+      outlinedButtonTheme: OutlinedButtonThemeData(
+        style: OutlinedButton.styleFrom(
+          minimumSize: buttonSize,
+          textStyle: buttonText,
+        ),
+      ),
       navigationBarTheme: const NavigationBarThemeData(
         height: 80,
         labelTextStyle: WidgetStatePropertyAll(

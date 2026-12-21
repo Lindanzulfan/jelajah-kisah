@@ -27,6 +27,7 @@ class ReaderHarness {
     this.ttsAvailable = true,
     this.overrides = const {},
     this.withProfile = false,
+    this.activateProfile = true,
   }) : narration = FakeNarrationService(failPages: failPages);
 
   final FakeNarrationService narration;
@@ -37,8 +38,10 @@ class ReaderHarness {
   /// Isi pengganti file fixture, misalnya story.json dengan halaman beraudio.
   final Map<String, String> overrides;
 
-  /// Membuat profil `raka` dan menjadikannya profil aktif.
+  /// Membuat profil `raka` (kelas 2, jenjang B) dan, jika [activateProfile],
+  /// menjadikannya profil aktif.
   final bool withProfile;
+  final bool activateProfile;
   late final AppDatabase db;
   late final ProviderContainer container;
 
@@ -64,7 +67,9 @@ class ReaderHarness {
       container.dispose();
       await db.close();
     });
-    if (withProfile) container.read(activeProfileIdProvider.notifier).select('raka');
+    if (withProfile && activateProfile) {
+      container.read(activeProfileIdProvider.notifier).select('raka');
+    }
     await tester.pumpWidget(UncontrolledProviderScope(
         container: container, child: const JelajahKisahApp()));
     await go(tester, location);
@@ -75,8 +80,9 @@ class ReaderHarness {
     await tester.pumpAndSettle();
   }
 
+  /// Lokasi layar paling atas, termasuk rute yang dibuka lewat `push`.
   String get currentPath =>
-      container.read(appRouterProvider).routerDelegate.currentConfiguration.uri.path;
+      container.read(appRouterProvider).state.matchedLocation;
 
   HighlightedText text(WidgetTester tester) =>
       tester.widget<HighlightedText>(find.byKey(const ValueKey('page-text')));

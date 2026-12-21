@@ -5,6 +5,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../../core/database/app_database.dart' hide ReadingProgress;
 import '../../../core/database/database_provider.dart';
+import '../../profile/data/active_profile_provider.dart';
 import '../domain/progress_repository.dart';
 
 /// Implementasi [ProgressRepository] dengan Drift. Data hanya di perangkat.
@@ -86,3 +87,10 @@ class DriftProgressRepository implements ProgressRepository {
 
 final progressRepositoryProvider = Provider<ProgressRepository>(
     (ref) => DriftProgressRepository(ref.watch(appDatabaseProvider)));
+
+/// Semua progres baca profil aktif, terbaru di atas. Kosong tanpa profil.
+final profileProgressProvider = StreamProvider<List<ReadingProgress>>((ref) {
+  final profileId = ref.watch(activeProfileIdProvider);
+  if (profileId == null) return Stream.value(const []);
+  return ref.watch(progressRepositoryProvider).watchAll(profileId);
+});

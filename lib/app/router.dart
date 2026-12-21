@@ -5,12 +5,15 @@ import '../features/collection/presentation/collection_screen.dart';
 import '../features/collection/presentation/reward_screen.dart';
 import '../features/library/presentation/library_screen.dart';
 import '../features/map/presentation/map_screen.dart';
+import '../features/map/presentation/province_screen.dart';
+import '../features/profile/presentation/new_profile_screen.dart';
 import '../features/profile/presentation/profile_screen.dart';
 import '../features/quiz/presentation/quiz_screen.dart';
 import '../features/reader/presentation/reader_screen.dart';
+import '../features/story/presentation/story_detail_screen.dart';
 import 'home_shell.dart';
 
-/// Rute aplikasi (AGENTS.md bagian 8). Rute cerita ditambah di M2 dan seterusnya.
+/// Rute aplikasi (AGENTS.md bagian 8).
 final appRouterProvider = Provider<GoRouter>((ref) {
   final router = GoRouter(
     initialLocation: '/',
@@ -39,6 +42,20 @@ final appRouterProvider = Provider<GoRouter>((ref) {
             ),
           ]),
         ],
+      ),
+      GoRoute(
+        path: '/profile/new',
+        builder: (context, state) => const NewProfileScreen(),
+      ),
+      GoRoute(
+        path: '/province/:provinceId',
+        builder: (context, state) =>
+            ProvinceScreen(provinceId: state.pathParameters['provinceId']!),
+      ),
+      GoRoute(
+        path: '/story/:storyId',
+        builder: (context, state) =>
+            StoryDetailScreen(storyId: state.pathParameters['storyId']!),
       ),
       GoRoute(
         path: '/story/:storyId/read',
