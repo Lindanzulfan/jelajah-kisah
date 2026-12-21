@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "storyId": "gerong-dan-ora",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "literal",
+      "prompt": "Ora keluar dari apa?",
+      "options": [
+        "Telur",
+        "Kelapa",
+        "Batu"
+      ],
+      "answer": 0,
+      "explanation": "Ora keluar dari telur yang menetas. Krak!",
+      "hintPage": "p05"
+    },
+    {
+      "id": "q2",
+      "type": "literal",
+      "prompt": "Siapa saudara kembar Gerong?",
+      "options": [
+        "Ora si komodo",
+        "Seekor rusa",
+        "Seekor burung"
+      ],
+      "answer": 0,
+      "explanation": "Gerong dan Ora lahir dari ibu yang sama, Putri Naga.",
+      "hintPage": "p03"
+    },
+    {
+      "id": "q3",
+      "type": "inferential",
+      "prompt": "Kenapa Gerong tidak jadi melempar tombaknya?",
+      "options": [
+        "Komodo itu saudaranya",
+        "Tombaknya patah",
+        "Gerong mengantuk"
+      ],
+      "answer": 0,
+      "explanation": "Putri Naga memberi tahu Gerong bahwa komodo itu Ora, saudara kembarnya.",
+      "hintPage": "p10"
+    },
+    {
+      "id": "q4",
+      "type": "reflective",
+      "prompt": "Bagaimana caramu menyayangi hewan?",
+      "options": [
+        "Memberinya makan",
+        "Tidak menyakitinya",
+        "Menjaga tempat tinggalnya"
+      ]
+    }
+  ]
+}

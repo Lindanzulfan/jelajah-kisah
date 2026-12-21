@@ -2,7 +2,7 @@
 
 Aplikasi Android untuk membaca cerita rakyat Nusantara, ditujukan untuk anak usia 5–12 tahun. Anak memilih cerita di peta Indonesia, membaca dengan narasi dan sorotan kata, menyentuh ilustrasi, memilih jalan cerita, menjawab kuis, lalu mendapat kartu tokoh.
 
-**Status: prototipe.** Repo ini berisi dokumen perencanaan dan dokumen untuk AI coding agent. Kode Flutter-nya belum ada.
+**Status: prototipe.** Repo ini berisi dokumen perencanaan, dokumen untuk AI coding agent, dan naskah 3 cerita di `assets/stories/`. Kode Flutter-nya belum ada.
 
 ## Dokumen
 
@@ -13,6 +13,7 @@ Aplikasi Android untuk membaca cerita rakyat Nusantara, ditujukan untuk anak usi
 | [docs/01-user-flow.md](docs/01-user-flow.md) | Alur layar |
 | [docs/03-tech-stack.md](docs/03-tech-stack.md) | Pilihan teknologi |
 | [docs/04-format-cerita.md](docs/04-format-cerita.md) | Format data cerita |
+| [docs/konten/](docs/konten/README.md) | Naskah 3 cerita prototipe, brief ilustrasi, dan daftar aset |
 | [docs/DECISIONS.md](docs/DECISIONS.md) | Keputusan yang berlaku dan yang ditunda |
 | [docs/PROGRESS.md](docs/PROGRESS.md) | Status milestone dan pelacakan kebutuhan |
 | [AGENTS.md](AGENTS.md) | Aturan utama untuk AI coding agent |

@@ -70,6 +70,7 @@ Jika sebuah tugas butuh salah satu hal di atas, berhenti dan tanyakan.
 | `docs/01-user-flow.md` | Alur layar dan kasus khusus | Sebelum membuat atau mengubah layar |
 | `docs/03-tech-stack.md` | Alasan pilihan teknologi, aturan performa | Sebelum menambah package atau mengubah arsitektur |
 | `docs/04-format-cerita.md` | Spesifikasi `index.json`, `story.json`, `quiz.json` | Sebelum menyentuh data cerita, parser, atau validator |
+| `docs/konten/` | Naskah, brief ilustrasi, dan daftar aset 3 cerita prototipe | Sebelum mengubah isi cerita atau aset |
 
 ---
 

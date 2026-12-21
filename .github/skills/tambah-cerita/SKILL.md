@@ -28,8 +28,9 @@ Jika salah satu belum ada, tanyakan dulu. **Jangan mengarang fakta budaya atau v
 7. Tambahkan entri cerita di `assets/stories/index.json`. Tambahkan provinsi jika belum ada, dengan `mapX` dan `mapY` perkiraan.
 8. Daftarkan semua subfolder cerita di `pubspec.yaml`.
 9. Jalankan `dart run tool/validate_stories.dart --draft` dan perbaiki semua masalah selain file yang belum ada.
-10. Perbarui tabel Konten di `docs/PROGRESS.md`. Status tinjauan pedagogi dan budaya: `belum`.
-11. Laporkan:
+10. Buat `docs/konten/<id>.md` dengan susunan yang sama seperti `docs/konten/timun-mas.md`: tabel ringkas, catatan untuk peninjau, naskah per halaman dengan brief ilustrasi dan zona hotspot, kamus, kuis, dan daftar aset. Tambahkan baris cerita di `docs/konten/README.md`.
+11. Perbarui tabel Konten di `docs/PROGRESS.md`. Status tinjauan pedagogi dan budaya: `belum`.
+12. Laporkan:
     - Jumlah halaman dan kata per halaman.
     - Daftar aset yang masih dibutuhkan (ilustrasi per halaman, gambar kamus, kartu tokoh, audio, Rive), lengkap dengan nama file.
     - Bagian naskah yang perlu dicek peninjau budaya.

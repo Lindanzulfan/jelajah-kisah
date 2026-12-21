@@ -9,8 +9,8 @@ Status yang dipakai: `belum`, `dikerjakan`, `selesai`, `terhambat`.
 ## Status Sekarang
 
 - **Milestone aktif:** M0
-- **Terakhir diperbarui:** (belum ada sesi)
-- **Langkah berikutnya:** buat proyek Flutter dan kerjakan M0.
+- **Terakhir diperbarui:** 2026-12-21
+- **Langkah berikutnya:** buat proyek Flutter dan kerjakan M0. Saat M0, daftarkan folder aset di `pubspec.yaml` sesuai blok di `docs/konten/README.md`.
 
 ---
 
@@ -64,10 +64,12 @@ Kode `PRO-xx` khusus prototipe dan tidak ada di PRD.
 
 | Cerita | Provinsi | Jenjang | Bercabang | Teks | Ilustrasi | Audio | Tinjauan pedagogi | Tinjauan budaya |
 |---|---|---|---|---|---|---|---|---|
-| cerita-uji (fixture test) | - | B | Ya | selesai | pengganti | TTS | - | - |
-| (cerita 1) | | A | | belum | belum | TTS | belum | belum |
-| (cerita 2) | | B | | belum | belum | TTS | belum | belum |
-| (cerita 3) | | C | | belum | belum | TTS | belum | belum |
+| cerita-uji (fixture test) | - | B | Ya | belum (dibuat di M1) | pengganti | TTS | - | - |
+| Gerong dan Ora (`gerong-dan-ora`) | Nusa Tenggara Timur | A | Tidak | draf | belum | TTS | belum | belum |
+| Timun Mas (`timun-mas`), ada mini-game | Jawa Tengah | B | Tidak | draf | belum | TTS | belum | belum |
+| Malin Kundang (`malin-kundang`) | Sumatera Barat | C | Ya, di p11 | draf | belum | TTS | belum | belum |
+
+Naskah, brief ilustrasi, dan daftar aset per cerita ada di `docs/konten/`.
 
 ---
 
@@ -75,13 +77,21 @@ Kode `PRO-xx` khusus prototipe dan tidak ada di PRD.
 
 | Tanggal | Masalah | Dampak | Status |
 |---|---|---|---|
-| | | | |
+| 2026-12-21 | Ilustrasi, efek suara, animasi Rive, peta, avatar, dan font belum ada. Daftarnya di `docs/konten/README.md`. | Aplikasi memakai ilustrasi pengganti. Validator dijalankan dengan `--draft` sampai aset lengkap. | terbuka |
+| 2026-12-21 | Pilihan cerita dan akhir khayalan Malin Kundang menunggu persetujuan pemilik proyek dan tinjauan budaya. | Naskah bisa berubah. Kode tidak boleh bergantung pada isi cerita tertentu. | terbuka |
 
 ---
 
 ## Log Sesi
 
 Entri terbaru di paling atas. Simpan 15 entri terakhir. Ringkas entri yang lebih lama menjadi satu baris di bagian bawah.
+
+### [2026-12-21] Konten: naskah 3 cerita prototipe (draf)
+- Dikerjakan: `assets/stories/index.json`, `story.json` dan `quiz.json` untuk Gerong dan Ora (A), Timun Mas (B), Malin Kundang (C). Naskah dan brief ilustrasi di `docs/konten/`. Folder aset dibuat dengan `.gitkeep`.
+- Kode PRD yang terpenuhi: belum ada (konten saja). Data mendukung BCA-03, BCA-04, BCA-05, BCA-06, KUI-01.
+- Hasil pengecekan: aturan 1–10 dan 13 di `docs/04-format-cerita.md` bagian 5 lulus untuk ketiga cerita (dicek dengan skrip sementara, `tool/validate_stories.dart` belum ada). Aturan 11: 81 file aset belum ada. Aturan 12: menunggu `pubspec.yaml`.
+- Belum selesai / masalah: aset gambar dan suara, tinjauan pedagogi dan budaya.
+- Langkah berikutnya: M0.
 
 <!-- Templat entri:
 ### [YYYY-MM-DD] Mx: judul singkat
