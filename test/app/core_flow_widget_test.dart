@@ -2,6 +2,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:jelajah_kisah/core/strings/app_strings.dart';
 import 'package:material_ui/material_ui.dart';
 
+import '../features/minigame/sequence/solve_sequence.dart';
 import '../features/reader/presentation/reader_harness.dart';
 
 /// M6: alur dari buka aplikasi sampai Koleksi hanya lewat ketukan, tanpa
@@ -43,6 +44,11 @@ void main() {
       // Baca lewat cabang pertama sampai akhir.
       await tap(tester, h, 'reader-next');
       await tap(tester, h, 'reader-next');
+
+      // Mini-game setelah p02 (BCA-06).
+      expect(h.currentPath, '/story/cerita-uji/minigame/p02');
+      await solveSequence(tester);
+      expect(h.currentPath, '/story/cerita-uji/read');
       await tap(tester, h, 'choice-0');
       await tap(tester, h, 'reader-finish');
 

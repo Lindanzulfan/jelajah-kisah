@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "storyId": "malin-kundang",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "literal",
+      "prompt": "Bagaimana Mande Rubayah mengenali Malin Kundang?",
+      "options": [
+        "Dari bekas luka di lengan kanannya",
+        "Dari suaranya",
+        "Dari nama kapalnya"
+      ],
+      "answer": 0,
+      "explanation": "Mande Rubayah melihat bekas luka di lengan kanan Malin. Luka itu ia rawat saat Malin masih kecil.",
+      "hintPage": "p10"
+    },
+    {
+      "id": "q2",
+      "type": "literal",
+      "prompt": "Apa pekerjaan Malin setelah sukses di perantauan?",
+      "options": [
+        "Saudagar kaya",
+        "Nelayan",
+        "Petani"
+      ],
+      "answer": 0,
+      "explanation": "Malin menjadi saudagar kaya yang memiliki banyak kapal dan anak buah.",
+      "hintPage": "p06"
+    },
+    {
+      "id": "q3",
+      "type": "inferential",
+      "prompt": "Mengapa Malin terdiam saat istrinya bertanya?",
+      "options": [
+        "Ia malu karena ibunya terlihat miskin",
+        "Ia tidak mendengar pertanyaan istrinya",
+        "Ia sedang marah kepada anak buahnya"
+      ],
+      "answer": 0,
+      "explanation": "Malin malu di depan istri dan anak buahnya karena ibunya berbaju lusuh dan terlihat miskin.",
+      "hintPage": "p11"
+    },
+    {
+      "id": "q4",
+      "type": "inferential",
+      "prompt": "Apa yang menunjukkan bahwa Mande Rubayah sangat menyayangi Malin?",
+      "options": [
+        "Ia menunggu Malin di pantai selama bertahun-tahun",
+        "Ia menjual rumahnya",
+        "Ia pindah ke kampung lain"
+      ],
+      "answer": 0,
+      "explanation": "Hampir setiap hari Mande Rubayah menunggu di pantai dan tidak pernah berhenti berdoa untuk Malin.",
+      "hintPage": "p08"
+    },
+    {
+      "id": "q5",
+      "type": "reflective",
+      "prompt": "Menurutmu, apa cara terbaik untuk menghormati orang tua?",
+      "options": [
+        "Berkata sopan",
+        "Membantu pekerjaan di rumah",
+        "Menepati janji kepada mereka"
+      ]
+    }
+  ]
+}

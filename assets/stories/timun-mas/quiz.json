@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "storyId": "timun-mas",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "literal",
+      "prompt": "Apa yang diberikan Buto Ijo kepada Mbok Srini?",
+      "options": [
+        "Sebutir biji timun",
+        "Sebuah kantong ajaib",
+        "Seekor ayam"
+      ],
+      "answer": 0,
+      "explanation": "Buto Ijo memberikan sebutir biji timun. Dari biji itu tumbuh timun emas berisi bayi.",
+      "hintPage": "p03"
+    },
+    {
+      "id": "q2",
+      "type": "literal",
+      "prompt": "Benda apa yang berubah menjadi hutan bambu?",
+      "options": [
+        "Jarum",
+        "Garam",
+        "Terasi"
+      ],
+      "answer": 0,
+      "explanation": "Jarum-jarum yang dilempar Timun Mas berubah menjadi hutan bambu.",
+      "hintPage": "p09"
+    },
+    {
+      "id": "q3",
+      "type": "inferential",
+      "prompt": "Mengapa Mbok Srini pergi menemui pertapa?",
+      "options": [
+        "Ia ingin melindungi Timun Mas dari Buto Ijo",
+        "Ia ingin membeli timun",
+        "Ia ingin belajar memasak"
+      ],
+      "answer": 0,
+      "explanation": "Mbok Srini cemas karena Buto Ijo akan datang menagih janji. Ia mencari cara untuk menyelamatkan Timun Mas.",
+      "hintPage": "p05"
+    },
+    {
+      "id": "q4",
+      "type": "inferential",
+      "prompt": "Mengapa ladang timun membantu Timun Mas?",
+      "options": [
+        "Buto Ijo berhenti untuk makan timun",
+        "Buto Ijo tertidur di ladang",
+        "Buto Ijo tersesat di ladang"
+      ],
+      "answer": 0,
+      "explanation": "Buto Ijo berhenti dan makan timun dengan lahap, jadi Timun Mas punya waktu untuk berlari.",
+      "hintPage": "p08"
+    },
+    {
+      "id": "q5",
+      "type": "reflective",
+      "prompt": "Jika kamu jadi Timun Mas, bagaimana perasaanmu saat dikejar Buto Ijo?",
+      "options": [
+        "Takut",
+        "Berani",
+        "Bingung"
+      ]
+    }
+  ]
+}

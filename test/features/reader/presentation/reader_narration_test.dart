@@ -8,6 +8,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../../story/story_fixture.dart';
 import 'reader_harness.dart';
+import '../../minigame/sequence/solve_sequence.dart';
 
 void main() {
   testWidgets('BCA-01: HighlightedText menyorot kata yang sedang dibacakan',
@@ -51,6 +52,9 @@ void main() {
     await h.open(tester);
     await h.tapKey(tester, 'reader-next');
     await h.tapKey(tester, 'reader-next');
+    await solveSequence(tester);
+    // Ucapan mini-game (perintah, nama kartu) bukan bagian test ini.
+    h.narration.spoken.clear();
     expect(h.narration.playedPages.last, 'p03');
     expect(h.narration.spoken, isEmpty, reason: 'menunggu narasi halaman selesai');
 
@@ -110,6 +114,10 @@ void main() {
 
   testWidgets('BCA-07: ukuran huruf 3 tingkat dan kecepatan narasi dari pengaturan',
       (tester) async {
+    // Ukuran HP. Di tablet huruf dibesarkan lagi (reader_layout_test.dart).
+    tester.view.physicalSize = const Size(360, 640);
+    tester.view.devicePixelRatio = 1.0;
+    addTearDown(tester.view.reset);
     final h = ReaderHarness();
     await h.open(tester);
     expect(h.text(tester).style.fontSize, 24, reason: 'jenjang B');

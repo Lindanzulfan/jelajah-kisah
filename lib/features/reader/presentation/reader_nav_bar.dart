@@ -36,27 +36,55 @@ class ReaderNavBar extends StatelessWidget {
           const SizedBox(width: 8),
           if (isEnd || showNext)
             Expanded(
-              child: FittedBox(
-                fit: BoxFit.scaleDown,
+              child: Align(
                 alignment: Alignment.centerRight,
                 child: isEnd
-                    ? FilledButton.icon(
+                    ? _mainButton(
                         key: const ValueKey('reader-finish'),
+                        compact: compact,
                         onPressed: onFinish,
-                        icon: const Icon(Icons.emoji_events_rounded, size: 32),
-                        label: const Text(AppStrings.readerToQuiz),
+                        icon: Icons.emoji_events_rounded,
+                        label: AppStrings.readerToQuiz,
                       )
-                    : FilledButton.icon(
+                    : _mainButton(
                         key: const ValueKey('reader-next'),
+                        compact: compact,
                         onPressed: onNext,
-                        icon: const Icon(Icons.arrow_forward_rounded, size: 32),
-                        label: const Text(AppStrings.readerNext),
+                        icon: Icons.arrow_forward_rounded,
+                        label: AppStrings.readerNext,
                       ),
               ),
             ),
         ],
       );
     });
+  }
+
+  /// Tombol utama tetap setinggi 64 dp. Di panel sempit ikonnya disembunyikan,
+  /// dan hanya teksnya yang mengecil jika perlu.
+  Widget _mainButton({
+    required Key key,
+    required bool compact,
+    required VoidCallback onPressed,
+    required IconData icon,
+    required String label,
+  }) {
+    final text = FittedBox(fit: BoxFit.scaleDown, child: Text(label, maxLines: 1));
+    if (compact) {
+      return FilledButton(
+        key: key,
+        style: FilledButton.styleFrom(
+            padding: const EdgeInsets.symmetric(horizontal: 16)),
+        onPressed: onPressed,
+        child: text,
+      );
+    }
+    return FilledButton.icon(
+      key: key,
+      onPressed: onPressed,
+      icon: Icon(icon, size: 32),
+      label: Text(label),
+    );
   }
 
   Widget _backButton(bool compact) {

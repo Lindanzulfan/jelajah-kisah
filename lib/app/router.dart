@@ -6,6 +6,7 @@ import '../features/collection/presentation/reward_screen.dart';
 import '../features/library/presentation/library_screen.dart';
 import '../features/map/presentation/map_screen.dart';
 import '../features/map/presentation/province_screen.dart';
+import '../features/minigame/sequence/sequence_screen.dart';
 import '../features/profile/presentation/new_profile_screen.dart';
 import '../features/profile/presentation/profile_screen.dart';
 import '../features/quiz/presentation/quiz_screen.dart';
@@ -61,6 +62,13 @@ final appRouterProvider = Provider<GoRouter>((ref) {
         path: '/story/:storyId/read',
         builder: (context, state) =>
             ReaderScreen(storyId: state.pathParameters['storyId']!),
+      ),
+      GoRoute(
+        path: '/story/:storyId/minigame/:pageId',
+        builder: (context, state) => SequenceScreen(
+          storyId: state.pathParameters['storyId']!,
+          pageId: state.pathParameters['pageId']!,
+        ),
       ),
       GoRoute(
         path: '/story/:storyId/quiz',

@@ -115,6 +115,15 @@ abstract final class AppStrings {
       'Belum ada kartu. Selesaikan cerita dan kuisnya untuk mendapat kartu tokoh.';
   static const String collectionLocked = 'Belum didapat';
 
+  // Mini-game urutkan kejadian (BCA-06)
+  static const String sequenceTitle = 'Ayo urutkan!';
+  static const String sequenceClose = 'Kembali ke cerita';
+  static const String sequenceListen = 'Dengarkan perintah';
+  static const String sequenceDone = 'Hebat! Urutannya sudah tepat.';
+  static const String sequenceContinue = 'Lanjut membaca';
+  static const String sequenceHint = 'Coba kartu ini';
+  static String sequencePlaced(String label, int number) => '$label, nomor $number';
+
   // Pesan error yang menenangkan, tanpa detail teknis
   static const String errorGeneric = 'Ups, ada yang belum siap. Coba lagi, ya.';
   static const String errorStoryLoad =

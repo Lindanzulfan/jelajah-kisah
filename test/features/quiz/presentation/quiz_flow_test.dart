@@ -7,6 +7,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../../reader/presentation/reader_harness.dart';
 import '../../story/story_fixture.dart';
+import '../../minigame/sequence/solve_sequence.dart';
 
 /// Merah dominan: komponen merah jauh di atas hijau dan biru.
 bool _isRed(Color c) => c.a > 0 && c.r > 0.6 && c.g < 0.35 && c.b < 0.35;
@@ -35,6 +36,7 @@ void expectNoPunishment(WidgetTester tester) {
 Future<void> readToQuiz(WidgetTester tester, ReaderHarness h) async {
   await h.tapKey(tester, 'reader-next');
   await h.tapKey(tester, 'reader-next');
+  await solveSequence(tester);
   await h.tapKey(tester, 'choice-0');
   await h.tapKey(tester, 'reader-finish');
 }
@@ -161,6 +163,7 @@ void main() {
     expect(h.pageText(tester), startsWith('Tokoh Uji berjalan'));
     await h.tapKey(tester, 'reader-next');
     await h.tapKey(tester, 'reader-next');
+    await solveSequence(tester);
     await h.tapKey(tester, 'choice-1');
     await h.tapKey(tester, 'reader-next');
     await h.tapKey(tester, 'reader-finish');

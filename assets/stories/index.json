@@ -1,5 +1,52 @@
 {
   "schemaVersion": 1,
-  "provinces": [],
-  "stories": []
+  "provinces": [
+    {
+      "id": "sumatera-barat",
+      "name": "Sumatera Barat",
+      "mapX": 0.12,
+      "mapY": 0.4
+    },
+    {
+      "id": "jawa-tengah",
+      "name": "Jawa Tengah",
+      "mapX": 0.33,
+      "mapY": 0.78
+    },
+    {
+      "id": "nusa-tenggara-timur",
+      "name": "Nusa Tenggara Timur",
+      "mapX": 0.54,
+      "mapY": 0.86
+    }
+  ],
+  "stories": [
+    {
+      "id": "gerong-dan-ora",
+      "path": "stories/gerong-dan-ora",
+      "title": "Gerong dan Ora",
+      "province": "nusa-tenggara-timur",
+      "level": "A",
+      "durationMin": 4,
+      "cover": "img/cover.webp"
+    },
+    {
+      "id": "timun-mas",
+      "path": "stories/timun-mas",
+      "title": "Timun Mas",
+      "province": "jawa-tengah",
+      "level": "B",
+      "durationMin": 8,
+      "cover": "img/cover.webp"
+    },
+    {
+      "id": "malin-kundang",
+      "path": "stories/malin-kundang",
+      "title": "Malin Kundang",
+      "province": "sumatera-barat",
+      "level": "C",
+      "durationMin": 14,
+      "cover": "img/cover.webp"
+    }
+  ]
 }

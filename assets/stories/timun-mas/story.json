@@ -1,0 +1,1385 @@
+{
+  "schemaVersion": 1,
+  "id": "timun-mas",
+  "title": "Timun Mas",
+  "lang": "id",
+  "level": "B",
+  "startPage": "p01",
+  "characterCard": {
+    "id": "timun-mas",
+    "name": "Timun Mas",
+    "image": "img/card.webp"
+  },
+  "dictionary": {
+    "janda": {
+      "meaning": "Perempuan yang suaminya sudah meninggal.",
+      "image": "img/dict/janda.webp"
+    },
+    "pertapa": {
+      "meaning": "Orang yang tinggal menyendiri di tempat sepi, misalnya di gunung, untuk berdoa dan merenung.",
+      "image": "img/dict/pertapa.webp"
+    },
+    "terasi": {
+      "meaning": "Bumbu dapur dari udang kecil atau ikan yang dihaluskan. Baunya tajam.",
+      "image": "img/dict/terasi.webp"
+    },
+    "menagih": {
+      "meaning": "Meminta sesuatu yang sudah dijanjikan.",
+      "image": "img/dict/menagih.webp"
+    },
+    "ladang": {
+      "meaning": "Tanah luas tempat menanam sayur, buah, atau padi.",
+      "image": "img/dict/ladang.webp"
+    },
+    "rawa": {
+      "meaning": "Tanah rendah yang selalu tergenang air dan berlumpur.",
+      "image": "img/dict/rawa.webp"
+    }
+  },
+  "pages": {
+    "p01": {
+      "image": "img/p01.webp",
+      "words": [
+        {
+          "t": "Dahulu"
+        },
+        {
+          "t": "kala,"
+        },
+        {
+          "t": "di"
+        },
+        {
+          "t": "sebuah"
+        },
+        {
+          "t": "desa"
+        },
+        {
+          "t": "di"
+        },
+        {
+          "t": "Jawa"
+        },
+        {
+          "t": "Tengah,"
+        },
+        {
+          "t": "hiduplah"
+        },
+        {
+          "t": "seorang"
+        },
+        {
+          "t": "janda",
+          "dict": "janda"
+        },
+        {
+          "t": "tua"
+        },
+        {
+          "t": "bernama"
+        },
+        {
+          "t": "Mbok"
+        },
+        {
+          "t": "Srini."
+        },
+        {
+          "t": "Ia"
+        },
+        {
+          "t": "tinggal"
+        },
+        {
+          "t": "sendirian"
+        },
+        {
+          "t": "di"
+        },
+        {
+          "t": "rumah"
+        },
+        {
+          "t": "kecil"
+        },
+        {
+          "t": "di"
+        },
+        {
+          "t": "tepi"
+        },
+        {
+          "t": "hutan."
+        },
+        {
+          "t": "Setiap"
+        },
+        {
+          "t": "hari,"
+        },
+        {
+          "t": "Mbok"
+        },
+        {
+          "t": "Srini"
+        },
+        {
+          "t": "berdoa"
+        },
+        {
+          "t": "agar"
+        },
+        {
+          "t": "diberi"
+        },
+        {
+          "t": "seorang"
+        },
+        {
+          "t": "anak."
+        }
+      ],
+      "next": "p02"
+    },
+    "p02": {
+      "image": "img/p02.webp",
+      "words": [
+        {
+          "t": "Suatu"
+        },
+        {
+          "t": "hari,"
+        },
+        {
+          "t": "datanglah"
+        },
+        {
+          "t": "raksasa"
+        },
+        {
+          "t": "hijau"
+        },
+        {
+          "t": "bernama"
+        },
+        {
+          "t": "Buto"
+        },
+        {
+          "t": "Ijo."
+        },
+        {
+          "t": "\"Aku"
+        },
+        {
+          "t": "bisa"
+        },
+        {
+          "t": "memberimu"
+        },
+        {
+          "t": "anak,\""
+        },
+        {
+          "t": "katanya."
+        },
+        {
+          "t": "\"Tetapi"
+        },
+        {
+          "t": "saat"
+        },
+        {
+          "t": "anak"
+        },
+        {
+          "t": "itu"
+        },
+        {
+          "t": "berumur"
+        },
+        {
+          "t": "tujuh"
+        },
+        {
+          "t": "belas"
+        },
+        {
+          "t": "tahun,"
+        },
+        {
+          "t": "serahkan"
+        },
+        {
+          "t": "dia"
+        },
+        {
+          "t": "kepadaku!\""
+        },
+        {
+          "t": "Mbok"
+        },
+        {
+          "t": "Srini"
+        },
+        {
+          "t": "sangat"
+        },
+        {
+          "t": "ingin"
+        },
+        {
+          "t": "punya"
+        },
+        {
+          "t": "anak."
+        },
+        {
+          "t": "Ia"
+        },
+        {
+          "t": "pun"
+        },
+        {
+          "t": "setuju."
+        }
+      ],
+      "next": "p03"
+    },
+    "p03": {
+      "image": "img/p03.webp",
+      "words": [
+        {
+          "t": "Buto"
+        },
+        {
+          "t": "Ijo"
+        },
+        {
+          "t": "memberikan"
+        },
+        {
+          "t": "sebutir"
+        },
+        {
+          "t": "biji"
+        },
+        {
+          "t": "timun."
+        },
+        {
+          "t": "Mbok"
+        },
+        {
+          "t": "Srini"
+        },
+        {
+          "t": "menanamnya"
+        },
+        {
+          "t": "dan"
+        },
+        {
+          "t": "menyiraminya"
+        },
+        {
+          "t": "setiap"
+        },
+        {
+          "t": "hari."
+        },
+        {
+          "t": "Tumbuhlah"
+        },
+        {
+          "t": "sebuah"
+        },
+        {
+          "t": "timun"
+        },
+        {
+          "t": "besar"
+        },
+        {
+          "t": "yang"
+        },
+        {
+          "t": "berwarna"
+        },
+        {
+          "t": "kuning"
+        },
+        {
+          "t": "keemasan."
+        },
+        {
+          "t": "Saat"
+        },
+        {
+          "t": "timun"
+        },
+        {
+          "t": "itu"
+        },
+        {
+          "t": "dibelah,"
+        },
+        {
+          "t": "ada"
+        },
+        {
+          "t": "seorang"
+        },
+        {
+          "t": "bayi"
+        },
+        {
+          "t": "perempuan"
+        },
+        {
+          "t": "yang"
+        },
+        {
+          "t": "cantik"
+        },
+        {
+          "t": "di"
+        },
+        {
+          "t": "dalamnya!"
+        }
+      ],
+      "hotspots": [
+        {
+          "x": 0.35,
+          "y": 0.45,
+          "w": 0.3,
+          "h": 0.3,
+          "sound": "audio/sfx-kilau.m4a"
+        }
+      ],
+      "next": "p04"
+    },
+    "p04": {
+      "image": "img/p04.webp",
+      "words": [
+        {
+          "t": "Mbok"
+        },
+        {
+          "t": "Srini"
+        },
+        {
+          "t": "menamai"
+        },
+        {
+          "t": "bayi"
+        },
+        {
+          "t": "itu"
+        },
+        {
+          "t": "Timun"
+        },
+        {
+          "t": "Mas."
+        },
+        {
+          "t": "Timun"
+        },
+        {
+          "t": "Mas"
+        },
+        {
+          "t": "tumbuh"
+        },
+        {
+          "t": "menjadi"
+        },
+        {
+          "t": "anak"
+        },
+        {
+          "t": "yang"
+        },
+        {
+          "t": "rajin,"
+        },
+        {
+          "t": "baik"
+        },
+        {
+          "t": "hati,"
+        },
+        {
+          "t": "dan"
+        },
+        {
+          "t": "pemberani."
+        },
+        {
+          "t": "Mbok"
+        },
+        {
+          "t": "Srini"
+        },
+        {
+          "t": "sangat"
+        },
+        {
+          "t": "menyayanginya."
+        },
+        {
+          "t": "Namun,"
+        },
+        {
+          "t": "setiap"
+        },
+        {
+          "t": "kali"
+        },
+        {
+          "t": "melihat"
+        },
+        {
+          "t": "Timun"
+        },
+        {
+          "t": "Mas,"
+        },
+        {
+          "t": "Mbok"
+        },
+        {
+          "t": "Srini"
+        },
+        {
+          "t": "teringat"
+        },
+        {
+          "t": "janjinya"
+        },
+        {
+          "t": "kepada"
+        },
+        {
+          "t": "Buto"
+        },
+        {
+          "t": "Ijo."
+        }
+      ],
+      "next": "p05"
+    },
+    "p05": {
+      "image": "img/p05.webp",
+      "words": [
+        {
+          "t": "Hari"
+        },
+        {
+          "t": "ulang"
+        },
+        {
+          "t": "tahun"
+        },
+        {
+          "t": "Timun"
+        },
+        {
+          "t": "Mas"
+        },
+        {
+          "t": "yang"
+        },
+        {
+          "t": "ketujuh"
+        },
+        {
+          "t": "belas"
+        },
+        {
+          "t": "semakin"
+        },
+        {
+          "t": "dekat."
+        },
+        {
+          "t": "Mbok"
+        },
+        {
+          "t": "Srini"
+        },
+        {
+          "t": "sedih"
+        },
+        {
+          "t": "dan"
+        },
+        {
+          "t": "cemas."
+        },
+        {
+          "t": "Ia"
+        },
+        {
+          "t": "pergi"
+        },
+        {
+          "t": "ke"
+        },
+        {
+          "t": "gunung"
+        },
+        {
+          "t": "untuk"
+        },
+        {
+          "t": "menemui"
+        },
+        {
+          "t": "seorang"
+        },
+        {
+          "t": "pertapa",
+          "dict": "pertapa"
+        },
+        {
+          "t": "yang"
+        },
+        {
+          "t": "bijaksana."
+        },
+        {
+          "t": "\"Tolonglah"
+        },
+        {
+          "t": "kami,\""
+        },
+        {
+          "t": "pinta"
+        },
+        {
+          "t": "Mbok"
+        },
+        {
+          "t": "Srini."
+        }
+      ],
+      "next": "p06"
+    },
+    "p06": {
+      "image": "img/p06.webp",
+      "words": [
+        {
+          "t": "Pertapa"
+        },
+        {
+          "t": "itu"
+        },
+        {
+          "t": "memberikan"
+        },
+        {
+          "t": "empat"
+        },
+        {
+          "t": "kantong"
+        },
+        {
+          "t": "kecil."
+        },
+        {
+          "t": "\"Isinya"
+        },
+        {
+          "t": "biji"
+        },
+        {
+          "t": "timun,"
+        },
+        {
+          "t": "jarum,"
+        },
+        {
+          "t": "garam,"
+        },
+        {
+          "t": "dan"
+        },
+        {
+          "t": "terasi,\"",
+          "dict": "terasi"
+        },
+        {
+          "t": "katanya."
+        },
+        {
+          "t": "\"Jika"
+        },
+        {
+          "t": "Buto"
+        },
+        {
+          "t": "Ijo"
+        },
+        {
+          "t": "mengejar"
+        },
+        {
+          "t": "Timun"
+        },
+        {
+          "t": "Mas,"
+        },
+        {
+          "t": "lemparkan"
+        },
+        {
+          "t": "isi"
+        },
+        {
+          "t": "kantong"
+        },
+        {
+          "t": "ini"
+        },
+        {
+          "t": "satu"
+        },
+        {
+          "t": "per"
+        },
+        {
+          "t": "satu.\""
+        }
+      ],
+      "next": "p07"
+    },
+    "p07": {
+      "image": "img/p07.webp",
+      "words": [
+        {
+          "t": "Hari"
+        },
+        {
+          "t": "yang"
+        },
+        {
+          "t": "ditakutkan"
+        },
+        {
+          "t": "pun"
+        },
+        {
+          "t": "tiba."
+        },
+        {
+          "t": "Bum!"
+        },
+        {
+          "t": "Bum!"
+        },
+        {
+          "t": "Bum!"
+        },
+        {
+          "t": "Tanah"
+        },
+        {
+          "t": "bergetar."
+        },
+        {
+          "t": "Buto"
+        },
+        {
+          "t": "Ijo"
+        },
+        {
+          "t": "datang"
+        },
+        {
+          "t": "menagih",
+          "dict": "menagih"
+        },
+        {
+          "t": "janji."
+        },
+        {
+          "t": "\"Mana"
+        },
+        {
+          "t": "Timun"
+        },
+        {
+          "t": "Mas?"
+        },
+        {
+          "t": "Serahkan"
+        },
+        {
+          "t": "dia"
+        },
+        {
+          "t": "kepadaku!\""
+        },
+        {
+          "t": "teriaknya."
+        },
+        {
+          "t": "Mbok"
+        },
+        {
+          "t": "Srini"
+        },
+        {
+          "t": "menyuruh"
+        },
+        {
+          "t": "Timun"
+        },
+        {
+          "t": "Mas"
+        },
+        {
+          "t": "lari"
+        },
+        {
+          "t": "lewat"
+        },
+        {
+          "t": "pintu"
+        },
+        {
+          "t": "belakang."
+        }
+      ],
+      "hotspots": [
+        {
+          "x": 0.5,
+          "y": 0.05,
+          "w": 0.45,
+          "h": 0.75,
+          "rive": "anim/buto-ijo.riv",
+          "stateMachine": "main",
+          "trigger": "tap"
+        }
+      ],
+      "next": "p08"
+    },
+    "p08": {
+      "image": "img/p08.webp",
+      "words": [
+        {
+          "t": "Timun"
+        },
+        {
+          "t": "Mas"
+        },
+        {
+          "t": "berlari"
+        },
+        {
+          "t": "secepat-cepatnya."
+        },
+        {
+          "t": "Buto"
+        },
+        {
+          "t": "Ijo"
+        },
+        {
+          "t": "melihatnya"
+        },
+        {
+          "t": "dan"
+        },
+        {
+          "t": "mengejar"
+        },
+        {
+          "t": "dengan"
+        },
+        {
+          "t": "langkah"
+        },
+        {
+          "t": "besar."
+        },
+        {
+          "t": "Timun"
+        },
+        {
+          "t": "Mas"
+        },
+        {
+          "t": "membuka"
+        },
+        {
+          "t": "kantong"
+        },
+        {
+          "t": "pertama"
+        },
+        {
+          "t": "dan"
+        },
+        {
+          "t": "melemparkan"
+        },
+        {
+          "t": "biji"
+        },
+        {
+          "t": "timun."
+        },
+        {
+          "t": "Seketika,"
+        },
+        {
+          "t": "tumbuhlah"
+        },
+        {
+          "t": "ladang",
+          "dict": "ladang"
+        },
+        {
+          "t": "timun"
+        },
+        {
+          "t": "yang"
+        },
+        {
+          "t": "luas!"
+        },
+        {
+          "t": "Buto"
+        },
+        {
+          "t": "Ijo"
+        },
+        {
+          "t": "berhenti"
+        },
+        {
+          "t": "dan"
+        },
+        {
+          "t": "makan"
+        },
+        {
+          "t": "timun"
+        },
+        {
+          "t": "dengan"
+        },
+        {
+          "t": "lahap."
+        }
+      ],
+      "hotspots": [
+        {
+          "x": 0.5,
+          "y": 0.3,
+          "w": 0.4,
+          "h": 0.5,
+          "sound": "audio/sfx-kunyah.m4a"
+        }
+      ],
+      "next": "p09"
+    },
+    "p09": {
+      "image": "img/p09.webp",
+      "words": [
+        {
+          "t": "Setelah"
+        },
+        {
+          "t": "kenyang,"
+        },
+        {
+          "t": "Buto"
+        },
+        {
+          "t": "Ijo"
+        },
+        {
+          "t": "mengejar"
+        },
+        {
+          "t": "lagi."
+        },
+        {
+          "t": "Timun"
+        },
+        {
+          "t": "Mas"
+        },
+        {
+          "t": "melemparkan"
+        },
+        {
+          "t": "jarum."
+        },
+        {
+          "t": "Jarum-jarum"
+        },
+        {
+          "t": "itu"
+        },
+        {
+          "t": "berubah"
+        },
+        {
+          "t": "menjadi"
+        },
+        {
+          "t": "hutan"
+        },
+        {
+          "t": "bambu"
+        },
+        {
+          "t": "yang"
+        },
+        {
+          "t": "lebat"
+        },
+        {
+          "t": "dan"
+        },
+        {
+          "t": "tajam."
+        },
+        {
+          "t": "Buto"
+        },
+        {
+          "t": "Ijo"
+        },
+        {
+          "t": "kesulitan"
+        },
+        {
+          "t": "melewatinya."
+        },
+        {
+          "t": "Badannya"
+        },
+        {
+          "t": "tergores,"
+        },
+        {
+          "t": "tetapi"
+        },
+        {
+          "t": "ia"
+        },
+        {
+          "t": "terus"
+        },
+        {
+          "t": "maju."
+        }
+      ],
+      "next": "p10"
+    },
+    "p10": {
+      "image": "img/p10.webp",
+      "words": [
+        {
+          "t": "Buto"
+        },
+        {
+          "t": "Ijo"
+        },
+        {
+          "t": "semakin"
+        },
+        {
+          "t": "dekat."
+        },
+        {
+          "t": "Timun"
+        },
+        {
+          "t": "Mas"
+        },
+        {
+          "t": "melemparkan"
+        },
+        {
+          "t": "garam."
+        },
+        {
+          "t": "Garam"
+        },
+        {
+          "t": "itu"
+        },
+        {
+          "t": "berubah"
+        },
+        {
+          "t": "menjadi"
+        },
+        {
+          "t": "lautan"
+        },
+        {
+          "t": "yang"
+        },
+        {
+          "t": "luas."
+        },
+        {
+          "t": "Buto"
+        },
+        {
+          "t": "Ijo"
+        },
+        {
+          "t": "harus"
+        },
+        {
+          "t": "berenang"
+        },
+        {
+          "t": "dengan"
+        },
+        {
+          "t": "susah"
+        },
+        {
+          "t": "payah."
+        },
+        {
+          "t": "Namun,"
+        },
+        {
+          "t": "ia"
+        },
+        {
+          "t": "berhasil"
+        },
+        {
+          "t": "menyeberang."
+        }
+      ],
+      "hotspots": [
+        {
+          "x": 0.0,
+          "y": 0.55,
+          "w": 1.0,
+          "h": 0.45,
+          "sound": "audio/sfx-ombak.m4a"
+        }
+      ],
+      "next": "p11"
+    },
+    "p11": {
+      "image": "img/p11.webp",
+      "words": [
+        {
+          "t": "Timun"
+        },
+        {
+          "t": "Mas"
+        },
+        {
+          "t": "hampir"
+        },
+        {
+          "t": "kehabisan"
+        },
+        {
+          "t": "tenaga."
+        },
+        {
+          "t": "Ia"
+        },
+        {
+          "t": "membuka"
+        },
+        {
+          "t": "kantong"
+        },
+        {
+          "t": "terakhir"
+        },
+        {
+          "t": "dan"
+        },
+        {
+          "t": "melemparkan"
+        },
+        {
+          "t": "terasi."
+        },
+        {
+          "t": "Terasi"
+        },
+        {
+          "t": "itu"
+        },
+        {
+          "t": "berubah"
+        },
+        {
+          "t": "menjadi"
+        },
+        {
+          "t": "rawa",
+          "dict": "rawa"
+        },
+        {
+          "t": "lumpur"
+        },
+        {
+          "t": "yang"
+        },
+        {
+          "t": "mendidih."
+        },
+        {
+          "t": "Buto"
+        },
+        {
+          "t": "Ijo"
+        },
+        {
+          "t": "tidak"
+        },
+        {
+          "t": "bisa"
+        },
+        {
+          "t": "berhenti"
+        },
+        {
+          "t": "dan"
+        },
+        {
+          "t": "tercebur"
+        },
+        {
+          "t": "ke"
+        },
+        {
+          "t": "dalamnya."
+        }
+      ],
+      "hotspots": [
+        {
+          "x": 0.4,
+          "y": 0.55,
+          "w": 0.55,
+          "h": 0.4,
+          "sound": "audio/sfx-lumpur.m4a"
+        }
+      ],
+      "next": "p12"
+    },
+    "p12": {
+      "image": "img/p12.webp",
+      "words": [
+        {
+          "t": "Buto"
+        },
+        {
+          "t": "Ijo"
+        },
+        {
+          "t": "tenggelam"
+        },
+        {
+          "t": "di"
+        },
+        {
+          "t": "dalam"
+        },
+        {
+          "t": "lumpur"
+        },
+        {
+          "t": "dan"
+        },
+        {
+          "t": "tidak"
+        },
+        {
+          "t": "pernah"
+        },
+        {
+          "t": "kembali"
+        },
+        {
+          "t": "lagi."
+        },
+        {
+          "t": "Timun"
+        },
+        {
+          "t": "Mas"
+        },
+        {
+          "t": "selamat!"
+        },
+        {
+          "t": "Ia"
+        },
+        {
+          "t": "menarik"
+        },
+        {
+          "t": "napas"
+        },
+        {
+          "t": "lega,"
+        },
+        {
+          "t": "lalu"
+        },
+        {
+          "t": "berjalan"
+        },
+        {
+          "t": "pulang."
+        }
+      ],
+      "next": "p13"
+    },
+    "p13": {
+      "image": "img/p13.webp",
+      "words": [
+        {
+          "t": "Mbok"
+        },
+        {
+          "t": "Srini"
+        },
+        {
+          "t": "memeluk"
+        },
+        {
+          "t": "Timun"
+        },
+        {
+          "t": "Mas"
+        },
+        {
+          "t": "erat-erat."
+        },
+        {
+          "t": "Mereka"
+        },
+        {
+          "t": "menangis"
+        },
+        {
+          "t": "bahagia"
+        },
+        {
+          "t": "dan"
+        },
+        {
+          "t": "mengucap"
+        },
+        {
+          "t": "syukur."
+        },
+        {
+          "t": "Sejak"
+        },
+        {
+          "t": "hari"
+        },
+        {
+          "t": "itu,"
+        },
+        {
+          "t": "Timun"
+        },
+        {
+          "t": "Mas"
+        },
+        {
+          "t": "dan"
+        },
+        {
+          "t": "Mbok"
+        },
+        {
+          "t": "Srini"
+        },
+        {
+          "t": "hidup"
+        },
+        {
+          "t": "tenang"
+        },
+        {
+          "t": "dan"
+        },
+        {
+          "t": "bahagia,"
+        },
+        {
+          "t": "tanpa"
+        },
+        {
+          "t": "rasa"
+        },
+        {
+          "t": "takut"
+        },
+        {
+          "t": "lagi."
+        },
+        {
+          "t": "Tamat."
+        }
+      ],
+      "end": true
+    }
+  },
+  "minigames": [
+    {
+      "afterPage": "p12",
+      "template": "sequence",
+      "params": {
+        "prompt": "Urutkan benda yang dilempar Timun Mas!",
+        "items": [
+          {
+            "id": "garam",
+            "label": "Garam",
+            "image": "img/mg/garam.webp"
+          },
+          {
+            "id": "timun",
+            "label": "Biji timun",
+            "image": "img/mg/timun.webp"
+          },
+          {
+            "id": "terasi",
+            "label": "Terasi",
+            "image": "img/mg/terasi.webp"
+          },
+          {
+            "id": "jarum",
+            "label": "Jarum",
+            "image": "img/mg/jarum.webp"
+          }
+        ],
+        "correctOrder": [
+          "timun",
+          "jarum",
+          "garam",
+          "terasi"
+        ]
+      }
+    }
+  ]
+}

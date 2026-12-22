@@ -8,9 +8,9 @@ Status yang dipakai: `belum`, `dikerjakan`, `selesai`, `terhambat`.
 
 ## Status Sekarang
 
-- **Milestone aktif:** M7 (M3 dan M4 tinggal dicek di HP dengan audio dan file Rive sungguhan)
+- **Milestone aktif:** M8 (M3 dan M4 tinggal dicek di HP dengan audio dan file Rive sungguhan)
 - **Terakhir diperbarui:** 2026-12-21
-- **Langkah berikutnya:** commit M6, lalu kerjakan M7 (mini-game urutkan kejadian).
+- **Langkah berikutnya:** commit M7 dan M8. Sisa M8 di luar kode: setujui keputusan konten di `docs/konten/README.md`, buat 81 file aset, tinjauan pedagogi dan budaya, cek di HP RAM 2 GB dan tablet, uji dengan 5–10 anak.
 
 ---
 
@@ -25,8 +25,8 @@ Status yang dipakai: `belum`, `dikerjakan`, `selesai`, `terhambat`.
 | M4 | Interaksi: kamus sentuh, hotspot Rive | BCA-03, BCA-04 | Ketuk kata dan hotspot berjalan tanpa patah-patah | dikerjakan (fitur dan test selesai; kelancaran dan animasi Rive sungguhan perlu dicek di HP dengan file .riv) |
 | M5 | Kuis, layar hadiah, Koleksi | KUI-01, KUI-02, KUI-03, KOL-01 | Aturan kuis dan kartu terpenuhi | selesai (penyimpanan kartu di aplikasi menunggu profil di M6) |
 | M6 | Profil lokal, Peta, layar provinsi, detail cerita, Rak Buku | BRD-01, BRD-03, BRD-05, PRO-01, PRO-02 | Alur dari buka aplikasi sampai membaca berjalan tanpa jalan pintas debug | selesai (widget test `core_flow_widget_test.dart` di HP dan tablet; dicek di emulator Pixel 4) |
-| M7 | Mini-game urutkan kejadian | BCA-06 | Mini-game muncul setelah `afterPage` dan cerita berlanjut | belum |
-| M8 | Rapikan: tata letak tablet, performa, integration test, 3 cerita asli | PRD bagian 5.1 dan 7 | Kriteria selesai prototipe di PRD bagian 5.1 terpenuhi, `core_flow_test` lulus | belum |
+| M7 | Mini-game urutkan kejadian | BCA-06 | Mini-game muncul setelah `afterPage` dan cerita berlanjut | selesai (widget test di HP, HP lanskap, dan tablet; dicek di emulator Pixel 4) |
+| M8 | Rapikan: tata letak tablet, performa, integration test, 3 cerita asli | PRD bagian 5.1 dan 7 | Kriteria selesai prototipe di PRD bagian 5.1 terpenuhi, `core_flow_test` lulus | dikerjakan (kode selesai: tata letak tablet, APK ≤ 40 MB, 3 cerita draf di `assets/stories/`, `core_flow_test` lulus di emulator untuk ketiganya. Belum: 81 file aset, tinjauan konten, cek di HP RAM 2 GB dan tablet, uji dengan 5–10 anak) |
 
 Jangan mulai milestone berikutnya sebelum kriteria "Selesai jika" terpenuhi, kecuali pemilik proyek memintanya.
 
@@ -46,7 +46,7 @@ Setiap kebutuhan punya minimal satu test yang namanya diawali kode PRD, misalnya
 | BCA-03 | Kamus sentuh: arti, gambar, pengucapan | M4 | `reader/presentation/dictionary_sheet.dart`, `highlighted_text.dart`, `reader_screen.dart` | `reader_interaction_test.dart` | selesai |
 | BCA-04 | Hotspot ilustrasi, minimal 3 per cerita | M4 | `reader/presentation/hotspot_layer.dart`, `hotspot_animation.dart`, `story_illustration.dart`, `reader/data/sound_player_provider.dart`, `story/data/story_count_rules.dart` | `reader_interaction_test.dart`, `story_validator_test.dart` | selesai (aturan 15; animasi Rive sungguhan perlu dicek di HP) |
 | BCA-05 | Cerita bercabang, maksimal 3 akhir | M2 | `reader/domain/reader_navigation.dart`, `reader/presentation/reader_controller.dart`, `choice_panel.dart`, `story_validator.dart` (aturan 14) | `reader_navigation_test.dart`, `reader_screen_test.dart`, `story_validator_test.dart` | selesai |
-| BCA-06 | Mini-game template urutkan kejadian | M7 | | | belum |
+| BCA-06 | Mini-game template urutkan kejadian | M7 | `minigame/sequence/sequence_rules.dart`, `sequence_layout.dart`, `sequence_game.dart`, `sequence_components.dart`, `sequence_screen.dart`, `reader_screen.dart` (`_next`) | `sequence_rules_test.dart`, `sequence_screen_test.dart`, `core_flow_widget_test.dart` | selesai (prototipe: 1 template, PRD menyebut 3) |
 | BCA-07 | Ukuran huruf 3 tingkat dan kecepatan narasi 0,75x / 1x / 1,25x | M3 | `reader/data/narration/narration_speed.dart`, `reader_settings_controller.dart`, `reader_settings_sheet.dart` | `word_index_test.dart`, `tts_narration_test.dart`, `reader_narration_test.dart` | selesai |
 | BCA-08 | Simpan posisi halaman dan lanjutkan | M2 | `reader/data/drift_progress_repository.dart`, `reader_controller.dart` | `drift_progress_repository_test.dart`, `reader_navigation_test.dart`, `reader_screen_test.dart` | selesai |
 | KUI-01 | Kuis 3–5 soal: literal, inferensial, reflektif | M5 | `quiz/domain/quiz_rules.dart`, `quiz/presentation/quiz_controller.dart`, `quiz_screen.dart` | `quiz_rules_test.dart`, `quiz_flow_test.dart` | selesai |
@@ -65,9 +65,11 @@ Kode `PRO-xx` khusus prototipe dan tidak ada di PRD.
 | Cerita | Provinsi | Jenjang | Bercabang | Teks | Ilustrasi | Audio | Tinjauan pedagogi | Tinjauan budaya |
 |---|---|---|---|---|---|---|---|---|
 | cerita-uji (fixture test) | provinsi-uji | B | Ya | selesai | pengganti (WebP 1×1) | TTS, `audio/ketuk.m4a` (3 hotspot) sengaja belum ada | - | - |
-| (cerita 1) | | A | | belum | belum | TTS | belum | belum |
-| (cerita 2) | | B | | belum | belum | TTS | belum | belum |
-| (cerita 3) | | C | | belum | belum | TTS | belum | belum |
+| Gerong dan Ora (`gerong-dan-ora`) | Nusa Tenggara Timur | A | Tidak | draf (12 halaman, 8–12 kata) | belum | TTS | belum | belum |
+| Timun Mas (`timun-mas`), ada mini-game | Jawa Tengah | B | Tidak | draf (13 halaman, 21–35 kata) | belum | TTS | belum | belum |
+| Malin Kundang (`malin-kundang`) | Sumatera Barat | C | Ya, di p11, 2 akhir | draf (18 halaman, 61–70 kata) | belum | TTS | belum | belum |
+
+Naskah, brief ilustrasi, dan daftar 81 file aset per cerita ada di `docs/konten/`. Keputusan konten di `docs/konten/README.md` (pilihan cerita, akhir khayalan Malin Kundang, pelunakan untuk jenjang A dan B, nama dan versi) masih menunggu persetujuan pemilik proyek.
 
 ---
 
@@ -86,6 +88,10 @@ Kode `PRO-xx` khusus prototipe dan tidak ada di PRD.
 | 2026-12-20 | `AudioFileNarration` (`just_audio` + `Ticker`) belum punya test otomatis dan belum dicoba, karena belum ada file audio rekaman. Logika sorotannya (`wordIndexAt`) sudah ditest. | Selisih ≤ 150 ms belum terbukti | terbuka |
 | 2026-12-20 | Ukuran huruf dan kecepatan narasi disimpan di memori saja. Penyimpanan ke kolom `fontScale` dan `narrationSpeed` di tabel profiles menunggu profil di M6. | Pengaturan kembali ke bawaan saat aplikasi dibuka ulang | selesai 2026-12-21: ukuran huruf dan kecepatan disimpan per profil. Mode baca tetap di memori karena tabel profiles tidak punya kolomnya |
 | 2026-12-19 | Posisi baca hanya disimpan jika ada profil aktif. Pemilihan profil baru dibuat di M6, jadi sebelum itu aplikasi tidak menyimpan posisi. | BCA-08 hanya terbukti lewat test sampai M6 selesai | selesai 2026-12-21: Lanjutkan membaca di Rak Buku membuka halaman terakhir (`library_screen_test.dart`) |
+| 2026-12-21 | Ketukan dari jendela emulator muncul lagi saat M7 dicek (sekitar 1 kali per detik, 10 ketukan dalam 6 detik), lalu berhenti sendiri. Tidak ada program lain yang tersambung ke konsol emulator atau port adb selain adb server dan emulator itu sendiri. Kemungkinan dari mouse atau touchpad di atas jendela emulator. | Pengecekan di emulator bisa tercampur ketukan yang tidak disengaja | perlu dicek pemilik proyek: jauhkan kursor dari jendela emulator saat agent mengecek |
+| 2026-12-21 | Di HP potret, peta lebih lebar dari layar dan dibuka di tengah, jadi dari 3 pin hanya Nusa Tenggara Timur yang langsung terlihat. Sumatera Barat dan Jawa Tengah baru terlihat setelah peta digeser. Belum ada petunjuk bahwa peta bisa digeser. | Anak bisa mengira hanya ada satu cerita | perlu keputusan pemilik proyek (misalnya buka peta dalam keadaan muat satu layar di HP, atau beri petunjuk geser) |
+| 2026-12-21 | Waktu buka aplikasi release di emulator naik dari 1,6–2,4 detik (katalog kosong, laptop lebih lowong) menjadi 2,9–3,9 detik setelah 3 cerita masuk. Saat diukur ulang, laptop sedang menjalankan aplikasi lain dan load emulator 3–10. `TotalTime` diukur sampai frame pertama, sebelum katalog dibaca (katalog diparse di isolate), jadi kenaikan ini kemungkinan dari beban laptop. Pengukuran pembanding dengan katalog kosong gagal dipasang (version code lebih rendah). Satu ANR "Application does not have a focused window" muncul saat build debug dibuka tepat setelah integration test. | Target ≤ 3 detik belum terbukti | perlu dicek pemilik proyek di HP RAM 2 GB dengan APK release |
+| 2026-12-21 | Setelah `flutter test integration_test`, `flutter build apk --release` gagal karena `GeneratedPluginRegistrant.java` masih memuat plugin `integration_test`. | Build release gagal sampai `flutter pub get` dijalankan lagi | terbuka (jalankan `flutter pub get` sebelum build release) |
 | 2026-12-19 | `just_audio` (media3) menambah izin `ACCESS_NETWORK_STATE` di manifest gabungan. Izin `INTERNET` hanya ada di manifest debug dan profile. | Tidak melanggar D-002, tetapi bisa dihapus lewat `tools:node="remove"` jika diinginkan | terbuka |
 
 ---
@@ -93,6 +99,36 @@ Kode `PRO-xx` khusus prototipe dan tidak ada di PRD.
 ## Log Sesi
 
 Entri terbaru di paling atas. Simpan 15 entri terakhir. Ringkas entri yang lebih lama menjadi satu baris di bagian bawah.
+
+### [2026-12-21] M8: 3 cerita draf masuk aplikasi
+- Dikerjakan: `assets/stories/` (index.json, story.json, quiz.json untuk `gerong-dan-ora`, `timun-mas`, `malin-kundang`) dan `docs/konten/` diambil dari commit `27c4f08` di `origin/setup/dokumen-ai`. Isi cerita tidak diubah. Bagian lain commit itu (aturan isi cerita di `story-data.instructions.md`, langkah 10 di skill `tambah-cerita`, baris `docs/konten/` di `AGENTS.md`) ditempel manual; `PROGRESS.md`, `README.md`, dan skill `kerjakan-milestone` dari commit itu tidak diambil karena sudah usang (masih M0). Folder cerita didaftarkan di `pubspec.yaml`. Folder `assets/map/`, `assets/images/`, `assets/sfx/` belum didaftarkan karena belum ada di repo lokal.
+- Bug yang ditemukan dan diperbaiki: gambar kartu mini-game yang belum ada (`img/mg/*.webp` Timun Mas) membuat error tak tertangkap. Cache gambar Flame menyimpan future yang gagal, dan errornya lolos dari `try/catch`. Gambar kartu sekarang dimuat langsung dari asset bundle; kartu tanpa gambar memakai label saja. Test baru terbukti gagal dengan kode lama.
+- `integration_test/core_flow_test.dart` sekarang membaca setiap cerita di katalog (bukan hanya yang pertama) dan menggeser peta jika pin di luar layar.
+- Test `validate_stories_test` "katalog aplikasi saat ini valid" sekarang memakai mode draf, karena 81 file aset belum ada. Semua aturan data tetap diperiksa.
+- Hasil perintah: flutter analyze (No issues found), flutter test (230 lulus), validate_stories `--draft` (3 cerita, 0 error, 81 peringatan file belum ada), validate_stories tanpa `--draft` (81 error, semuanya file belum ada), `flutter test integration_test` di emulator Pixel 4 (lulus, 1 menit 47 detik untuk 3 cerita, termasuk mini-game Timun Mas dan cabang Malin Kundang), APK release split-per-abi tidak berubah (25,6 / 28,6 / 30,3 MB).
+- Belum selesai / masalah: persetujuan keputusan konten, 81 file aset, tinjauan pedagogi dan budaya, pin peta di HP (lihat Masalah Terbuka), waktu buka di HP RAM 2 GB.
+- Langkah berikutnya: commit M7 dan M8.
+
+### [2026-12-21] M8 bagian kode: tablet, integration test, performa, ukuran APK
+- Dikerjakan:
+  - Pembaca di tablet (`reader_layout.dart`): tablet potret memakai ilustrasi lebih besar dan huruf x1,25; tablet kecil lanskap memakai ilustrasi kiri 60% dan huruf x1,15; tablet 10 inci lanskap tampil seperti buku terbuka (ilustrasi kiri, teks kanan, lipatan di tengah) dengan huruf x1,25. HP tidak dibesarkan, termasuk HP lebar dalam posisi lanskap (sisi terpendek < 600 dp).
+  - Bug yang ditemukan dan diperbaiki: tombol "Main kuis" hanya setinggi 46 dp di HP lanskap 640×360 dengan huruf terbesar, karena seluruh tombol dikecilkan `FittedBox`. Sekarang tinggi tombol tetap, ikon disembunyikan di panel sempit, dan hanya teksnya yang mengecil jika perlu.
+  - `screen_sizes_test.dart`: 11 rute dibuka di HP potret, HP lanskap, tablet potret 800×1280, dan tablet lanskap 1280×800 tanpa luapan; pin provinsi terlihat dan bisa diketuk; di tablet seluruh peta muat dalam satu layar. Lulus tanpa perubahan kode.
+  - `integration_test/core_flow_test.dart`: memakai cerita pertama di katalog `assets/` dan database kosong di memori. Alurnya buat profil → peta → provinsi → detail → Baca sendiri → baca lewat pilihan pertama di setiap cabang (mini-game diselesaikan jika ada) → kuis → kartu di Koleksi.
+  - Performa: ilustrasi sekarang di-decode selebar areanya (`ResizeImage`), dan halaman berikutnya di-precache dengan ukuran yang sama. Sebelumnya precache memakai gambar ukuran asli, jadi gambar di-decode dua kali dan memakan memori penuh. Test terbukti gagal dengan kode lama. Cek statis lain sesuai `03-tech-stack.md` bagian 6: parsing cerita di `Isolate.run`, teks dibungkus `RepaintBoundary`, tidak ada blur, `Opacity`, atau bayangan besar di halaman cerita, mesin mini-game berhenti saat diam.
+- Hasil perintah: flutter analyze (No issues found), flutter test (229 lulus), validate_stories (0 cerita, 0 error), `flutter test integration_test` di emulator Pixel 4 dengan salinan sementara cerita uji (lulus, 22 detik; salinan sudah dihapus), `flutter build apk --release --split-per-abi` (armeabi-v7a 25,6 MB, arm64-v8a 28,6 MB, x86_64 30,3 MB, semua ≤ 40 MB; manifest release tanpa izin `INTERNET`).
+- Waktu buka aplikasi release di emulator (`am start -W`, cold start): 2,4 / 1,7 / 1,6 detik. Emulator di laptop tidak mewakili HP RAM 2 GB.
+- Belum selesai / masalah: 3 cerita asli menunggu naskah dari pemilik proyek. Cek di HP RAM 2 GB dan tablet sungguhan (buka ≤ 3 detik, pindah halaman ≤ 300 ms, `flutter run --profile`) perlu dilakukan pemilik proyek.
+- Langkah berikutnya: naskah 3 cerita (skill `tambah-cerita`).
+
+### [2026-12-21] M7: mini-game urutkan kejadian
+- Dikerjakan: `sequence_rules.dart` (Dart murni): kartu benar masuk slot berikutnya, kartu keliru hanya bergoyang, tanpa skor, timer, atau batas percobaan; setelah 3 kali keliru sejak kartu benar terakhir, kartu benar berikutnya menyala; urutan acak tidak pernah sama dengan urutan benar. `sequence_layout.dart`: slot bernomor di atas, kartu acak di bawah, 1 atau 2 baris dipilih otomatis supaya kartu sebesar mungkin. `SequenceGame` (Flame) menggambar dan menganimasikan kartu (goyang, pindah ke slot, denyut petunjuk); mesin game berhenti saat tidak ada animasi supaya layar diam tidak digambar ulang terus. Ketukan dan label `Semantics` lewat lapisan widget di atas `GameWidget` dengan tata letak yang sama. `SequenceScreen` di `/story/:storyId/minigame/:pageId`: perintah dibacakan saat dibuka, tombol speaker, nama kartu dibacakan saat ditempatkan, tombol Lanjut membaca setelah selesai. Di pembaca, Lanjut di halaman `afterPage` menghentikan narasi lalu membuka mini-game; cerita lanjut ke `next` hanya jika urutan selesai. Tombol tutup kembali ke halaman yang sama.
+- Kode PRD yang terpenuhi: BCA-06 (1 template sesuai PRD 5.1).
+- Test lama yang diubah: test yang membaca cerita uji melewati p02 sekarang menyelesaikan mini-game lewat helper `solveSequence` (fixture memang punya mini-game setelah p02). Satu test BCA-05 mengosongkan daftar ucapan palsu setelah mini-game, karena yang diperiksa hanya ucapan cabang.
+- Hasil perintah: flutter analyze (No issues found), flutter test (205 lulus; test petunjuk terbukti gagal saat batas diubah ke 4, test tombol tutup terbukti gagal saat tutup dibuat melewati halaman), validate_stories (0 cerita, 0 error).
+- Dicek di emulator Pixel 4 dengan salinan sementara cerita uji (sudah dihapus): mini-game terbuka setelah p02, kartu dan slot tampil dengan Andika, Topi masuk slot 1, setelah 3 kali keliru kartu Tas menyala kuning. Setelah itu ketukan dari jendela emulator muncul lagi (lihat Masalah Terbuka) dan membawa aplikasi sampai layar hadiah.
+- Belum selesai / masalah: gambar kartu (`items[].image`) belum dicoba dengan file sungguhan; fixture tidak punya gambar. Kembali dari halaman setelah mini-game lalu menekan Lanjut lagi membuka mini-game lagi.
+- Langkah berikutnya: M8.
 
 ### [2026-12-21] M6: profil lokal, Peta, provinsi, detail cerita, Rak Buku
 - Dikerjakan: melanjutkan kode M6 yang belum di-commit dari sesi sebelumnya. Profil lokal (`Profile`, `ProfileRepository` + Drift, maksimal 6, jenjang dari kelas), layar pilih profil dan buat profil, tombol Ganti pembaca. Peta dengan pin provinsi (berubah setelah cerita pertama selesai), layar provinsi (urut dari jenjang anak, label Tantangan), detail cerita dengan pilihan mode, Rak Buku (Lanjutkan membaca, Sudah selesai). Ukuran huruf dan kecepatan narasi disimpan per profil. `SpeakerButton` di `core/widgets/`.

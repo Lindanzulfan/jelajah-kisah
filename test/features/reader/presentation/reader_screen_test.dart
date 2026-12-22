@@ -17,6 +17,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../../../fakes/fake_narration_service.dart';
 import '../../../fakes/fixture_asset_bundle.dart';
+import '../../minigame/sequence/solve_sequence.dart';
 
 void main() {
   late AppDatabase db;
@@ -80,6 +81,7 @@ void main() {
 
     await tapKey(tester, 'reader-next');
     await tapKey(tester, 'reader-next');
+    await solveSequence(tester);
     expect(pageText(tester), 'Ada dua jalan di depannya.');
     expect(find.byKey(const ValueKey('reader-next')), findsNothing,
         reason: 'kartu pilihan menggantikan tombol Lanjut');
@@ -98,6 +100,7 @@ void main() {
     await openReader(tester);
     await tapKey(tester, 'reader-next');
     await tapKey(tester, 'reader-next');
+    await solveSequence(tester);
     await tapKey(tester, 'choice-1');
     expect(pageText(tester), 'Ia naik perahu kecil.');
     await tapKey(tester, 'reader-next');
@@ -115,6 +118,7 @@ void main() {
     await openReader(tester);
     await tapKey(tester, 'reader-next');
     await tapKey(tester, 'reader-next');
+    await solveSequence(tester);
     expect(find.text('Jalan mana yang dipilih Tokoh Uji?'), findsOneWidget);
     for (final label in ['Jalan ke jembatan', 'Jalan ke perahu']) {
       expect(find.text(label), findsOneWidget);
@@ -128,6 +132,7 @@ void main() {
     await openReader(tester);
     await tapKey(tester, 'reader-next');
     await tapKey(tester, 'reader-next');
+    await solveSequence(tester);
     await tapKey(tester, 'choice-1');
 
     // Keluar dari cerita, lalu buka lagi.

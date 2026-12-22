@@ -91,10 +91,27 @@ class _Loaded extends ConsumerWidget {
       assetPath: (relative) => repo.assetPath(storyId, relative),
       reader: ref.read(readerControllerProvider(storyId).notifier),
       narration: narration,
+      onNext: () => _next(context, ref),
       onFinish: () => context.go('/story/$storyId/quiz'),
       onOpenDictionary: (word, entry) => _openDictionary(context, ref, word, entry),
       onSound: (path) => ref.read(soundPlayerProvider).play(path),
     );
+  }
+
+  /// Lanjut dari halaman `next`. Jika halaman ini punya mini-game (BCA-06),
+  /// mini-game dibuka dulu, dan cerita baru lanjut setelah urutannya benar.
+  /// Menutup mini-game membuat anak tetap di halaman ini.
+  Future<void> _next(BuildContext context, WidgetRef ref) async {
+    final reader = ref.read(readerControllerProvider(storyId).notifier);
+    final pageId = state.page.id;
+    if (!state.story.miniGames.any((g) => g.afterPage == pageId)) {
+      await reader.next();
+      return;
+    }
+    await ref.read(narrationControllerProvider(storyId).notifier).stop();
+    if (!context.mounted) return;
+    final solved = await context.push<bool>('/story/$storyId/minigame/$pageId');
+    if (solved == true && context.mounted) await reader.next();
   }
 
   /// Mengetuk kata kamus menjeda narasi dan membuka kamus (BCA-03). Setelah

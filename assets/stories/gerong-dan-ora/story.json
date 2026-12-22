@@ -1,0 +1,515 @@
+{
+  "schemaVersion": 1,
+  "id": "gerong-dan-ora",
+  "title": "Gerong dan Ora",
+  "lang": "id",
+  "level": "A",
+  "startPage": "p01",
+  "characterCard": {
+    "id": "ora",
+    "name": "Ora",
+    "image": "img/card.webp"
+  },
+  "dictionary": {
+    "menetas": {
+      "meaning": "Pecah dan keluar dari telur. Anak hewan keluar dari telur saat telur menetas.",
+      "image": "img/dict/menetas.webp"
+    },
+    "pemburu": {
+      "meaning": "Orang yang mencari dan menangkap hewan liar.",
+      "image": "img/dict/pemburu.webp"
+    },
+    "rusa": {
+      "meaning": "Hewan berkaki empat yang larinya cepat. Rusa jantan punya tanduk bercabang.",
+      "image": "img/dict/rusa.webp"
+    },
+    "tombak": {
+      "meaning": "Senjata berupa tongkat panjang dengan ujung yang runcing.",
+      "image": "img/dict/tombak.webp"
+    }
+  },
+  "pages": {
+    "p01": {
+      "image": "img/p01.webp",
+      "words": [
+        {
+          "t": "Dahulu"
+        },
+        {
+          "t": "kala,"
+        },
+        {
+          "t": "di"
+        },
+        {
+          "t": "Pulau"
+        },
+        {
+          "t": "Komodo,"
+        },
+        {
+          "t": "hiduplah"
+        },
+        {
+          "t": "seorang"
+        },
+        {
+          "t": "putri"
+        },
+        {
+          "t": "bernama"
+        },
+        {
+          "t": "Putri"
+        },
+        {
+          "t": "Naga."
+        }
+      ],
+      "hotspots": [
+        {
+          "x": 0.0,
+          "y": 0.7,
+          "w": 1.0,
+          "h": 0.3,
+          "sound": "audio/sfx-ombak.m4a"
+        }
+      ],
+      "next": "p02"
+    },
+    "p02": {
+      "image": "img/p02.webp",
+      "words": [
+        {
+          "t": "Putri"
+        },
+        {
+          "t": "Naga"
+        },
+        {
+          "t": "menikah"
+        },
+        {
+          "t": "dengan"
+        },
+        {
+          "t": "seorang"
+        },
+        {
+          "t": "pemuda"
+        },
+        {
+          "t": "yang"
+        },
+        {
+          "t": "baik"
+        },
+        {
+          "t": "hati."
+        }
+      ],
+      "next": "p03"
+    },
+    "p03": {
+      "image": "img/p03.webp",
+      "words": [
+        {
+          "t": "Putri"
+        },
+        {
+          "t": "Naga"
+        },
+        {
+          "t": "melahirkan"
+        },
+        {
+          "t": "anak"
+        },
+        {
+          "t": "kembar:"
+        },
+        {
+          "t": "seorang"
+        },
+        {
+          "t": "bayi"
+        },
+        {
+          "t": "laki-laki"
+        },
+        {
+          "t": "dan"
+        },
+        {
+          "t": "sebutir"
+        },
+        {
+          "t": "telur."
+        }
+      ],
+      "next": "p04"
+    },
+    "p04": {
+      "image": "img/p04.webp",
+      "words": [
+        {
+          "t": "Bayi"
+        },
+        {
+          "t": "laki-laki"
+        },
+        {
+          "t": "itu"
+        },
+        {
+          "t": "diberi"
+        },
+        {
+          "t": "nama"
+        },
+        {
+          "t": "Gerong."
+        },
+        {
+          "t": "Ia"
+        },
+        {
+          "t": "tidur"
+        },
+        {
+          "t": "nyenyak"
+        },
+        {
+          "t": "di"
+        },
+        {
+          "t": "pelukan"
+        },
+        {
+          "t": "ibunya."
+        }
+      ],
+      "next": "p05"
+    },
+    "p05": {
+      "image": "img/p05.webp",
+      "words": [
+        {
+          "t": "Krak!"
+        },
+        {
+          "t": "Telur"
+        },
+        {
+          "t": "itu"
+        },
+        {
+          "t": "menetas.",
+          "dict": "menetas"
+        },
+        {
+          "t": "Keluarlah"
+        },
+        {
+          "t": "seekor"
+        },
+        {
+          "t": "komodo"
+        },
+        {
+          "t": "kecil."
+        },
+        {
+          "t": "Namanya"
+        },
+        {
+          "t": "Ora."
+        }
+      ],
+      "hotspots": [
+        {
+          "x": 0.35,
+          "y": 0.4,
+          "w": 0.3,
+          "h": 0.35,
+          "sound": "audio/sfx-telur-menetas.m4a"
+        }
+      ],
+      "next": "p06"
+    },
+    "p06": {
+      "image": "img/p06.webp",
+      "words": [
+        {
+          "t": "Gerong"
+        },
+        {
+          "t": "tumbuh"
+        },
+        {
+          "t": "di"
+        },
+        {
+          "t": "desa."
+        },
+        {
+          "t": "Ora"
+        },
+        {
+          "t": "tumbuh"
+        },
+        {
+          "t": "di"
+        },
+        {
+          "t": "hutan."
+        },
+        {
+          "t": "Mereka"
+        },
+        {
+          "t": "tidak"
+        },
+        {
+          "t": "saling"
+        },
+        {
+          "t": "kenal."
+        }
+      ],
+      "next": "p07"
+    },
+    "p07": {
+      "image": "img/p07.webp",
+      "words": [
+        {
+          "t": "Bertahun-tahun"
+        },
+        {
+          "t": "kemudian,"
+        },
+        {
+          "t": "Gerong"
+        },
+        {
+          "t": "menjadi"
+        },
+        {
+          "t": "pemburu",
+          "dict": "pemburu"
+        },
+        {
+          "t": "yang"
+        },
+        {
+          "t": "hebat."
+        },
+        {
+          "t": "Ia"
+        },
+        {
+          "t": "berburu"
+        },
+        {
+          "t": "rusa",
+          "dict": "rusa"
+        },
+        {
+          "t": "di"
+        },
+        {
+          "t": "hutan."
+        }
+      ],
+      "next": "p08"
+    },
+    "p08": {
+      "image": "img/p08.webp",
+      "words": [
+        {
+          "t": "Gerong"
+        },
+        {
+          "t": "berhasil"
+        },
+        {
+          "t": "mendapat"
+        },
+        {
+          "t": "seekor"
+        },
+        {
+          "t": "rusa."
+        },
+        {
+          "t": "Tiba-tiba,"
+        },
+        {
+          "t": "seekor"
+        },
+        {
+          "t": "komodo"
+        },
+        {
+          "t": "besar"
+        },
+        {
+          "t": "datang!"
+        }
+      ],
+      "next": "p09"
+    },
+    "p09": {
+      "image": "img/p09.webp",
+      "words": [
+        {
+          "t": "Komodo"
+        },
+        {
+          "t": "itu"
+        },
+        {
+          "t": "menarik"
+        },
+        {
+          "t": "rusa"
+        },
+        {
+          "t": "Gerong."
+        },
+        {
+          "t": "Gerong"
+        },
+        {
+          "t": "marah."
+        },
+        {
+          "t": "Ia"
+        },
+        {
+          "t": "mengangkat"
+        },
+        {
+          "t": "tombaknya.",
+          "dict": "tombak"
+        }
+      ],
+      "hotspots": [
+        {
+          "x": 0.05,
+          "y": 0.45,
+          "w": 0.45,
+          "h": 0.4,
+          "sound": "audio/sfx-komodo-desis.m4a"
+        }
+      ],
+      "next": "p10"
+    },
+    "p10": {
+      "image": "img/p10.webp",
+      "words": [
+        {
+          "t": "\"Jangan,"
+        },
+        {
+          "t": "Gerong!\""
+        },
+        {
+          "t": "seru"
+        },
+        {
+          "t": "Putri"
+        },
+        {
+          "t": "Naga."
+        },
+        {
+          "t": "\"Komodo"
+        },
+        {
+          "t": "itu"
+        },
+        {
+          "t": "Ora,"
+        },
+        {
+          "t": "saudara"
+        },
+        {
+          "t": "kembarmu.\""
+        }
+      ],
+      "next": "p11"
+    },
+    "p11": {
+      "image": "img/p11.webp",
+      "words": [
+        {
+          "t": "Gerong"
+        },
+        {
+          "t": "menurunkan"
+        },
+        {
+          "t": "tombaknya."
+        },
+        {
+          "t": "Ia"
+        },
+        {
+          "t": "memandang"
+        },
+        {
+          "t": "Ora"
+        },
+        {
+          "t": "dengan"
+        },
+        {
+          "t": "sayang."
+        }
+      ],
+      "next": "p12"
+    },
+    "p12": {
+      "image": "img/p12.webp",
+      "words": [
+        {
+          "t": "Sejak"
+        },
+        {
+          "t": "itu,"
+        },
+        {
+          "t": "warga"
+        },
+        {
+          "t": "Pulau"
+        },
+        {
+          "t": "Komodo"
+        },
+        {
+          "t": "menjaga"
+        },
+        {
+          "t": "komodo"
+        },
+        {
+          "t": "seperti"
+        },
+        {
+          "t": "saudara"
+        },
+        {
+          "t": "sendiri."
+        },
+        {
+          "t": "Tamat."
+        }
+      ],
+      "end": true
+    }
+  },
+  "minigames": []
+}

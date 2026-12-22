@@ -37,6 +37,20 @@ flutter:
   # Daftarkan setiap subfolder cerita di sini (docs/04-format-cerita.md aturan 12).
   assets:
     - assets/stories/
+    - assets/stories/gerong-dan-ora/
+    - assets/stories/gerong-dan-ora/audio/
+    - assets/stories/gerong-dan-ora/img/
+    - assets/stories/gerong-dan-ora/img/dict/
+    - assets/stories/timun-mas/
+    - assets/stories/timun-mas/anim/
+    - assets/stories/timun-mas/audio/
+    - assets/stories/timun-mas/img/
+    - assets/stories/timun-mas/img/dict/
+    - assets/stories/timun-mas/img/mg/
+    - assets/stories/malin-kundang/
+    - assets/stories/malin-kundang/audio/
+    - assets/stories/malin-kundang/img/
+    - assets/stories/malin-kundang/img/dict/
 
   fonts:
     - family: Andika
