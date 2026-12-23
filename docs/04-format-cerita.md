@@ -133,6 +133,8 @@ Contoh di atas dipotong. Halaman `p02`, `p08a`, `p08b`, dan `p10` tidak ditampil
 | `hotspots` | Tidak | Area ilustrasi yang bisa disentuh. `x`, `y`, `w`, `h` berupa pecahan 0–1. Isi `rive` + `stateMachine` + `trigger` untuk animasi, atau `sound` untuk suara saja. |
 | `next` / `choice` / `end` | Tepat satu | Halaman berikutnya, pilihan cabang, atau akhir cerita |
 
+Jalur cabang boleh bergabung lagi ke halaman yang sama. Contohnya `roro-jonggrang` dan `rama-dan-sinta`: anak memilih tokoh yang diikuti, lalu kedua jalur bertemu lagi sebelum akhir yang sama. Aturan 6 tetap berlaku: tidak boleh ada putaran.
+
 ### Mini-game
 
 Template yang tersedia di prototipe: `sequence` (urutkan kejadian). Mini-game tampil setelah narasi halaman `afterPage`, lalu cerita lanjut ke `next` halaman itu.

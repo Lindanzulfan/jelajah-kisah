@@ -1,0 +1,1431 @@
+{
+  "schemaVersion": 1,
+  "id": "ande-ande-lumut",
+  "title": "Ande-Ande Lumut",
+  "lang": "id",
+  "level": "B",
+  "startPage": "p01",
+  "characterCard": {
+    "id": "klething-kuning",
+    "name": "Klething Kuning",
+    "image": "img/card.webp"
+  },
+  "dictionary": {
+    "bersolek": {
+      "meaning": "Berdandan supaya terlihat cantik.",
+      "image": "img/dict/bersolek.webp"
+    },
+    "lidi": {
+      "meaning": "Tulang daun kelapa yang kecil dan panjang. Sapu lidi dibuat dari banyak lidi yang diikat.",
+      "image": "img/dict/lidi.webp"
+    },
+    "yuyu": {
+      "meaning": "Kepiting sungai. Dalam bahasa Jawa, kepiting disebut yuyu.",
+      "image": "img/dict/yuyu.webp"
+    },
+    "surut": {
+      "meaning": "Air turun atau berkurang sehingga dasar sungai terlihat.",
+      "image": "img/dict/surut.webp"
+    },
+    "menyamar": {
+      "meaning": "Mengubah penampilan supaya tidak dikenali orang lain.",
+      "image": "img/dict/menyamar.webp"
+    }
+  },
+  "pages": {
+    "p01": {
+      "image": "img/p01.webp",
+      "words": [
+        {
+          "t": "Dahulu"
+        },
+        {
+          "t": "kala,"
+        },
+        {
+          "t": "di"
+        },
+        {
+          "t": "sebuah"
+        },
+        {
+          "t": "desa"
+        },
+        {
+          "t": "di"
+        },
+        {
+          "t": "Jawa"
+        },
+        {
+          "t": "Timur,"
+        },
+        {
+          "t": "tinggallah"
+        },
+        {
+          "t": "seorang"
+        },
+        {
+          "t": "janda"
+        },
+        {
+          "t": "bernama"
+        },
+        {
+          "t": "Mbok"
+        },
+        {
+          "t": "Rondo"
+        },
+        {
+          "t": "Dadapan."
+        },
+        {
+          "t": "Ia"
+        },
+        {
+          "t": "punya"
+        },
+        {
+          "t": "tiga"
+        },
+        {
+          "t": "anak"
+        },
+        {
+          "t": "gadis:"
+        },
+        {
+          "t": "Klething"
+        },
+        {
+          "t": "Abang,"
+        },
+        {
+          "t": "Klething"
+        },
+        {
+          "t": "Biru,"
+        },
+        {
+          "t": "dan"
+        },
+        {
+          "t": "Klething"
+        },
+        {
+          "t": "Ijo."
+        },
+        {
+          "t": "Ia"
+        },
+        {
+          "t": "juga"
+        },
+        {
+          "t": "mengasuh"
+        },
+        {
+          "t": "seorang"
+        },
+        {
+          "t": "gadis"
+        },
+        {
+          "t": "lain"
+        },
+        {
+          "t": "bernama"
+        },
+        {
+          "t": "Klething"
+        },
+        {
+          "t": "Kuning."
+        }
+      ],
+      "next": "p02"
+    },
+    "p02": {
+      "image": "img/p02.webp",
+      "words": [
+        {
+          "t": "Ketiga"
+        },
+        {
+          "t": "kakak"
+        },
+        {
+          "t": "itu"
+        },
+        {
+          "t": "suka"
+        },
+        {
+          "t": "bersolek",
+          "dict": "bersolek"
+        },
+        {
+          "t": "dan"
+        },
+        {
+          "t": "bermalas-malasan."
+        },
+        {
+          "t": "Klething"
+        },
+        {
+          "t": "Kuning"
+        },
+        {
+          "t": "yang"
+        },
+        {
+          "t": "harus"
+        },
+        {
+          "t": "mengerjakan"
+        },
+        {
+          "t": "semua"
+        },
+        {
+          "t": "pekerjaan"
+        },
+        {
+          "t": "rumah."
+        },
+        {
+          "t": "Ia"
+        },
+        {
+          "t": "menyapu,"
+        },
+        {
+          "t": "memasak,"
+        },
+        {
+          "t": "dan"
+        },
+        {
+          "t": "mencuci"
+        },
+        {
+          "t": "setiap"
+        },
+        {
+          "t": "hari."
+        },
+        {
+          "t": "Meski"
+        },
+        {
+          "t": "lelah,"
+        },
+        {
+          "t": "Klething"
+        },
+        {
+          "t": "Kuning"
+        },
+        {
+          "t": "tidak"
+        },
+        {
+          "t": "pernah"
+        },
+        {
+          "t": "mengeluh."
+        }
+      ],
+      "next": "p03"
+    },
+    "p03": {
+      "image": "img/p03.webp",
+      "words": [
+        {
+          "t": "Di"
+        },
+        {
+          "t": "desa"
+        },
+        {
+          "t": "lain,"
+        },
+        {
+          "t": "tinggallah"
+        },
+        {
+          "t": "Mbok"
+        },
+        {
+          "t": "Rondo"
+        },
+        {
+          "t": "Karangwulusan"
+        },
+        {
+          "t": "bersama"
+        },
+        {
+          "t": "anak"
+        },
+        {
+          "t": "angkatnya"
+        },
+        {
+          "t": "yang"
+        },
+        {
+          "t": "tampan,"
+        },
+        {
+          "t": "Ande-Ande"
+        },
+        {
+          "t": "Lumut."
+        },
+        {
+          "t": "Suatu"
+        },
+        {
+          "t": "hari,"
+        },
+        {
+          "t": "tersiar"
+        },
+        {
+          "t": "kabar"
+        },
+        {
+          "t": "bahwa"
+        },
+        {
+          "t": "Ande-Ande"
+        },
+        {
+          "t": "Lumut"
+        },
+        {
+          "t": "sedang"
+        },
+        {
+          "t": "mencari"
+        },
+        {
+          "t": "seorang"
+        },
+        {
+          "t": "istri."
+        },
+        {
+          "t": "Gadis-gadis"
+        },
+        {
+          "t": "dari"
+        },
+        {
+          "t": "berbagai"
+        },
+        {
+          "t": "desa"
+        },
+        {
+          "t": "pun"
+        },
+        {
+          "t": "bersiap"
+        },
+        {
+          "t": "datang."
+        }
+      ],
+      "next": "p04"
+    },
+    "p04": {
+      "image": "img/p04.webp",
+      "words": [
+        {
+          "t": "Mendengar"
+        },
+        {
+          "t": "kabar"
+        },
+        {
+          "t": "itu,"
+        },
+        {
+          "t": "Klething"
+        },
+        {
+          "t": "Abang,"
+        },
+        {
+          "t": "Klething"
+        },
+        {
+          "t": "Biru,"
+        },
+        {
+          "t": "dan"
+        },
+        {
+          "t": "Klething"
+        },
+        {
+          "t": "Ijo"
+        },
+        {
+          "t": "segera"
+        },
+        {
+          "t": "berdandan."
+        },
+        {
+          "t": "Mereka"
+        },
+        {
+          "t": "memakai"
+        },
+        {
+          "t": "baju"
+        },
+        {
+          "t": "terbaik."
+        },
+        {
+          "t": "\"Pasti"
+        },
+        {
+          "t": "Ande-Ande"
+        },
+        {
+          "t": "Lumut"
+        },
+        {
+          "t": "memilih"
+        },
+        {
+          "t": "salah"
+        },
+        {
+          "t": "satu"
+        },
+        {
+          "t": "dari"
+        },
+        {
+          "t": "kita,\""
+        },
+        {
+          "t": "kata"
+        },
+        {
+          "t": "mereka"
+        },
+        {
+          "t": "sambil"
+        },
+        {
+          "t": "tertawa."
+        }
+      ],
+      "next": "p05"
+    },
+    "p05": {
+      "image": "img/p05.webp",
+      "words": [
+        {
+          "t": "Klething"
+        },
+        {
+          "t": "Kuning"
+        },
+        {
+          "t": "juga"
+        },
+        {
+          "t": "ingin"
+        },
+        {
+          "t": "ikut."
+        },
+        {
+          "t": "Namun,"
+        },
+        {
+          "t": "Mbok"
+        },
+        {
+          "t": "Rondo"
+        },
+        {
+          "t": "Dadapan"
+        },
+        {
+          "t": "menyuruhnya"
+        },
+        {
+          "t": "mencuci"
+        },
+        {
+          "t": "pakaian"
+        },
+        {
+          "t": "di"
+        },
+        {
+          "t": "sungai"
+        },
+        {
+          "t": "dulu."
+        },
+        {
+          "t": "\"Kau"
+        },
+        {
+          "t": "boleh"
+        },
+        {
+          "t": "pergi"
+        },
+        {
+          "t": "setelah"
+        },
+        {
+          "t": "semua"
+        },
+        {
+          "t": "cucian"
+        },
+        {
+          "t": "bersih,\""
+        },
+        {
+          "t": "katanya."
+        },
+        {
+          "t": "Klething"
+        },
+        {
+          "t": "Kuning"
+        },
+        {
+          "t": "pun"
+        },
+        {
+          "t": "mencuci"
+        },
+        {
+          "t": "dengan"
+        },
+        {
+          "t": "sedih."
+        }
+      ],
+      "next": "p06"
+    },
+    "p06": {
+      "image": "img/p06.webp",
+      "words": [
+        {
+          "t": "Saat"
+        },
+        {
+          "t": "mencuci,"
+        },
+        {
+          "t": "datanglah"
+        },
+        {
+          "t": "seekor"
+        },
+        {
+          "t": "burung"
+        },
+        {
+          "t": "bangau."
+        },
+        {
+          "t": "Bangau"
+        },
+        {
+          "t": "itu"
+        },
+        {
+          "t": "memberinya"
+        },
+        {
+          "t": "sebuah"
+        },
+        {
+          "t": "sapu"
+        },
+        {
+          "t": "lidi.",
+          "dict": "lidi"
+        },
+        {
+          "t": "\"Bawalah"
+        },
+        {
+          "t": "sapu"
+        },
+        {
+          "t": "ini."
+        },
+        {
+          "t": "Sapu"
+        },
+        {
+          "t": "ini"
+        },
+        {
+          "t": "akan"
+        },
+        {
+          "t": "menolongmu,\""
+        },
+        {
+          "t": "kata"
+        },
+        {
+          "t": "bangau."
+        },
+        {
+          "t": "Klething"
+        },
+        {
+          "t": "Kuning"
+        },
+        {
+          "t": "berterima"
+        },
+        {
+          "t": "kasih"
+        },
+        {
+          "t": "dan"
+        },
+        {
+          "t": "menyimpannya"
+        },
+        {
+          "t": "baik-baik."
+        }
+      ],
+      "hotspots": [
+        {
+          "x": 0.55,
+          "y": 0.15,
+          "w": 0.4,
+          "h": 0.6,
+          "sound": "audio/sfx-bangau.m4a"
+        }
+      ],
+      "next": "p07"
+    },
+    "p07": {
+      "image": "img/p07.webp",
+      "words": [
+        {
+          "t": "Sementara"
+        },
+        {
+          "t": "itu,"
+        },
+        {
+          "t": "ketiga"
+        },
+        {
+          "t": "kakak"
+        },
+        {
+          "t": "sampai"
+        },
+        {
+          "t": "di"
+        },
+        {
+          "t": "tepi"
+        },
+        {
+          "t": "sungai"
+        },
+        {
+          "t": "yang"
+        },
+        {
+          "t": "lebar."
+        },
+        {
+          "t": "Tidak"
+        },
+        {
+          "t": "ada"
+        },
+        {
+          "t": "perahu"
+        },
+        {
+          "t": "untuk"
+        },
+        {
+          "t": "menyeberang."
+        },
+        {
+          "t": "Tiba-tiba,"
+        },
+        {
+          "t": "muncul"
+        },
+        {
+          "t": "seekor"
+        },
+        {
+          "t": "kepiting"
+        },
+        {
+          "t": "raksasa"
+        },
+        {
+          "t": "dari"
+        },
+        {
+          "t": "dalam"
+        },
+        {
+          "t": "air."
+        },
+        {
+          "t": "Namanya"
+        },
+        {
+          "t": "Yuyu",
+          "dict": "yuyu"
+        },
+        {
+          "t": "Kangkang."
+        }
+      ],
+      "hotspots": [
+        {
+          "x": 0.3,
+          "y": 0.45,
+          "w": 0.45,
+          "h": 0.45,
+          "rive": "anim/yuyu-kangkang.riv",
+          "stateMachine": "main",
+          "trigger": "tap"
+        }
+      ],
+      "next": "p08"
+    },
+    "p08": {
+      "image": "img/p08.webp",
+      "words": [
+        {
+          "t": "\"Aku"
+        },
+        {
+          "t": "mau"
+        },
+        {
+          "t": "menyeberangkan"
+        },
+        {
+          "t": "kalian,\""
+        },
+        {
+          "t": "kata"
+        },
+        {
+          "t": "Yuyu"
+        },
+        {
+          "t": "Kangkang."
+        },
+        {
+          "t": "\"Tapi"
+        },
+        {
+          "t": "setelah"
+        },
+        {
+          "t": "sampai,"
+        },
+        {
+          "t": "kalian"
+        },
+        {
+          "t": "harus"
+        },
+        {
+          "t": "menciumku.\""
+        },
+        {
+          "t": "Ketiga"
+        },
+        {
+          "t": "kakak"
+        },
+        {
+          "t": "itu"
+        },
+        {
+          "t": "saling"
+        },
+        {
+          "t": "pandang."
+        },
+        {
+          "t": "Mereka"
+        },
+        {
+          "t": "sangat"
+        },
+        {
+          "t": "ingin"
+        },
+        {
+          "t": "cepat"
+        },
+        {
+          "t": "bertemu"
+        },
+        {
+          "t": "Ande-Ande"
+        },
+        {
+          "t": "Lumut."
+        },
+        {
+          "t": "Akhirnya,"
+        },
+        {
+          "t": "mereka"
+        },
+        {
+          "t": "setuju."
+        }
+      ],
+      "next": "p09"
+    },
+    "p09": {
+      "image": "img/p09.webp",
+      "words": [
+        {
+          "t": "Yuyu"
+        },
+        {
+          "t": "Kangkang"
+        },
+        {
+          "t": "menyeberangkan"
+        },
+        {
+          "t": "mereka"
+        },
+        {
+          "t": "satu"
+        },
+        {
+          "t": "per"
+        },
+        {
+          "t": "satu"
+        },
+        {
+          "t": "di"
+        },
+        {
+          "t": "atas"
+        },
+        {
+          "t": "punggungnya."
+        },
+        {
+          "t": "Setelah"
+        },
+        {
+          "t": "sampai"
+        },
+        {
+          "t": "di"
+        },
+        {
+          "t": "seberang,"
+        },
+        {
+          "t": "Yuyu"
+        },
+        {
+          "t": "Kangkang"
+        },
+        {
+          "t": "menagih"
+        },
+        {
+          "t": "janji."
+        },
+        {
+          "t": "Ketiga"
+        },
+        {
+          "t": "kakak"
+        },
+        {
+          "t": "itu"
+        },
+        {
+          "t": "pun"
+        },
+        {
+          "t": "menciumnya."
+        },
+        {
+          "t": "Lalu,"
+        },
+        {
+          "t": "mereka"
+        },
+        {
+          "t": "bergegas"
+        },
+        {
+          "t": "pergi"
+        },
+        {
+          "t": "ke"
+        },
+        {
+          "t": "rumah"
+        },
+        {
+          "t": "Mbok"
+        },
+        {
+          "t": "Rondo"
+        },
+        {
+          "t": "Karangwulusan."
+        }
+      ],
+      "next": "p10"
+    },
+    "p10": {
+      "image": "img/p10.webp",
+      "words": [
+        {
+          "t": "Tak"
+        },
+        {
+          "t": "lama"
+        },
+        {
+          "t": "kemudian,"
+        },
+        {
+          "t": "Klething"
+        },
+        {
+          "t": "Kuning"
+        },
+        {
+          "t": "tiba"
+        },
+        {
+          "t": "di"
+        },
+        {
+          "t": "tepi"
+        },
+        {
+          "t": "sungai."
+        },
+        {
+          "t": "Bajunya"
+        },
+        {
+          "t": "kusam"
+        },
+        {
+          "t": "dan"
+        },
+        {
+          "t": "basah"
+        },
+        {
+          "t": "setelah"
+        },
+        {
+          "t": "mencuci."
+        },
+        {
+          "t": "\"Ayo"
+        },
+        {
+          "t": "kuseberangkan,"
+        },
+        {
+          "t": "asal"
+        },
+        {
+          "t": "kau"
+        },
+        {
+          "t": "menciumku,\""
+        },
+        {
+          "t": "kata"
+        },
+        {
+          "t": "Yuyu"
+        },
+        {
+          "t": "Kangkang."
+        },
+        {
+          "t": "\"Aku"
+        },
+        {
+          "t": "tidak"
+        },
+        {
+          "t": "mau!\""
+        },
+        {
+          "t": "jawab"
+        },
+        {
+          "t": "Klething"
+        },
+        {
+          "t": "Kuning"
+        },
+        {
+          "t": "dengan"
+        },
+        {
+          "t": "berani."
+        }
+      ],
+      "next": "p11"
+    },
+    "p11": {
+      "image": "img/p11.webp",
+      "words": [
+        {
+          "t": "Yuyu"
+        },
+        {
+          "t": "Kangkang"
+        },
+        {
+          "t": "marah"
+        },
+        {
+          "t": "dan"
+        },
+        {
+          "t": "mendekat."
+        },
+        {
+          "t": "Klething"
+        },
+        {
+          "t": "Kuning"
+        },
+        {
+          "t": "memukulkan"
+        },
+        {
+          "t": "sapu"
+        },
+        {
+          "t": "lidinya"
+        },
+        {
+          "t": "ke"
+        },
+        {
+          "t": "air."
+        },
+        {
+          "t": "Seketika,"
+        },
+        {
+          "t": "air"
+        },
+        {
+          "t": "sungai"
+        },
+        {
+          "t": "surut.",
+          "dict": "surut"
+        },
+        {
+          "t": "Yuyu"
+        },
+        {
+          "t": "Kangkang"
+        },
+        {
+          "t": "ketakutan"
+        },
+        {
+          "t": "dan"
+        },
+        {
+          "t": "bersembunyi."
+        },
+        {
+          "t": "Klething"
+        },
+        {
+          "t": "Kuning"
+        },
+        {
+          "t": "pun"
+        },
+        {
+          "t": "menyeberang"
+        },
+        {
+          "t": "tanpa"
+        },
+        {
+          "t": "bantuan"
+        },
+        {
+          "t": "siapa"
+        },
+        {
+          "t": "pun."
+        }
+      ],
+      "hotspots": [
+        {
+          "x": 0.2,
+          "y": 0.5,
+          "w": 0.4,
+          "h": 0.4,
+          "sound": "audio/sfx-ciprat.m4a"
+        }
+      ],
+      "next": "p12"
+    },
+    "p12": {
+      "image": "img/p12.webp",
+      "words": [
+        {
+          "t": "Di"
+        },
+        {
+          "t": "rumah"
+        },
+        {
+          "t": "Mbok"
+        },
+        {
+          "t": "Rondo"
+        },
+        {
+          "t": "Karangwulusan,"
+        },
+        {
+          "t": "ketiga"
+        },
+        {
+          "t": "kakak"
+        },
+        {
+          "t": "sudah"
+        },
+        {
+          "t": "menunggu."
+        },
+        {
+          "t": "\"Anakku,"
+        },
+        {
+          "t": "ada"
+        },
+        {
+          "t": "tiga"
+        },
+        {
+          "t": "gadis"
+        },
+        {
+          "t": "cantik"
+        },
+        {
+          "t": "yang"
+        },
+        {
+          "t": "ingin"
+        },
+        {
+          "t": "menjadi"
+        },
+        {
+          "t": "istrimu,\""
+        },
+        {
+          "t": "kata"
+        },
+        {
+          "t": "Mbok"
+        },
+        {
+          "t": "Rondo"
+        },
+        {
+          "t": "kepada"
+        },
+        {
+          "t": "Ande-Ande"
+        },
+        {
+          "t": "Lumut."
+        },
+        {
+          "t": "Ande-Ande"
+        },
+        {
+          "t": "Lumut"
+        },
+        {
+          "t": "menggeleng."
+        },
+        {
+          "t": "\"Aku"
+        },
+        {
+          "t": "tidak"
+        },
+        {
+          "t": "mau,"
+        },
+        {
+          "t": "Bu."
+        },
+        {
+          "t": "Mereka"
+        },
+        {
+          "t": "sudah"
+        },
+        {
+          "t": "dicium"
+        },
+        {
+          "t": "Yuyu"
+        },
+        {
+          "t": "Kangkang.\""
+        }
+      ],
+      "next": "p13"
+    },
+    "p13": {
+      "image": "img/p13.webp",
+      "words": [
+        {
+          "t": "Tak"
+        },
+        {
+          "t": "lama,"
+        },
+        {
+          "t": "Klething"
+        },
+        {
+          "t": "Kuning"
+        },
+        {
+          "t": "datang"
+        },
+        {
+          "t": "dengan"
+        },
+        {
+          "t": "baju"
+        },
+        {
+          "t": "kusam."
+        },
+        {
+          "t": "Ketiga"
+        },
+        {
+          "t": "kakaknya"
+        },
+        {
+          "t": "tertawa"
+        },
+        {
+          "t": "mengejeknya."
+        },
+        {
+          "t": "Namun,"
+        },
+        {
+          "t": "Ande-Ande"
+        },
+        {
+          "t": "Lumut"
+        },
+        {
+          "t": "tersenyum."
+        },
+        {
+          "t": "\"Bu,"
+        },
+        {
+          "t": "gadis"
+        },
+        {
+          "t": "inilah"
+        },
+        {
+          "t": "yang"
+        },
+        {
+          "t": "kupilih."
+        },
+        {
+          "t": "Ia"
+        },
+        {
+          "t": "berani"
+        },
+        {
+          "t": "menolak"
+        },
+        {
+          "t": "Yuyu"
+        },
+        {
+          "t": "Kangkang,\""
+        },
+        {
+          "t": "katanya."
+        }
+      ],
+      "hotspots": [
+        {
+          "x": 0.05,
+          "y": 0.3,
+          "w": 0.35,
+          "h": 0.6,
+          "sound": "audio/sfx-tawa.m4a"
+        }
+      ],
+      "next": "p14"
+    },
+    "p14": {
+      "image": "img/p14.webp",
+      "words": [
+        {
+          "t": "Ternyata,"
+        },
+        {
+          "t": "Ande-Ande"
+        },
+        {
+          "t": "Lumut"
+        },
+        {
+          "t": "adalah"
+        },
+        {
+          "t": "seorang"
+        },
+        {
+          "t": "pangeran"
+        },
+        {
+          "t": "yang"
+        },
+        {
+          "t": "sedang"
+        },
+        {
+          "t": "menyamar.",
+          "dict": "menyamar"
+        },
+        {
+          "t": "Klething"
+        },
+        {
+          "t": "Kuning"
+        },
+        {
+          "t": "juga"
+        },
+        {
+          "t": "seorang"
+        },
+        {
+          "t": "putri"
+        },
+        {
+          "t": "yang"
+        },
+        {
+          "t": "dulu"
+        },
+        {
+          "t": "terpisah"
+        },
+        {
+          "t": "darinya."
+        },
+        {
+          "t": "Setelah"
+        },
+        {
+          "t": "lama"
+        },
+        {
+          "t": "mencari,"
+        },
+        {
+          "t": "akhirnya"
+        },
+        {
+          "t": "mereka"
+        },
+        {
+          "t": "bertemu"
+        },
+        {
+          "t": "kembali."
+        },
+        {
+          "t": "Mereka"
+        },
+        {
+          "t": "menikah"
+        },
+        {
+          "t": "dan"
+        },
+        {
+          "t": "hidup"
+        },
+        {
+          "t": "bahagia."
+        },
+        {
+          "t": "Tamat."
+        }
+      ],
+      "end": true
+    }
+  },
+  "minigames": []
+}

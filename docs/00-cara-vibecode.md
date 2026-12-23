@@ -36,7 +36,7 @@ jelajah_kisah/                          ← root proyek Flutter (folder berisi p
     ├── 02-PRD.md
     ├── 03-tech-stack.md
     ├── 04-format-cerita.md             ← spesifikasi data cerita
-    ├── konten/                         ← naskah, brief ilustrasi, daftar aset 3 cerita
+    ├── konten/                         ← naskah, brief ilustrasi, daftar aset cerita
     ├── DECISIONS.md                    ← keputusan Anda, AI tidak boleh mengubahnya sendiri
     └── PROGRESS.md                     ← ingatan proyek di antara sesi chat
 ```

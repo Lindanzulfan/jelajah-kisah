@@ -1,0 +1,3312 @@
+{
+  "schemaVersion": 1,
+  "id": "tangkuban-perahu",
+  "title": "Tangkuban Perahu",
+  "lang": "id",
+  "level": "C",
+  "startPage": "p01",
+  "characterCard": {
+    "id": "sangkuriang",
+    "name": "Sangkuriang",
+    "image": "img/card.webp"
+  },
+  "dictionary": {
+    "menenun": {
+      "meaning": "Membuat kain dengan menyilangkan benang memakai alat tenun.",
+      "image": "img/dict/menenun.webp"
+    },
+    "centong": {
+      "meaning": "Sendok besar untuk mengambil nasi, biasanya dari kayu atau tempurung kelapa.",
+      "image": "img/dict/centong.webp"
+    },
+    "awet-muda": {
+      "meaning": "Tetap terlihat muda walaupun usianya sudah bertambah.",
+      "image": "img/dict/awet-muda.webp"
+    },
+    "membendung": {
+      "meaning": "Menahan aliran sungai dengan tanggul atau dinding sehingga airnya tertampung.",
+      "image": "img/dict/membendung.webp"
+    },
+    "fajar": {
+      "meaning": "Cahaya kemerahan di langit timur sebelum matahari terbit.",
+      "image": "img/dict/fajar.webp"
+    },
+    "konon": {
+      "meaning": "Kata untuk cerita yang disampaikan dari mulut ke mulut dan belum tentu benar.",
+      "image": "img/dict/konon.webp"
+    }
+  },
+  "pages": {
+    "p01": {
+      "image": "img/p01.webp",
+      "words": [
+        {
+          "t": "Dahulu"
+        },
+        {
+          "t": "kala,"
+        },
+        {
+          "t": "di"
+        },
+        {
+          "t": "tanah"
+        },
+        {
+          "t": "Pasundan"
+        },
+        {
+          "t": "yang"
+        },
+        {
+          "t": "kini"
+        },
+        {
+          "t": "disebut"
+        },
+        {
+          "t": "Jawa"
+        },
+        {
+          "t": "Barat,"
+        },
+        {
+          "t": "hiduplah"
+        },
+        {
+          "t": "seorang"
+        },
+        {
+          "t": "perempuan"
+        },
+        {
+          "t": "cantik"
+        },
+        {
+          "t": "bernama"
+        },
+        {
+          "t": "Dayang"
+        },
+        {
+          "t": "Sumbi."
+        },
+        {
+          "t": "Ia"
+        },
+        {
+          "t": "adalah"
+        },
+        {
+          "t": "putri"
+        },
+        {
+          "t": "seorang"
+        },
+        {
+          "t": "raja,"
+        },
+        {
+          "t": "tetapi"
+        },
+        {
+          "t": "ia"
+        },
+        {
+          "t": "menetap"
+        },
+        {
+          "t": "di"
+        },
+        {
+          "t": "sebuah"
+        },
+        {
+          "t": "pondok"
+        },
+        {
+          "t": "di"
+        },
+        {
+          "t": "tepi"
+        },
+        {
+          "t": "hutan."
+        },
+        {
+          "t": "Dayang"
+        },
+        {
+          "t": "Sumbi"
+        },
+        {
+          "t": "tinggal"
+        },
+        {
+          "t": "bersama"
+        },
+        {
+          "t": "anak"
+        },
+        {
+          "t": "laki-lakinya"
+        },
+        {
+          "t": "yang"
+        },
+        {
+          "t": "bernama"
+        },
+        {
+          "t": "Sangkuriang."
+        },
+        {
+          "t": "Mereka"
+        },
+        {
+          "t": "juga"
+        },
+        {
+          "t": "memelihara"
+        },
+        {
+          "t": "seekor"
+        },
+        {
+          "t": "anjing"
+        },
+        {
+          "t": "hitam"
+        },
+        {
+          "t": "yang"
+        },
+        {
+          "t": "setia"
+        },
+        {
+          "t": "bernama"
+        },
+        {
+          "t": "Tumang."
+        },
+        {
+          "t": "Mereka"
+        },
+        {
+          "t": "hidup"
+        },
+        {
+          "t": "sederhana,"
+        },
+        {
+          "t": "tetapi"
+        },
+        {
+          "t": "bahagia."
+        },
+        {
+          "t": "Ke"
+        },
+        {
+          "t": "mana"
+        },
+        {
+          "t": "pun"
+        },
+        {
+          "t": "Sangkuriang"
+        },
+        {
+          "t": "pergi,"
+        },
+        {
+          "t": "Tumang"
+        },
+        {
+          "t": "selalu"
+        },
+        {
+          "t": "menemaninya."
+        }
+      ],
+      "next": "p02"
+    },
+    "p02": {
+      "image": "img/p02.webp",
+      "words": [
+        {
+          "t": "Dayang"
+        },
+        {
+          "t": "Sumbi"
+        },
+        {
+          "t": "pandai"
+        },
+        {
+          "t": "menenun.",
+          "dict": "menenun"
+        },
+        {
+          "t": "Setiap"
+        },
+        {
+          "t": "hari,"
+        },
+        {
+          "t": "ia"
+        },
+        {
+          "t": "duduk"
+        },
+        {
+          "t": "di"
+        },
+        {
+          "t": "depan"
+        },
+        {
+          "t": "alat"
+        },
+        {
+          "t": "tenunnya"
+        },
+        {
+          "t": "dan"
+        },
+        {
+          "t": "membuat"
+        },
+        {
+          "t": "kain"
+        },
+        {
+          "t": "yang"
+        },
+        {
+          "t": "indah."
+        },
+        {
+          "t": "Sementara"
+        },
+        {
+          "t": "itu,"
+        },
+        {
+          "t": "Sangkuriang"
+        },
+        {
+          "t": "tumbuh"
+        },
+        {
+          "t": "menjadi"
+        },
+        {
+          "t": "anak"
+        },
+        {
+          "t": "yang"
+        },
+        {
+          "t": "kuat"
+        },
+        {
+          "t": "dan"
+        },
+        {
+          "t": "pemberani."
+        },
+        {
+          "t": "Ia"
+        },
+        {
+          "t": "suka"
+        },
+        {
+          "t": "berburu"
+        },
+        {
+          "t": "di"
+        },
+        {
+          "t": "hutan"
+        },
+        {
+          "t": "bersama"
+        },
+        {
+          "t": "Tumang."
+        },
+        {
+          "t": "Tumang"
+        },
+        {
+          "t": "pandai"
+        },
+        {
+          "t": "mencium"
+        },
+        {
+          "t": "jejak"
+        },
+        {
+          "t": "binatang"
+        },
+        {
+          "t": "dan"
+        },
+        {
+          "t": "berlari"
+        },
+        {
+          "t": "sangat"
+        },
+        {
+          "t": "cepat."
+        },
+        {
+          "t": "Berkat"
+        },
+        {
+          "t": "bantuan"
+        },
+        {
+          "t": "Tumang,"
+        },
+        {
+          "t": "Sangkuriang"
+        },
+        {
+          "t": "hampir"
+        },
+        {
+          "t": "selalu"
+        },
+        {
+          "t": "pulang"
+        },
+        {
+          "t": "membawa"
+        },
+        {
+          "t": "hasil"
+        },
+        {
+          "t": "buruan."
+        },
+        {
+          "t": "Dayang"
+        },
+        {
+          "t": "Sumbi"
+        },
+        {
+          "t": "bangga"
+        },
+        {
+          "t": "pada"
+        },
+        {
+          "t": "anaknya."
+        },
+        {
+          "t": "Ia"
+        },
+        {
+          "t": "sering"
+        },
+        {
+          "t": "memuji"
+        },
+        {
+          "t": "kerajinan"
+        },
+        {
+          "t": "Sangkuriang."
+        }
+      ],
+      "hotspots": [
+        {
+          "x": 0.05,
+          "y": 0.3,
+          "w": 0.4,
+          "h": 0.55,
+          "sound": "audio/sfx-tenun.m4a"
+        }
+      ],
+      "next": "p03"
+    },
+    "p03": {
+      "image": "img/p03.webp",
+      "words": [
+        {
+          "t": "Suatu"
+        },
+        {
+          "t": "hari,"
+        },
+        {
+          "t": "Dayang"
+        },
+        {
+          "t": "Sumbi"
+        },
+        {
+          "t": "memanggil"
+        },
+        {
+          "t": "Sangkuriang."
+        },
+        {
+          "t": "\"Nak,"
+        },
+        {
+          "t": "Ibu"
+        },
+        {
+          "t": "ingin"
+        },
+        {
+          "t": "makan"
+        },
+        {
+          "t": "hati"
+        },
+        {
+          "t": "rusa."
+        },
+        {
+          "t": "Maukah"
+        },
+        {
+          "t": "kau"
+        },
+        {
+          "t": "berburu"
+        },
+        {
+          "t": "rusa"
+        },
+        {
+          "t": "untuk"
+        },
+        {
+          "t": "Ibu?\""
+        },
+        {
+          "t": "pintanya."
+        },
+        {
+          "t": "Sangkuriang"
+        },
+        {
+          "t": "langsung"
+        },
+        {
+          "t": "setuju."
+        },
+        {
+          "t": "Ia"
+        },
+        {
+          "t": "ingin"
+        },
+        {
+          "t": "sekali"
+        },
+        {
+          "t": "membuat"
+        },
+        {
+          "t": "ibunya"
+        },
+        {
+          "t": "senang."
+        },
+        {
+          "t": "Ia"
+        },
+        {
+          "t": "mengambil"
+        },
+        {
+          "t": "busur"
+        },
+        {
+          "t": "dan"
+        },
+        {
+          "t": "anak"
+        },
+        {
+          "t": "panahnya,"
+        },
+        {
+          "t": "lalu"
+        },
+        {
+          "t": "bersiul"
+        },
+        {
+          "t": "memanggil"
+        },
+        {
+          "t": "Tumang."
+        },
+        {
+          "t": "Tumang"
+        },
+        {
+          "t": "datang"
+        },
+        {
+          "t": "sambil"
+        },
+        {
+          "t": "menggoyangkan"
+        },
+        {
+          "t": "ekornya"
+        },
+        {
+          "t": "dengan"
+        },
+        {
+          "t": "gembira."
+        },
+        {
+          "t": "Pagi-pagi"
+        },
+        {
+          "t": "sekali,"
+        },
+        {
+          "t": "mereka"
+        },
+        {
+          "t": "berangkat"
+        },
+        {
+          "t": "ke"
+        },
+        {
+          "t": "dalam"
+        },
+        {
+          "t": "hutan."
+        },
+        {
+          "t": "\"Hari"
+        },
+        {
+          "t": "ini"
+        },
+        {
+          "t": "kita"
+        },
+        {
+          "t": "harus"
+        },
+        {
+          "t": "mendapat"
+        },
+        {
+          "t": "rusa"
+        },
+        {
+          "t": "yang"
+        },
+        {
+          "t": "paling"
+        },
+        {
+          "t": "besar,"
+        },
+        {
+          "t": "Tumang,\""
+        },
+        {
+          "t": "kata"
+        },
+        {
+          "t": "Sangkuriang"
+        },
+        {
+          "t": "dengan"
+        },
+        {
+          "t": "semangat."
+        }
+      ],
+      "next": "p04"
+    },
+    "p04": {
+      "image": "img/p04.webp",
+      "words": [
+        {
+          "t": "Sangkuriang"
+        },
+        {
+          "t": "dan"
+        },
+        {
+          "t": "Tumang"
+        },
+        {
+          "t": "berjalan"
+        },
+        {
+          "t": "menyusuri"
+        },
+        {
+          "t": "hutan"
+        },
+        {
+          "t": "sepanjang"
+        },
+        {
+          "t": "hari."
+        },
+        {
+          "t": "Namun,"
+        },
+        {
+          "t": "tidak"
+        },
+        {
+          "t": "seekor"
+        },
+        {
+          "t": "rusa"
+        },
+        {
+          "t": "pun"
+        },
+        {
+          "t": "mereka"
+        },
+        {
+          "t": "temukan."
+        },
+        {
+          "t": "Matahari"
+        },
+        {
+          "t": "mulai"
+        },
+        {
+          "t": "condong"
+        },
+        {
+          "t": "ke"
+        },
+        {
+          "t": "barat."
+        },
+        {
+          "t": "Sangkuriang"
+        },
+        {
+          "t": "mulai"
+        },
+        {
+          "t": "lelah"
+        },
+        {
+          "t": "dan"
+        },
+        {
+          "t": "kesal."
+        },
+        {
+          "t": "Perutnya"
+        },
+        {
+          "t": "lapar,"
+        },
+        {
+          "t": "dan"
+        },
+        {
+          "t": "kakinya"
+        },
+        {
+          "t": "terasa"
+        },
+        {
+          "t": "pegal."
+        },
+        {
+          "t": "Akhirnya,"
+        },
+        {
+          "t": "di"
+        },
+        {
+          "t": "balik"
+        },
+        {
+          "t": "semak-semak,"
+        },
+        {
+          "t": "ia"
+        },
+        {
+          "t": "melihat"
+        },
+        {
+          "t": "seekor"
+        },
+        {
+          "t": "rusa"
+        },
+        {
+          "t": "sedang"
+        },
+        {
+          "t": "makan"
+        },
+        {
+          "t": "rumput."
+        },
+        {
+          "t": "Rusa"
+        },
+        {
+          "t": "itu"
+        },
+        {
+          "t": "besar"
+        },
+        {
+          "t": "dan"
+        },
+        {
+          "t": "tanduknya"
+        },
+        {
+          "t": "indah."
+        },
+        {
+          "t": "\"Kejar"
+        },
+        {
+          "t": "dia,"
+        },
+        {
+          "t": "Tumang!\""
+        },
+        {
+          "t": "bisiknya."
+        },
+        {
+          "t": "Anehnya,"
+        },
+        {
+          "t": "Tumang"
+        },
+        {
+          "t": "hanya"
+        },
+        {
+          "t": "diam."
+        },
+        {
+          "t": "Ia"
+        },
+        {
+          "t": "tidak"
+        },
+        {
+          "t": "mau"
+        },
+        {
+          "t": "bergerak"
+        },
+        {
+          "t": "sedikit"
+        },
+        {
+          "t": "pun,"
+        },
+        {
+          "t": "walaupun"
+        },
+        {
+          "t": "Sangkuriang"
+        },
+        {
+          "t": "berkali-kali"
+        },
+        {
+          "t": "menyuruhnya."
+        }
+      ],
+      "hotspots": [
+        {
+          "x": 0.6,
+          "y": 0.35,
+          "w": 0.35,
+          "h": 0.45,
+          "sound": "audio/sfx-semak.m4a"
+        }
+      ],
+      "next": "p05"
+    },
+    "p05": {
+      "image": "img/p05.webp",
+      "words": [
+        {
+          "t": "Rusa"
+        },
+        {
+          "t": "itu"
+        },
+        {
+          "t": "terkejut"
+        },
+        {
+          "t": "dan"
+        },
+        {
+          "t": "lari"
+        },
+        {
+          "t": "menghilang"
+        },
+        {
+          "t": "ke"
+        },
+        {
+          "t": "dalam"
+        },
+        {
+          "t": "hutan."
+        },
+        {
+          "t": "Sangkuriang"
+        },
+        {
+          "t": "sangat"
+        },
+        {
+          "t": "marah"
+        },
+        {
+          "t": "kepada"
+        },
+        {
+          "t": "Tumang."
+        },
+        {
+          "t": "Ia"
+        },
+        {
+          "t": "tidak"
+        },
+        {
+          "t": "berpikir"
+        },
+        {
+          "t": "panjang."
+        },
+        {
+          "t": "Ia"
+        },
+        {
+          "t": "lupa"
+        },
+        {
+          "t": "bahwa"
+        },
+        {
+          "t": "Tumang"
+        },
+        {
+          "t": "selalu"
+        },
+        {
+          "t": "setia"
+        },
+        {
+          "t": "menemaninya."
+        },
+        {
+          "t": "Dalam"
+        },
+        {
+          "t": "amarahnya,"
+        },
+        {
+          "t": "Sangkuriang"
+        },
+        {
+          "t": "memanah"
+        },
+        {
+          "t": "Tumang"
+        },
+        {
+          "t": "hingga"
+        },
+        {
+          "t": "anjing"
+        },
+        {
+          "t": "setia"
+        },
+        {
+          "t": "itu"
+        },
+        {
+          "t": "mati."
+        },
+        {
+          "t": "Setelah"
+        },
+        {
+          "t": "amarahnya"
+        },
+        {
+          "t": "reda,"
+        },
+        {
+          "t": "Sangkuriang"
+        },
+        {
+          "t": "menyesal,"
+        },
+        {
+          "t": "tetapi"
+        },
+        {
+          "t": "ia"
+        },
+        {
+          "t": "juga"
+        },
+        {
+          "t": "takut"
+        },
+        {
+          "t": "pulang"
+        },
+        {
+          "t": "dengan"
+        },
+        {
+          "t": "tangan"
+        },
+        {
+          "t": "kosong."
+        },
+        {
+          "t": "Ia"
+        },
+        {
+          "t": "lalu"
+        },
+        {
+          "t": "membawa"
+        },
+        {
+          "t": "pulang"
+        },
+        {
+          "t": "hati"
+        },
+        {
+          "t": "Tumang."
+        },
+        {
+          "t": "Kepada"
+        },
+        {
+          "t": "ibunya,"
+        },
+        {
+          "t": "ia"
+        },
+        {
+          "t": "berkata"
+        },
+        {
+          "t": "bahwa"
+        },
+        {
+          "t": "itu"
+        },
+        {
+          "t": "adalah"
+        },
+        {
+          "t": "hati"
+        },
+        {
+          "t": "rusa."
+        }
+      ],
+      "next": "p06"
+    },
+    "p06": {
+      "image": "img/p06.webp",
+      "words": [
+        {
+          "t": "Dayang"
+        },
+        {
+          "t": "Sumbi"
+        },
+        {
+          "t": "memasak"
+        },
+        {
+          "t": "hati"
+        },
+        {
+          "t": "itu"
+        },
+        {
+          "t": "dengan"
+        },
+        {
+          "t": "senang."
+        },
+        {
+          "t": "Setelah"
+        },
+        {
+          "t": "selesai,"
+        },
+        {
+          "t": "ia"
+        },
+        {
+          "t": "bertanya,"
+        },
+        {
+          "t": "\"Di"
+        },
+        {
+          "t": "mana"
+        },
+        {
+          "t": "Tumang,"
+        },
+        {
+          "t": "Nak?"
+        },
+        {
+          "t": "Ibu"
+        },
+        {
+          "t": "tidak"
+        },
+        {
+          "t": "melihatnya"
+        },
+        {
+          "t": "sejak"
+        },
+        {
+          "t": "tadi.\""
+        },
+        {
+          "t": "Sangkuriang"
+        },
+        {
+          "t": "terdiam,"
+        },
+        {
+          "t": "lalu"
+        },
+        {
+          "t": "mengaku"
+        },
+        {
+          "t": "dengan"
+        },
+        {
+          "t": "suara"
+        },
+        {
+          "t": "pelan."
+        },
+        {
+          "t": "Ia"
+        },
+        {
+          "t": "berkata"
+        },
+        {
+          "t": "bahwa"
+        },
+        {
+          "t": "hati"
+        },
+        {
+          "t": "itu"
+        },
+        {
+          "t": "bukan"
+        },
+        {
+          "t": "hati"
+        },
+        {
+          "t": "rusa,"
+        },
+        {
+          "t": "melainkan"
+        },
+        {
+          "t": "hati"
+        },
+        {
+          "t": "Tumang."
+        },
+        {
+          "t": "Mendengar"
+        },
+        {
+          "t": "itu,"
+        },
+        {
+          "t": "Dayang"
+        },
+        {
+          "t": "Sumbi"
+        },
+        {
+          "t": "sangat"
+        },
+        {
+          "t": "terkejut,"
+        },
+        {
+          "t": "marah,"
+        },
+        {
+          "t": "dan"
+        },
+        {
+          "t": "sedih."
+        },
+        {
+          "t": "Tanpa"
+        },
+        {
+          "t": "berpikir"
+        },
+        {
+          "t": "panjang,"
+        },
+        {
+          "t": "ia"
+        },
+        {
+          "t": "memukulkan"
+        },
+        {
+          "t": "centong",
+          "dict": "centong"
+        },
+        {
+          "t": "nasi"
+        },
+        {
+          "t": "yang"
+        },
+        {
+          "t": "sedang"
+        },
+        {
+          "t": "dipegangnya"
+        },
+        {
+          "t": "ke"
+        },
+        {
+          "t": "kepala"
+        },
+        {
+          "t": "Sangkuriang."
+        },
+        {
+          "t": "Kepala"
+        },
+        {
+          "t": "Sangkuriang"
+        },
+        {
+          "t": "pun"
+        },
+        {
+          "t": "terluka."
+        }
+      ],
+      "next": "p07"
+    },
+    "p07": {
+      "image": "img/p07.webp",
+      "words": [
+        {
+          "t": "\"Pergi"
+        },
+        {
+          "t": "kau"
+        },
+        {
+          "t": "dari"
+        },
+        {
+          "t": "sini!"
+        },
+        {
+          "t": "Ibu"
+        },
+        {
+          "t": "tidak"
+        },
+        {
+          "t": "mau"
+        },
+        {
+          "t": "melihatmu"
+        },
+        {
+          "t": "lagi!\""
+        },
+        {
+          "t": "seru"
+        },
+        {
+          "t": "Dayang"
+        },
+        {
+          "t": "Sumbi."
+        },
+        {
+          "t": "Sangkuriang"
+        },
+        {
+          "t": "sangat"
+        },
+        {
+          "t": "sedih"
+        },
+        {
+          "t": "dan"
+        },
+        {
+          "t": "malu."
+        },
+        {
+          "t": "Ia"
+        },
+        {
+          "t": "menyesal"
+        },
+        {
+          "t": "telah"
+        },
+        {
+          "t": "berbohong"
+        },
+        {
+          "t": "kepada"
+        },
+        {
+          "t": "ibunya."
+        },
+        {
+          "t": "Sambil"
+        },
+        {
+          "t": "memegangi"
+        },
+        {
+          "t": "kepalanya"
+        },
+        {
+          "t": "yang"
+        },
+        {
+          "t": "luka,"
+        },
+        {
+          "t": "ia"
+        },
+        {
+          "t": "meninggalkan"
+        },
+        {
+          "t": "rumah"
+        },
+        {
+          "t": "dan"
+        },
+        {
+          "t": "masuk"
+        },
+        {
+          "t": "ke"
+        },
+        {
+          "t": "hutan."
+        },
+        {
+          "t": "Setelah"
+        },
+        {
+          "t": "Sangkuriang"
+        },
+        {
+          "t": "pergi,"
+        },
+        {
+          "t": "Dayang"
+        },
+        {
+          "t": "Sumbi"
+        },
+        {
+          "t": "menyesal."
+        },
+        {
+          "t": "Ia"
+        },
+        {
+          "t": "berdoa"
+        },
+        {
+          "t": "siang"
+        },
+        {
+          "t": "dan"
+        },
+        {
+          "t": "malam"
+        },
+        {
+          "t": "memohon"
+        },
+        {
+          "t": "ampun."
+        },
+        {
+          "t": "Ia"
+        },
+        {
+          "t": "berharap"
+        },
+        {
+          "t": "suatu"
+        },
+        {
+          "t": "hari"
+        },
+        {
+          "t": "dapat"
+        },
+        {
+          "t": "bertemu"
+        },
+        {
+          "t": "lagi"
+        },
+        {
+          "t": "dengan"
+        },
+        {
+          "t": "anaknya."
+        },
+        {
+          "t": "Menurut"
+        },
+        {
+          "t": "cerita,"
+        },
+        {
+          "t": "doanya"
+        },
+        {
+          "t": "dikabulkan,"
+        },
+        {
+          "t": "dan"
+        },
+        {
+          "t": "ia"
+        },
+        {
+          "t": "mendapat"
+        },
+        {
+          "t": "anugerah"
+        },
+        {
+          "t": "untuk"
+        },
+        {
+          "t": "tetap"
+        },
+        {
+          "t": "awet",
+          "dict": "awet-muda"
+        },
+        {
+          "t": "muda"
+        },
+        {
+          "t": "selamanya."
+        }
+      ],
+      "next": "p08"
+    },
+    "p08": {
+      "image": "img/p08.webp",
+      "words": [
+        {
+          "t": "Sangkuriang"
+        },
+        {
+          "t": "mengembara"
+        },
+        {
+          "t": "dari"
+        },
+        {
+          "t": "satu"
+        },
+        {
+          "t": "tempat"
+        },
+        {
+          "t": "ke"
+        },
+        {
+          "t": "tempat"
+        },
+        {
+          "t": "lain"
+        },
+        {
+          "t": "selama"
+        },
+        {
+          "t": "bertahun-tahun."
+        },
+        {
+          "t": "Ia"
+        },
+        {
+          "t": "berguru"
+        },
+        {
+          "t": "kepada"
+        },
+        {
+          "t": "banyak"
+        },
+        {
+          "t": "orang"
+        },
+        {
+          "t": "sakti."
+        },
+        {
+          "t": "Ia"
+        },
+        {
+          "t": "mendaki"
+        },
+        {
+          "t": "gunung,"
+        },
+        {
+          "t": "menyeberangi"
+        },
+        {
+          "t": "sungai,"
+        },
+        {
+          "t": "dan"
+        },
+        {
+          "t": "singgah"
+        },
+        {
+          "t": "di"
+        },
+        {
+          "t": "banyak"
+        },
+        {
+          "t": "desa."
+        },
+        {
+          "t": "Ia"
+        },
+        {
+          "t": "belajar"
+        },
+        {
+          "t": "ilmu"
+        },
+        {
+          "t": "bela"
+        },
+        {
+          "t": "diri"
+        },
+        {
+          "t": "dan"
+        },
+        {
+          "t": "berbagai"
+        },
+        {
+          "t": "ilmu"
+        },
+        {
+          "t": "kesaktian."
+        },
+        {
+          "t": "Lama-kelamaan,"
+        },
+        {
+          "t": "Sangkuriang"
+        },
+        {
+          "t": "tumbuh"
+        },
+        {
+          "t": "menjadi"
+        },
+        {
+          "t": "pemuda"
+        },
+        {
+          "t": "yang"
+        },
+        {
+          "t": "gagah,"
+        },
+        {
+          "t": "kuat,"
+        },
+        {
+          "t": "dan"
+        },
+        {
+          "t": "sangat"
+        },
+        {
+          "t": "sakti."
+        },
+        {
+          "t": "Ia"
+        },
+        {
+          "t": "bahkan"
+        },
+        {
+          "t": "bisa"
+        },
+        {
+          "t": "memerintah"
+        },
+        {
+          "t": "makhluk"
+        },
+        {
+          "t": "halus"
+        },
+        {
+          "t": "untuk"
+        },
+        {
+          "t": "membantunya."
+        },
+        {
+          "t": "Karena"
+        },
+        {
+          "t": "sudah"
+        },
+        {
+          "t": "begitu"
+        },
+        {
+          "t": "lama,"
+        },
+        {
+          "t": "wajah"
+        },
+        {
+          "t": "ibunya"
+        },
+        {
+          "t": "pun"
+        },
+        {
+          "t": "hanya"
+        },
+        {
+          "t": "samar-samar"
+        },
+        {
+          "t": "dalam"
+        },
+        {
+          "t": "ingatannya."
+        }
+      ],
+      "next": "p09"
+    },
+    "p09": {
+      "image": "img/p09.webp",
+      "words": [
+        {
+          "t": "Suatu"
+        },
+        {
+          "t": "hari,"
+        },
+        {
+          "t": "pengembaraannya"
+        },
+        {
+          "t": "membawa"
+        },
+        {
+          "t": "Sangkuriang"
+        },
+        {
+          "t": "ke"
+        },
+        {
+          "t": "sebuah"
+        },
+        {
+          "t": "desa"
+        },
+        {
+          "t": "di"
+        },
+        {
+          "t": "tepi"
+        },
+        {
+          "t": "hutan."
+        },
+        {
+          "t": "Di"
+        },
+        {
+          "t": "sana,"
+        },
+        {
+          "t": "ia"
+        },
+        {
+          "t": "melihat"
+        },
+        {
+          "t": "seorang"
+        },
+        {
+          "t": "perempuan"
+        },
+        {
+          "t": "yang"
+        },
+        {
+          "t": "sangat"
+        },
+        {
+          "t": "cantik"
+        },
+        {
+          "t": "sedang"
+        },
+        {
+          "t": "menenun"
+        },
+        {
+          "t": "di"
+        },
+        {
+          "t": "depan"
+        },
+        {
+          "t": "pondoknya."
+        },
+        {
+          "t": "Sangkuriang"
+        },
+        {
+          "t": "langsung"
+        },
+        {
+          "t": "terpikat."
+        },
+        {
+          "t": "Ia"
+        },
+        {
+          "t": "belum"
+        },
+        {
+          "t": "pernah"
+        },
+        {
+          "t": "melihat"
+        },
+        {
+          "t": "perempuan"
+        },
+        {
+          "t": "secantik"
+        },
+        {
+          "t": "itu."
+        },
+        {
+          "t": "Ia"
+        },
+        {
+          "t": "tidak"
+        },
+        {
+          "t": "tahu"
+        },
+        {
+          "t": "bahwa"
+        },
+        {
+          "t": "perempuan"
+        },
+        {
+          "t": "itu"
+        },
+        {
+          "t": "adalah"
+        },
+        {
+          "t": "Dayang"
+        },
+        {
+          "t": "Sumbi,"
+        },
+        {
+          "t": "ibunya"
+        },
+        {
+          "t": "sendiri."
+        },
+        {
+          "t": "Dayang"
+        },
+        {
+          "t": "Sumbi"
+        },
+        {
+          "t": "juga"
+        },
+        {
+          "t": "tidak"
+        },
+        {
+          "t": "mengenali"
+        },
+        {
+          "t": "pemuda"
+        },
+        {
+          "t": "gagah"
+        },
+        {
+          "t": "itu."
+        },
+        {
+          "t": "Mereka"
+        },
+        {
+          "t": "sering"
+        },
+        {
+          "t": "bercakap-cakap"
+        },
+        {
+          "t": "dan"
+        },
+        {
+          "t": "saling"
+        },
+        {
+          "t": "menyukai."
+        },
+        {
+          "t": "Akhirnya,"
+        },
+        {
+          "t": "Sangkuriang"
+        },
+        {
+          "t": "melamar"
+        },
+        {
+          "t": "Dayang"
+        },
+        {
+          "t": "Sumbi."
+        }
+      ],
+      "next": "p10"
+    },
+    "p10": {
+      "image": "img/p10.webp",
+      "words": [
+        {
+          "t": "Dayang"
+        },
+        {
+          "t": "Sumbi"
+        },
+        {
+          "t": "menerima"
+        },
+        {
+          "t": "lamaran"
+        },
+        {
+          "t": "itu."
+        },
+        {
+          "t": "Suatu"
+        },
+        {
+          "t": "hari,"
+        },
+        {
+          "t": "saat"
+        },
+        {
+          "t": "Sangkuriang"
+        },
+        {
+          "t": "hendak"
+        },
+        {
+          "t": "berburu,"
+        },
+        {
+          "t": "Dayang"
+        },
+        {
+          "t": "Sumbi"
+        },
+        {
+          "t": "membantu"
+        },
+        {
+          "t": "merapikan"
+        },
+        {
+          "t": "ikat"
+        },
+        {
+          "t": "kepalanya."
+        },
+        {
+          "t": "Tiba-tiba,"
+        },
+        {
+          "t": "Dayang"
+        },
+        {
+          "t": "Sumbi"
+        },
+        {
+          "t": "melihat"
+        },
+        {
+          "t": "bekas"
+        },
+        {
+          "t": "luka"
+        },
+        {
+          "t": "di"
+        },
+        {
+          "t": "kepala"
+        },
+        {
+          "t": "pemuda"
+        },
+        {
+          "t": "itu."
+        },
+        {
+          "t": "Jantungnya"
+        },
+        {
+          "t": "berdebar"
+        },
+        {
+          "t": "kencang."
+        },
+        {
+          "t": "Tangannya"
+        },
+        {
+          "t": "gemetar,"
+        },
+        {
+          "t": "dan"
+        },
+        {
+          "t": "wajahnya"
+        },
+        {
+          "t": "menjadi"
+        },
+        {
+          "t": "pucat."
+        },
+        {
+          "t": "Ia"
+        },
+        {
+          "t": "teringat"
+        },
+        {
+          "t": "pada"
+        },
+        {
+          "t": "luka"
+        },
+        {
+          "t": "yang"
+        },
+        {
+          "t": "dulu"
+        },
+        {
+          "t": "ia"
+        },
+        {
+          "t": "buat"
+        },
+        {
+          "t": "dengan"
+        },
+        {
+          "t": "centong"
+        },
+        {
+          "t": "nasi."
+        },
+        {
+          "t": "Bekas"
+        },
+        {
+          "t": "luka"
+        },
+        {
+          "t": "itu"
+        },
+        {
+          "t": "masih"
+        },
+        {
+          "t": "terlihat"
+        },
+        {
+          "t": "jelas"
+        },
+        {
+          "t": "walaupun"
+        },
+        {
+          "t": "sudah"
+        },
+        {
+          "t": "bertahun-tahun"
+        },
+        {
+          "t": "berlalu."
+        },
+        {
+          "t": "\"Tidak"
+        },
+        {
+          "t": "salah"
+        },
+        {
+          "t": "lagi,\""
+        },
+        {
+          "t": "pikirnya."
+        },
+        {
+          "t": "\"Pemuda"
+        },
+        {
+          "t": "ini"
+        },
+        {
+          "t": "adalah"
+        },
+        {
+          "t": "Sangkuriang,"
+        },
+        {
+          "t": "anakku"
+        },
+        {
+          "t": "sendiri!\""
+        }
+      ],
+      "next": "p11"
+    },
+    "p11": {
+      "image": "img/p11.webp",
+      "words": [
+        {
+          "t": "Dayang"
+        },
+        {
+          "t": "Sumbi"
+        },
+        {
+          "t": "berkata"
+        },
+        {
+          "t": "kepada"
+        },
+        {
+          "t": "Sangkuriang"
+        },
+        {
+          "t": "bahwa"
+        },
+        {
+          "t": "mereka"
+        },
+        {
+          "t": "tidak"
+        },
+        {
+          "t": "boleh"
+        },
+        {
+          "t": "menikah"
+        },
+        {
+          "t": "karena"
+        },
+        {
+          "t": "Sangkuriang"
+        },
+        {
+          "t": "adalah"
+        },
+        {
+          "t": "anaknya."
+        },
+        {
+          "t": "Namun,"
+        },
+        {
+          "t": "Sangkuriang"
+        },
+        {
+          "t": "tidak"
+        },
+        {
+          "t": "percaya."
+        },
+        {
+          "t": "Ia"
+        },
+        {
+          "t": "mengira"
+        },
+        {
+          "t": "Dayang"
+        },
+        {
+          "t": "Sumbi"
+        },
+        {
+          "t": "hanya"
+        },
+        {
+          "t": "mencari"
+        },
+        {
+          "t": "alasan"
+        },
+        {
+          "t": "untuk"
+        },
+        {
+          "t": "menolaknya."
+        },
+        {
+          "t": "\"Itu"
+        },
+        {
+          "t": "tidak"
+        },
+        {
+          "t": "mungkin."
+        },
+        {
+          "t": "Ibuku"
+        },
+        {
+          "t": "pasti"
+        },
+        {
+          "t": "sudah"
+        },
+        {
+          "t": "tua"
+        },
+        {
+          "t": "sekarang,"
+        },
+        {
+          "t": "sedangkan"
+        },
+        {
+          "t": "kau"
+        },
+        {
+          "t": "masih"
+        },
+        {
+          "t": "muda,\""
+        },
+        {
+          "t": "katanya."
+        },
+        {
+          "t": "Sangkuriang"
+        },
+        {
+          "t": "tetap"
+        },
+        {
+          "t": "ingin"
+        },
+        {
+          "t": "menikah."
+        },
+        {
+          "t": "Dayang"
+        },
+        {
+          "t": "Sumbi"
+        },
+        {
+          "t": "bingung"
+        },
+        {
+          "t": "dan"
+        },
+        {
+          "t": "takut."
+        },
+        {
+          "t": "Ia"
+        },
+        {
+          "t": "tidak"
+        },
+        {
+          "t": "tahu"
+        },
+        {
+          "t": "harus"
+        },
+        {
+          "t": "berbuat"
+        },
+        {
+          "t": "apa."
+        },
+        {
+          "t": "Ia"
+        },
+        {
+          "t": "pun"
+        },
+        {
+          "t": "berpikir"
+        },
+        {
+          "t": "keras"
+        },
+        {
+          "t": "mencari"
+        },
+        {
+          "t": "cara"
+        },
+        {
+          "t": "agar"
+        },
+        {
+          "t": "pernikahan"
+        },
+        {
+          "t": "itu"
+        },
+        {
+          "t": "tidak"
+        },
+        {
+          "t": "terjadi."
+        }
+      ],
+      "next": "p12"
+    },
+    "p12": {
+      "image": "img/p12.webp",
+      "words": [
+        {
+          "t": "Akhirnya,"
+        },
+        {
+          "t": "Dayang"
+        },
+        {
+          "t": "Sumbi"
+        },
+        {
+          "t": "mengajukan"
+        },
+        {
+          "t": "syarat."
+        },
+        {
+          "t": "\"Aku"
+        },
+        {
+          "t": "mau"
+        },
+        {
+          "t": "menikah"
+        },
+        {
+          "t": "denganmu"
+        },
+        {
+          "t": "jika"
+        },
+        {
+          "t": "kau"
+        },
+        {
+          "t": "bisa"
+        },
+        {
+          "t": "membendung",
+          "dict": "membendung"
+        },
+        {
+          "t": "Sungai"
+        },
+        {
+          "t": "Citarum"
+        },
+        {
+          "t": "hingga"
+        },
+        {
+          "t": "menjadi"
+        },
+        {
+          "t": "danau."
+        },
+        {
+          "t": "Buatlah"
+        },
+        {
+          "t": "juga"
+        },
+        {
+          "t": "sebuah"
+        },
+        {
+          "t": "perahu"
+        },
+        {
+          "t": "besar"
+        },
+        {
+          "t": "untuk"
+        },
+        {
+          "t": "kita"
+        },
+        {
+          "t": "berlayar"
+        },
+        {
+          "t": "di"
+        },
+        {
+          "t": "danau"
+        },
+        {
+          "t": "itu."
+        },
+        {
+          "t": "Semuanya"
+        },
+        {
+          "t": "harus"
+        },
+        {
+          "t": "selesai"
+        },
+        {
+          "t": "dalam"
+        },
+        {
+          "t": "satu"
+        },
+        {
+          "t": "malam,"
+        },
+        {
+          "t": "sebelum"
+        },
+        {
+          "t": "fajar",
+          "dict": "fajar"
+        },
+        {
+          "t": "menyingsing.\""
+        },
+        {
+          "t": "Dayang"
+        },
+        {
+          "t": "Sumbi"
+        },
+        {
+          "t": "yakin"
+        },
+        {
+          "t": "syarat"
+        },
+        {
+          "t": "itu"
+        },
+        {
+          "t": "tidak"
+        },
+        {
+          "t": "mungkin"
+        },
+        {
+          "t": "dipenuhi."
+        },
+        {
+          "t": "Tidak"
+        },
+        {
+          "t": "ada"
+        },
+        {
+          "t": "manusia"
+        },
+        {
+          "t": "biasa"
+        },
+        {
+          "t": "yang"
+        },
+        {
+          "t": "sanggup"
+        },
+        {
+          "t": "melakukannya"
+        },
+        {
+          "t": "dalam"
+        },
+        {
+          "t": "semalam."
+        },
+        {
+          "t": "Namun,"
+        },
+        {
+          "t": "Sangkuriang"
+        },
+        {
+          "t": "tersenyum"
+        },
+        {
+          "t": "dan"
+        },
+        {
+          "t": "menyanggupinya"
+        },
+        {
+          "t": "dengan"
+        },
+        {
+          "t": "penuh"
+        },
+        {
+          "t": "percaya"
+        },
+        {
+          "t": "diri."
+        }
+      ],
+      "next": "p13"
+    },
+    "p13": {
+      "image": "img/p13.webp",
+      "words": [
+        {
+          "t": "Malam"
+        },
+        {
+          "t": "itu,"
+        },
+        {
+          "t": "Sangkuriang"
+        },
+        {
+          "t": "mulai"
+        },
+        {
+          "t": "bekerja."
+        },
+        {
+          "t": "Bulan"
+        },
+        {
+          "t": "bersinar"
+        },
+        {
+          "t": "terang,"
+        },
+        {
+          "t": "dan"
+        },
+        {
+          "t": "hutan"
+        },
+        {
+          "t": "terasa"
+        },
+        {
+          "t": "sangat"
+        },
+        {
+          "t": "sunyi."
+        },
+        {
+          "t": "Ia"
+        },
+        {
+          "t": "menebang"
+        },
+        {
+          "t": "sebuah"
+        },
+        {
+          "t": "pohon"
+        },
+        {
+          "t": "yang"
+        },
+        {
+          "t": "sangat"
+        },
+        {
+          "t": "besar"
+        },
+        {
+          "t": "untuk"
+        },
+        {
+          "t": "dibuat"
+        },
+        {
+          "t": "menjadi"
+        },
+        {
+          "t": "perahu."
+        },
+        {
+          "t": "Konon,",
+          "dict": "konon"
+        },
+        {
+          "t": "tunggul"
+        },
+        {
+          "t": "pohon"
+        },
+        {
+          "t": "itu"
+        },
+        {
+          "t": "kini"
+        },
+        {
+          "t": "menjadi"
+        },
+        {
+          "t": "Gunung"
+        },
+        {
+          "t": "Bukit"
+        },
+        {
+          "t": "Tunggul,"
+        },
+        {
+          "t": "sedangkan"
+        },
+        {
+          "t": "ranting"
+        },
+        {
+          "t": "dan"
+        },
+        {
+          "t": "daunnya"
+        },
+        {
+          "t": "yang"
+        },
+        {
+          "t": "ditumpuk"
+        },
+        {
+          "t": "menjadi"
+        },
+        {
+          "t": "Gunung"
+        },
+        {
+          "t": "Burangrang."
+        },
+        {
+          "t": "Sangkuriang"
+        },
+        {
+          "t": "juga"
+        },
+        {
+          "t": "memanggil"
+        },
+        {
+          "t": "makhluk"
+        },
+        {
+          "t": "halus"
+        },
+        {
+          "t": "untuk"
+        },
+        {
+          "t": "membantunya"
+        },
+        {
+          "t": "membendung"
+        },
+        {
+          "t": "Sungai"
+        },
+        {
+          "t": "Citarum."
+        },
+        {
+          "t": "Batu-batu"
+        },
+        {
+          "t": "besar"
+        },
+        {
+          "t": "disusun,"
+        },
+        {
+          "t": "dan"
+        },
+        {
+          "t": "air"
+        },
+        {
+          "t": "sungai"
+        },
+        {
+          "t": "mulai"
+        },
+        {
+          "t": "tertahan."
+        },
+        {
+          "t": "Sedikit"
+        },
+        {
+          "t": "demi"
+        },
+        {
+          "t": "sedikit,"
+        },
+        {
+          "t": "lembah"
+        },
+        {
+          "t": "itu"
+        },
+        {
+          "t": "berubah"
+        },
+        {
+          "t": "menjadi"
+        },
+        {
+          "t": "danau."
+        }
+      ],
+      "hotspots": [
+        {
+          "x": 0.0,
+          "y": 0.1,
+          "w": 0.45,
+          "h": 0.7,
+          "sound": "audio/sfx-pohon-tumbang.m4a"
+        }
+      ],
+      "next": "p14"
+    },
+    "p14": {
+      "image": "img/p14.webp",
+      "words": [
+        {
+          "t": "Menjelang"
+        },
+        {
+          "t": "pagi,"
+        },
+        {
+          "t": "danau"
+        },
+        {
+          "t": "sudah"
+        },
+        {
+          "t": "hampir"
+        },
+        {
+          "t": "penuh,"
+        },
+        {
+          "t": "dan"
+        },
+        {
+          "t": "perahu"
+        },
+        {
+          "t": "hampir"
+        },
+        {
+          "t": "selesai."
+        },
+        {
+          "t": "Dayang"
+        },
+        {
+          "t": "Sumbi"
+        },
+        {
+          "t": "gelisah"
+        },
+        {
+          "t": "melihatnya."
+        },
+        {
+          "t": "Ia"
+        },
+        {
+          "t": "tidak"
+        },
+        {
+          "t": "menyangka"
+        },
+        {
+          "t": "Sangkuriang"
+        },
+        {
+          "t": "bisa"
+        },
+        {
+          "t": "bekerja"
+        },
+        {
+          "t": "secepat"
+        },
+        {
+          "t": "itu."
+        },
+        {
+          "t": "Ia"
+        },
+        {
+          "t": "berdoa"
+        },
+        {
+          "t": "memohon"
+        },
+        {
+          "t": "pertolongan."
+        },
+        {
+          "t": "Lalu,"
+        },
+        {
+          "t": "ia"
+        },
+        {
+          "t": "membentangkan"
+        },
+        {
+          "t": "kain"
+        },
+        {
+          "t": "putih"
+        },
+        {
+          "t": "yang"
+        },
+        {
+          "t": "panjang"
+        },
+        {
+          "t": "di"
+        },
+        {
+          "t": "sebelah"
+        },
+        {
+          "t": "timur"
+        },
+        {
+          "t": "sehingga"
+        },
+        {
+          "t": "langit"
+        },
+        {
+          "t": "tampak"
+        },
+        {
+          "t": "terang"
+        },
+        {
+          "t": "seperti"
+        },
+        {
+          "t": "fajar"
+        },
+        {
+          "t": "yang"
+        },
+        {
+          "t": "mulai"
+        },
+        {
+          "t": "menyingsing."
+        },
+        {
+          "t": "Ia"
+        },
+        {
+          "t": "juga"
+        },
+        {
+          "t": "membangunkan"
+        },
+        {
+          "t": "para"
+        },
+        {
+          "t": "perempuan"
+        },
+        {
+          "t": "desa"
+        },
+        {
+          "t": "untuk"
+        },
+        {
+          "t": "menumbuk"
+        },
+        {
+          "t": "padi."
+        },
+        {
+          "t": "Suara"
+        },
+        {
+          "t": "lesung"
+        },
+        {
+          "t": "terdengar"
+        },
+        {
+          "t": "bertalu-talu,"
+        },
+        {
+          "t": "dan"
+        },
+        {
+          "t": "ayam-ayam"
+        },
+        {
+          "t": "jantan"
+        },
+        {
+          "t": "pun"
+        },
+        {
+          "t": "berkokok."
+        }
+      ],
+      "hotspots": [
+        {
+          "x": 0.65,
+          "y": 0.55,
+          "w": 0.3,
+          "h": 0.4,
+          "sound": "audio/sfx-ayam.m4a"
+        }
+      ],
+      "next": "p15"
+    },
+    "p15": {
+      "image": "img/p15.webp",
+      "words": [
+        {
+          "t": "Makhluk"
+        },
+        {
+          "t": "halus"
+        },
+        {
+          "t": "yang"
+        },
+        {
+          "t": "membantu"
+        },
+        {
+          "t": "Sangkuriang"
+        },
+        {
+          "t": "mengira"
+        },
+        {
+          "t": "pagi"
+        },
+        {
+          "t": "sudah"
+        },
+        {
+          "t": "tiba."
+        },
+        {
+          "t": "Mereka"
+        },
+        {
+          "t": "ketakutan"
+        },
+        {
+          "t": "dan"
+        },
+        {
+          "t": "lari"
+        },
+        {
+          "t": "meninggalkan"
+        },
+        {
+          "t": "pekerjaannya."
+        },
+        {
+          "t": "Bendungan"
+        },
+        {
+          "t": "dan"
+        },
+        {
+          "t": "perahu"
+        },
+        {
+          "t": "pun"
+        },
+        {
+          "t": "tidak"
+        },
+        {
+          "t": "selesai"
+        },
+        {
+          "t": "tepat"
+        },
+        {
+          "t": "waktu."
+        },
+        {
+          "t": "Sangkuriang"
+        },
+        {
+          "t": "sangat"
+        },
+        {
+          "t": "marah"
+        },
+        {
+          "t": "karena"
+        },
+        {
+          "t": "merasa"
+        },
+        {
+          "t": "dicurangi."
+        },
+        {
+          "t": "Usahanya"
+        },
+        {
+          "t": "semalaman"
+        },
+        {
+          "t": "menjadi"
+        },
+        {
+          "t": "sia-sia."
+        },
+        {
+          "t": "Dengan"
+        },
+        {
+          "t": "sekuat"
+        },
+        {
+          "t": "tenaga,"
+        },
+        {
+          "t": "ia"
+        },
+        {
+          "t": "menendang"
+        },
+        {
+          "t": "perahu"
+        },
+        {
+          "t": "besar"
+        },
+        {
+          "t": "itu."
+        },
+        {
+          "t": "Bumi"
+        },
+        {
+          "t": "berguncang"
+        },
+        {
+          "t": "keras."
+        },
+        {
+          "t": "Pohon-pohon"
+        },
+        {
+          "t": "bergoyang,"
+        },
+        {
+          "t": "dan"
+        },
+        {
+          "t": "burung-burung"
+        },
+        {
+          "t": "beterbangan"
+        },
+        {
+          "t": "ketakutan."
+        },
+        {
+          "t": "Perahu"
+        },
+        {
+          "t": "itu"
+        },
+        {
+          "t": "melayang"
+        },
+        {
+          "t": "jauh,"
+        },
+        {
+          "t": "lalu"
+        },
+        {
+          "t": "jatuh"
+        },
+        {
+          "t": "dalam"
+        },
+        {
+          "t": "keadaan"
+        },
+        {
+          "t": "tertelungkup."
+        },
+        {
+          "t": "Lama-kelamaan,"
+        },
+        {
+          "t": "perahu"
+        },
+        {
+          "t": "itu"
+        },
+        {
+          "t": "berubah"
+        },
+        {
+          "t": "menjadi"
+        },
+        {
+          "t": "sebuah"
+        },
+        {
+          "t": "gunung."
+        }
+      ],
+      "next": "p16"
+    },
+    "p16": {
+      "image": "img/p16.webp",
+      "words": [
+        {
+          "t": "Gunung"
+        },
+        {
+          "t": "itu"
+        },
+        {
+          "t": "kini"
+        },
+        {
+          "t": "dikenal"
+        },
+        {
+          "t": "sebagai"
+        },
+        {
+          "t": "Gunung"
+        },
+        {
+          "t": "Tangkuban"
+        },
+        {
+          "t": "Perahu,"
+        },
+        {
+          "t": "artinya"
+        },
+        {
+          "t": "perahu"
+        },
+        {
+          "t": "yang"
+        },
+        {
+          "t": "tertelungkup."
+        },
+        {
+          "t": "Gunung"
+        },
+        {
+          "t": "ini"
+        },
+        {
+          "t": "terletak"
+        },
+        {
+          "t": "di"
+        },
+        {
+          "t": "sebelah"
+        },
+        {
+          "t": "utara"
+        },
+        {
+          "t": "Kota"
+        },
+        {
+          "t": "Bandung,"
+        },
+        {
+          "t": "Jawa"
+        },
+        {
+          "t": "Barat."
+        },
+        {
+          "t": "Jika"
+        },
+        {
+          "t": "dilihat"
+        },
+        {
+          "t": "dari"
+        },
+        {
+          "t": "kejauhan,"
+        },
+        {
+          "t": "bentuknya"
+        },
+        {
+          "t": "memang"
+        },
+        {
+          "t": "mirip"
+        },
+        {
+          "t": "perahu"
+        },
+        {
+          "t": "terbalik."
+        },
+        {
+          "t": "Banyak"
+        },
+        {
+          "t": "orang"
+        },
+        {
+          "t": "datang"
+        },
+        {
+          "t": "untuk"
+        },
+        {
+          "t": "melihat"
+        },
+        {
+          "t": "kawahnya"
+        },
+        {
+          "t": "yang"
+        },
+        {
+          "t": "mengepulkan"
+        },
+        {
+          "t": "asap."
+        },
+        {
+          "t": "Menurut"
+        },
+        {
+          "t": "cerita,"
+        },
+        {
+          "t": "air"
+        },
+        {
+          "t": "yang"
+        },
+        {
+          "t": "dibendung"
+        },
+        {
+          "t": "Sangkuriang"
+        },
+        {
+          "t": "menjadi"
+        },
+        {
+          "t": "danau"
+        },
+        {
+          "t": "besar"
+        },
+        {
+          "t": "yang"
+        },
+        {
+          "t": "kini"
+        },
+        {
+          "t": "sudah"
+        },
+        {
+          "t": "mengering."
+        },
+        {
+          "t": "Di"
+        },
+        {
+          "t": "bekas"
+        },
+        {
+          "t": "danau"
+        },
+        {
+          "t": "itulah"
+        },
+        {
+          "t": "sekarang"
+        },
+        {
+          "t": "berdiri"
+        },
+        {
+          "t": "Kota"
+        },
+        {
+          "t": "Bandung."
+        },
+        {
+          "t": "Tamat."
+        }
+      ],
+      "hotspots": [
+        {
+          "x": 0.55,
+          "y": 0.15,
+          "w": 0.4,
+          "h": 0.4,
+          "sound": "audio/sfx-angin.m4a"
+        }
+      ],
+      "end": true
+    }
+  },
+  "minigames": []
+}

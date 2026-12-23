@@ -1,0 +1,1425 @@
+{
+  "schemaVersion": 1,
+  "id": "roro-jonggrang",
+  "title": "Roro Jonggrang",
+  "lang": "id",
+  "level": "B",
+  "startPage": "p01",
+  "characterCard": {
+    "id": "roro-jonggrang",
+    "name": "Roro Jonggrang",
+    "image": "img/card.webp"
+  },
+  "dictionary": {
+    "sakti": {
+      "meaning": "Punya kekuatan yang luar biasa atau ajaib.",
+      "image": "img/dict/sakti.webp"
+    },
+    "gugur": {
+      "meaning": "Meninggal dunia dalam perang.",
+      "image": "img/dict/gugur.webp"
+    },
+    "candi": {
+      "meaning": "Bangunan batu kuno. Dulu candi dipakai sebagai tempat beribadah.",
+      "image": "img/dict/candi.webp"
+    },
+    "dayang": {
+      "meaning": "Pelayan perempuan di istana.",
+      "image": "img/dict/dayang.webp"
+    },
+    "lesung": {
+      "meaning": "Wadah kayu panjang untuk menumbuk padi.",
+      "image": "img/dict/lesung.webp"
+    },
+    "arca": {
+      "meaning": "Patung yang dipahat dari batu.",
+      "image": "img/dict/arca.webp"
+    }
+  },
+  "pages": {
+    "p01": {
+      "image": "img/p01.webp",
+      "words": [
+        {
+          "t": "Dahulu"
+        },
+        {
+          "t": "kala,"
+        },
+        {
+          "t": "di"
+        },
+        {
+          "t": "tanah"
+        },
+        {
+          "t": "Jawa,"
+        },
+        {
+          "t": "ada"
+        },
+        {
+          "t": "dua"
+        },
+        {
+          "t": "kerajaan"
+        },
+        {
+          "t": "yang"
+        },
+        {
+          "t": "bermusuhan."
+        },
+        {
+          "t": "Kerajaan"
+        },
+        {
+          "t": "Pengging"
+        },
+        {
+          "t": "dipimpin"
+        },
+        {
+          "t": "Prabu"
+        },
+        {
+          "t": "Damar"
+        },
+        {
+          "t": "Moyo."
+        },
+        {
+          "t": "Kerajaan"
+        },
+        {
+          "t": "Boko"
+        },
+        {
+          "t": "dipimpin"
+        },
+        {
+          "t": "Prabu"
+        },
+        {
+          "t": "Boko,"
+        },
+        {
+          "t": "raja"
+        },
+        {
+          "t": "raksasa"
+        },
+        {
+          "t": "yang"
+        },
+        {
+          "t": "ditakuti."
+        },
+        {
+          "t": "Prabu"
+        },
+        {
+          "t": "Boko"
+        },
+        {
+          "t": "punya"
+        },
+        {
+          "t": "putri"
+        },
+        {
+          "t": "yang"
+        },
+        {
+          "t": "sangat"
+        },
+        {
+          "t": "cantik"
+        },
+        {
+          "t": "bernama"
+        },
+        {
+          "t": "Roro"
+        },
+        {
+          "t": "Jonggrang."
+        }
+      ],
+      "next": "p02"
+    },
+    "p02": {
+      "image": "img/p02.webp",
+      "words": [
+        {
+          "t": "Prabu"
+        },
+        {
+          "t": "Damar"
+        },
+        {
+          "t": "Moyo"
+        },
+        {
+          "t": "punya"
+        },
+        {
+          "t": "putra"
+        },
+        {
+          "t": "yang"
+        },
+        {
+          "t": "sakti",
+          "dict": "sakti"
+        },
+        {
+          "t": "bernama"
+        },
+        {
+          "t": "Bandung"
+        },
+        {
+          "t": "Bondowoso."
+        },
+        {
+          "t": "Ia"
+        },
+        {
+          "t": "bisa"
+        },
+        {
+          "t": "memanggil"
+        },
+        {
+          "t": "dan"
+        },
+        {
+          "t": "memerintah"
+        },
+        {
+          "t": "para"
+        },
+        {
+          "t": "jin."
+        },
+        {
+          "t": "Suatu"
+        },
+        {
+          "t": "hari,"
+        },
+        {
+          "t": "Prabu"
+        },
+        {
+          "t": "Boko"
+        },
+        {
+          "t": "menyerang"
+        },
+        {
+          "t": "Kerajaan"
+        },
+        {
+          "t": "Pengging."
+        },
+        {
+          "t": "Bandung"
+        },
+        {
+          "t": "Bondowoso"
+        },
+        {
+          "t": "pun"
+        },
+        {
+          "t": "memimpin"
+        },
+        {
+          "t": "pasukan"
+        },
+        {
+          "t": "Pengging"
+        },
+        {
+          "t": "untuk"
+        },
+        {
+          "t": "melawan."
+        }
+      ],
+      "next": "p03"
+    },
+    "p03": {
+      "image": "img/p03.webp",
+      "words": [
+        {
+          "t": "Pertempuran"
+        },
+        {
+          "t": "berlangsung"
+        },
+        {
+          "t": "sengit."
+        },
+        {
+          "t": "Akhirnya,"
+        },
+        {
+          "t": "pasukan"
+        },
+        {
+          "t": "Pengging"
+        },
+        {
+          "t": "menang,"
+        },
+        {
+          "t": "dan"
+        },
+        {
+          "t": "Prabu"
+        },
+        {
+          "t": "Boko"
+        },
+        {
+          "t": "gugur.",
+          "dict": "gugur"
+        },
+        {
+          "t": "Bandung"
+        },
+        {
+          "t": "Bondowoso"
+        },
+        {
+          "t": "masuk"
+        },
+        {
+          "t": "ke"
+        },
+        {
+          "t": "istana"
+        },
+        {
+          "t": "Boko."
+        },
+        {
+          "t": "Di"
+        },
+        {
+          "t": "sana,"
+        },
+        {
+          "t": "ia"
+        },
+        {
+          "t": "melihat"
+        },
+        {
+          "t": "Roro"
+        },
+        {
+          "t": "Jonggrang"
+        },
+        {
+          "t": "dan"
+        },
+        {
+          "t": "langsung"
+        },
+        {
+          "t": "terpikat."
+        },
+        {
+          "t": "\"Aku"
+        },
+        {
+          "t": "ingin"
+        },
+        {
+          "t": "menikahimu,\""
+        },
+        {
+          "t": "katanya."
+        }
+      ],
+      "next": "p04"
+    },
+    "p04": {
+      "image": "img/p04.webp",
+      "words": [
+        {
+          "t": "Roro"
+        },
+        {
+          "t": "Jonggrang"
+        },
+        {
+          "t": "sedih"
+        },
+        {
+          "t": "karena"
+        },
+        {
+          "t": "ayahnya"
+        },
+        {
+          "t": "baru"
+        },
+        {
+          "t": "saja"
+        },
+        {
+          "t": "gugur."
+        },
+        {
+          "t": "Ia"
+        },
+        {
+          "t": "tidak"
+        },
+        {
+          "t": "mau"
+        },
+        {
+          "t": "menikah"
+        },
+        {
+          "t": "dengan"
+        },
+        {
+          "t": "Bandung"
+        },
+        {
+          "t": "Bondowoso."
+        },
+        {
+          "t": "Namun,"
+        },
+        {
+          "t": "ia"
+        },
+        {
+          "t": "takut"
+        },
+        {
+          "t": "menolak"
+        },
+        {
+          "t": "secara"
+        },
+        {
+          "t": "langsung."
+        },
+        {
+          "t": "Roro"
+        },
+        {
+          "t": "Jonggrang"
+        },
+        {
+          "t": "pun"
+        },
+        {
+          "t": "berpikir"
+        },
+        {
+          "t": "keras"
+        },
+        {
+          "t": "mencari"
+        },
+        {
+          "t": "cara."
+        }
+      ],
+      "next": "p05"
+    },
+    "p05": {
+      "image": "img/p05.webp",
+      "words": [
+        {
+          "t": "Akhirnya,"
+        },
+        {
+          "t": "Roro"
+        },
+        {
+          "t": "Jonggrang"
+        },
+        {
+          "t": "berkata,"
+        },
+        {
+          "t": "\"Aku"
+        },
+        {
+          "t": "mau"
+        },
+        {
+          "t": "menikah"
+        },
+        {
+          "t": "denganmu,"
+        },
+        {
+          "t": "asal"
+        },
+        {
+          "t": "kau"
+        },
+        {
+          "t": "membangun"
+        },
+        {
+          "t": "seribu"
+        },
+        {
+          "t": "candi",
+          "dict": "candi"
+        },
+        {
+          "t": "dalam"
+        },
+        {
+          "t": "satu"
+        },
+        {
+          "t": "malam."
+        },
+        {
+          "t": "Semuanya"
+        },
+        {
+          "t": "harus"
+        },
+        {
+          "t": "selesai"
+        },
+        {
+          "t": "sebelum"
+        },
+        {
+          "t": "ayam"
+        },
+        {
+          "t": "berkokok.\""
+        },
+        {
+          "t": "Ia"
+        },
+        {
+          "t": "yakin"
+        },
+        {
+          "t": "tidak"
+        },
+        {
+          "t": "ada"
+        },
+        {
+          "t": "orang"
+        },
+        {
+          "t": "yang"
+        },
+        {
+          "t": "sanggup"
+        },
+        {
+          "t": "melakukannya."
+        }
+      ],
+      "next": "p06"
+    },
+    "p06": {
+      "image": "img/p06.webp",
+      "words": [
+        {
+          "t": "Bandung"
+        },
+        {
+          "t": "Bondowoso"
+        },
+        {
+          "t": "tersenyum."
+        },
+        {
+          "t": "\"Baiklah,"
+        },
+        {
+          "t": "aku"
+        },
+        {
+          "t": "sanggup,\""
+        },
+        {
+          "t": "jawabnya."
+        },
+        {
+          "t": "Malam"
+        },
+        {
+          "t": "itu,"
+        },
+        {
+          "t": "ia"
+        },
+        {
+          "t": "memanggil"
+        },
+        {
+          "t": "ribuan"
+        },
+        {
+          "t": "jin."
+        },
+        {
+          "t": "Mereka"
+        },
+        {
+          "t": "mulai"
+        },
+        {
+          "t": "mengangkat"
+        },
+        {
+          "t": "batu"
+        },
+        {
+          "t": "dan"
+        },
+        {
+          "t": "menyusunnya"
+        },
+        {
+          "t": "dengan"
+        },
+        {
+          "t": "cepat."
+        },
+        {
+          "t": "Satu"
+        },
+        {
+          "t": "demi"
+        },
+        {
+          "t": "satu,"
+        },
+        {
+          "t": "candi"
+        },
+        {
+          "t": "mulai"
+        },
+        {
+          "t": "berdiri."
+        }
+      ],
+      "hotspots": [
+        {
+          "x": 0.5,
+          "y": 0.2,
+          "w": 0.45,
+          "h": 0.6,
+          "sound": "audio/sfx-batu.m4a"
+        }
+      ],
+      "choice": {
+        "prompt": "Malam itu, siapa yang ingin kamu ikuti?",
+        "options": [
+          {
+            "label": "Bandung Bondowoso dan para jin",
+            "next": "p07a"
+          },
+          {
+            "label": "Roro Jonggrang di istana",
+            "next": "p07b"
+          }
+        ]
+      }
+    },
+    "p07a": {
+      "image": "img/p07a.webp",
+      "words": [
+        {
+          "t": "Bandung"
+        },
+        {
+          "t": "Bondowoso"
+        },
+        {
+          "t": "mengawasi"
+        },
+        {
+          "t": "para"
+        },
+        {
+          "t": "jin"
+        },
+        {
+          "t": "bekerja."
+        },
+        {
+          "t": "Batu-batu"
+        },
+        {
+          "t": "besar"
+        },
+        {
+          "t": "beterbangan,"
+        },
+        {
+          "t": "lalu"
+        },
+        {
+          "t": "tersusun"
+        },
+        {
+          "t": "menjadi"
+        },
+        {
+          "t": "candi"
+        },
+        {
+          "t": "yang"
+        },
+        {
+          "t": "indah."
+        },
+        {
+          "t": "Tengah"
+        },
+        {
+          "t": "malam,"
+        },
+        {
+          "t": "sudah"
+        },
+        {
+          "t": "ada"
+        },
+        {
+          "t": "ratusan"
+        },
+        {
+          "t": "candi."
+        },
+        {
+          "t": "Menjelang"
+        },
+        {
+          "t": "pagi,"
+        },
+        {
+          "t": "jumlahnya"
+        },
+        {
+          "t": "sudah"
+        },
+        {
+          "t": "sembilan"
+        },
+        {
+          "t": "ratus"
+        },
+        {
+          "t": "sembilan"
+        },
+        {
+          "t": "puluh"
+        },
+        {
+          "t": "sembilan!"
+        }
+      ],
+      "next": "p08a"
+    },
+    "p08a": {
+      "image": "img/p08a.webp",
+      "words": [
+        {
+          "t": "\"Tinggal"
+        },
+        {
+          "t": "satu"
+        },
+        {
+          "t": "candi"
+        },
+        {
+          "t": "lagi!\""
+        },
+        {
+          "t": "seru"
+        },
+        {
+          "t": "Bandung"
+        },
+        {
+          "t": "Bondowoso"
+        },
+        {
+          "t": "gembira."
+        },
+        {
+          "t": "Namun,"
+        },
+        {
+          "t": "tiba-tiba"
+        },
+        {
+          "t": "terdengar"
+        },
+        {
+          "t": "suara"
+        },
+        {
+          "t": "lesung",
+          "dict": "lesung"
+        },
+        {
+          "t": "dipukul"
+        },
+        {
+          "t": "bertalu-talu."
+        },
+        {
+          "t": "Langit"
+        },
+        {
+          "t": "di"
+        },
+        {
+          "t": "sebelah"
+        },
+        {
+          "t": "timur"
+        },
+        {
+          "t": "tampak"
+        },
+        {
+          "t": "kemerahan."
+        },
+        {
+          "t": "Lalu,"
+        },
+        {
+          "t": "ayam-ayam"
+        },
+        {
+          "t": "mulai"
+        },
+        {
+          "t": "berkokok."
+        }
+      ],
+      "hotspots": [
+        {
+          "x": 0.6,
+          "y": 0.55,
+          "w": 0.35,
+          "h": 0.4,
+          "sound": "audio/sfx-ayam.m4a"
+        }
+      ],
+      "next": "p09"
+    },
+    "p07b": {
+      "image": "img/p07b.webp",
+      "words": [
+        {
+          "t": "Di"
+        },
+        {
+          "t": "istana,"
+        },
+        {
+          "t": "Roro"
+        },
+        {
+          "t": "Jonggrang"
+        },
+        {
+          "t": "tidak"
+        },
+        {
+          "t": "bisa"
+        },
+        {
+          "t": "tidur."
+        },
+        {
+          "t": "Seorang"
+        },
+        {
+          "t": "dayang",
+          "dict": "dayang"
+        },
+        {
+          "t": "datang"
+        },
+        {
+          "t": "membawa"
+        },
+        {
+          "t": "kabar."
+        },
+        {
+          "t": "\"Tuan"
+        },
+        {
+          "t": "Putri,"
+        },
+        {
+          "t": "candinya"
+        },
+        {
+          "t": "hampir"
+        },
+        {
+          "t": "selesai!\""
+        },
+        {
+          "t": "Roro"
+        },
+        {
+          "t": "Jonggrang"
+        },
+        {
+          "t": "terkejut"
+        },
+        {
+          "t": "dan"
+        },
+        {
+          "t": "cemas."
+        },
+        {
+          "t": "Ia"
+        },
+        {
+          "t": "harus"
+        },
+        {
+          "t": "segera"
+        },
+        {
+          "t": "mencari"
+        },
+        {
+          "t": "akal."
+        }
+      ],
+      "next": "p08b"
+    },
+    "p08b": {
+      "image": "img/p08b.webp",
+      "words": [
+        {
+          "t": "Roro"
+        },
+        {
+          "t": "Jonggrang"
+        },
+        {
+          "t": "membangunkan"
+        },
+        {
+          "t": "para"
+        },
+        {
+          "t": "gadis"
+        },
+        {
+          "t": "desa."
+        },
+        {
+          "t": "Mereka"
+        },
+        {
+          "t": "menumbuk"
+        },
+        {
+          "t": "padi"
+        },
+        {
+          "t": "di"
+        },
+        {
+          "t": "lesung"
+        },
+        {
+          "t": "sehingga"
+        },
+        {
+          "t": "terdengar"
+        },
+        {
+          "t": "suara"
+        },
+        {
+          "t": "bertalu-talu."
+        },
+        {
+          "t": "Roro"
+        },
+        {
+          "t": "Jonggrang"
+        },
+        {
+          "t": "juga"
+        },
+        {
+          "t": "menyuruh"
+        },
+        {
+          "t": "orang"
+        },
+        {
+          "t": "membakar"
+        },
+        {
+          "t": "jerami"
+        },
+        {
+          "t": "di"
+        },
+        {
+          "t": "sebelah"
+        },
+        {
+          "t": "timur."
+        },
+        {
+          "t": "Ayam-ayam"
+        },
+        {
+          "t": "terbangun"
+        },
+        {
+          "t": "dan"
+        },
+        {
+          "t": "berkokok."
+        }
+      ],
+      "hotspots": [
+        {
+          "x": 0.15,
+          "y": 0.5,
+          "w": 0.7,
+          "h": 0.4,
+          "sound": "audio/sfx-lesung.m4a"
+        }
+      ],
+      "next": "p09"
+    },
+    "p09": {
+      "image": "img/p09.webp",
+      "words": [
+        {
+          "t": "Para"
+        },
+        {
+          "t": "jin"
+        },
+        {
+          "t": "mengira"
+        },
+        {
+          "t": "pagi"
+        },
+        {
+          "t": "sudah"
+        },
+        {
+          "t": "tiba."
+        },
+        {
+          "t": "Mereka"
+        },
+        {
+          "t": "ketakutan"
+        },
+        {
+          "t": "dan"
+        },
+        {
+          "t": "lari"
+        },
+        {
+          "t": "meninggalkan"
+        },
+        {
+          "t": "pekerjaan."
+        },
+        {
+          "t": "Candi"
+        },
+        {
+          "t": "yang"
+        },
+        {
+          "t": "keseribu"
+        },
+        {
+          "t": "tidak"
+        },
+        {
+          "t": "selesai."
+        },
+        {
+          "t": "Bandung"
+        },
+        {
+          "t": "Bondowoso"
+        },
+        {
+          "t": "segera"
+        },
+        {
+          "t": "tahu"
+        },
+        {
+          "t": "bahwa"
+        },
+        {
+          "t": "semua"
+        },
+        {
+          "t": "ini"
+        },
+        {
+          "t": "adalah"
+        },
+        {
+          "t": "akal"
+        },
+        {
+          "t": "Roro"
+        },
+        {
+          "t": "Jonggrang."
+        }
+      ],
+      "next": "p10"
+    },
+    "p10": {
+      "image": "img/p10.webp",
+      "words": [
+        {
+          "t": "Bandung"
+        },
+        {
+          "t": "Bondowoso"
+        },
+        {
+          "t": "sangat"
+        },
+        {
+          "t": "marah."
+        },
+        {
+          "t": "\"Kau"
+        },
+        {
+          "t": "curang,"
+        },
+        {
+          "t": "Roro"
+        },
+        {
+          "t": "Jonggrang!"
+        },
+        {
+          "t": "Pagi"
+        },
+        {
+          "t": "belum"
+        },
+        {
+          "t": "datang,"
+        },
+        {
+          "t": "tetapi"
+        },
+        {
+          "t": "kau"
+        },
+        {
+          "t": "membuat"
+        },
+        {
+          "t": "ayam"
+        },
+        {
+          "t": "berkokok,\""
+        },
+        {
+          "t": "katanya."
+        },
+        {
+          "t": "\"Candiku"
+        },
+        {
+          "t": "kurang"
+        },
+        {
+          "t": "satu."
+        },
+        {
+          "t": "Kaulah"
+        },
+        {
+          "t": "yang"
+        },
+        {
+          "t": "akan"
+        },
+        {
+          "t": "melengkapinya!\""
+        }
+      ],
+      "next": "p11"
+    },
+    "p11": {
+      "image": "img/p11.webp",
+      "words": [
+        {
+          "t": "Seketika,"
+        },
+        {
+          "t": "tubuh"
+        },
+        {
+          "t": "Roro"
+        },
+        {
+          "t": "Jonggrang"
+        },
+        {
+          "t": "berubah"
+        },
+        {
+          "t": "menjadi"
+        },
+        {
+          "t": "arca",
+          "dict": "arca"
+        },
+        {
+          "t": "batu."
+        },
+        {
+          "t": "Arca"
+        },
+        {
+          "t": "itu"
+        },
+        {
+          "t": "melengkapi"
+        },
+        {
+          "t": "candi"
+        },
+        {
+          "t": "yang"
+        },
+        {
+          "t": "keseribu."
+        },
+        {
+          "t": "Para"
+        },
+        {
+          "t": "jin"
+        },
+        {
+          "t": "sudah"
+        },
+        {
+          "t": "pergi,"
+        },
+        {
+          "t": "dan"
+        },
+        {
+          "t": "suasana"
+        },
+        {
+          "t": "menjadi"
+        },
+        {
+          "t": "sunyi."
+        },
+        {
+          "t": "Matahari"
+        },
+        {
+          "t": "pun"
+        },
+        {
+          "t": "terbit"
+        },
+        {
+          "t": "perlahan."
+        }
+      ],
+      "next": "p12"
+    },
+    "p12": {
+      "image": "img/p12.webp",
+      "words": [
+        {
+          "t": "Sampai"
+        },
+        {
+          "t": "sekarang,"
+        },
+        {
+          "t": "kisah"
+        },
+        {
+          "t": "ini"
+        },
+        {
+          "t": "masih"
+        },
+        {
+          "t": "diceritakan"
+        },
+        {
+          "t": "di"
+        },
+        {
+          "t": "Candi"
+        },
+        {
+          "t": "Prambanan."
+        },
+        {
+          "t": "Di"
+        },
+        {
+          "t": "salah"
+        },
+        {
+          "t": "satu"
+        },
+        {
+          "t": "ruangannya"
+        },
+        {
+          "t": "ada"
+        },
+        {
+          "t": "arca"
+        },
+        {
+          "t": "Dewi"
+        },
+        {
+          "t": "Durga"
+        },
+        {
+          "t": "yang"
+        },
+        {
+          "t": "disebut"
+        },
+        {
+          "t": "warga"
+        },
+        {
+          "t": "arca"
+        },
+        {
+          "t": "Roro"
+        },
+        {
+          "t": "Jonggrang."
+        },
+        {
+          "t": "Di"
+        },
+        {
+          "t": "dekatnya"
+        },
+        {
+          "t": "ada"
+        },
+        {
+          "t": "Candi"
+        },
+        {
+          "t": "Sewu."
+        },
+        {
+          "t": "Dalam"
+        },
+        {
+          "t": "bahasa"
+        },
+        {
+          "t": "Jawa,"
+        },
+        {
+          "t": "sewu"
+        },
+        {
+          "t": "berarti"
+        },
+        {
+          "t": "seribu."
+        },
+        {
+          "t": "Tamat."
+        }
+      ],
+      "end": true
+    }
+  },
+  "minigames": [
+    {
+      "afterPage": "p11",
+      "template": "sequence",
+      "params": {
+        "prompt": "Urutkan kejadian dalam cerita Roro Jonggrang!",
+        "items": [
+          {
+            "id": "ayam",
+            "label": "Ayam berkokok sebelum pagi",
+            "image": "img/mg/ayam.webp"
+          },
+          {
+            "id": "syarat",
+            "label": "Roro Jonggrang meminta seribu candi",
+            "image": "img/mg/syarat.webp"
+          },
+          {
+            "id": "arca",
+            "label": "Roro Jonggrang menjadi arca",
+            "image": "img/mg/arca.webp"
+          },
+          {
+            "id": "jin",
+            "label": "Para jin membangun candi",
+            "image": "img/mg/jin.webp"
+          }
+        ],
+        "correctOrder": [
+          "syarat",
+          "jin",
+          "ayam",
+          "arca"
+        ]
+      }
+    }
+  ]
+}

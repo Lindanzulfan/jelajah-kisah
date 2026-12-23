@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "storyId": "danau-toba",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "literal",
+      "prompt": "Ikan apa yang didapat Toba?",
+      "options": [
+        "Ikan emas",
+        "Ikan kecil",
+        "Ikan biru"
+      ],
+      "answer": 0,
+      "explanation": "Toba mendapat ikan emas yang besar sekali.",
+      "hintPage": "p02"
+    },
+    {
+      "id": "q2",
+      "type": "literal",
+      "prompt": "Apa janji Toba?",
+      "options": [
+        "Tidak bilang istrinya berasal dari ikan",
+        "Tidak memancing lagi",
+        "Tidak makan nasi"
+      ],
+      "answer": 0,
+      "explanation": "Toba berjanji tidak akan bilang bahwa istrinya berasal dari ikan.",
+      "hintPage": "p06"
+    },
+    {
+      "id": "q3",
+      "type": "inferential",
+      "prompt": "Kenapa ibu Samosir sedih?",
+      "options": [
+        "Toba melanggar janjinya",
+        "Bekalnya habis",
+        "Hujan turun"
+      ],
+      "answer": 0,
+      "explanation": "Toba marah lalu menyebut Samosir anak ikan. Toba melanggar janjinya.",
+      "hintPage": "p10"
+    },
+    {
+      "id": "q4",
+      "type": "reflective",
+      "prompt": "Apa yang kamu lakukan kalau sedang marah?",
+      "options": [
+        "Tarik napas pelan-pelan",
+        "Bercerita kepada orang tua",
+        "Diam sebentar"
+      ]
+    }
+  ]
+}

@@ -32,7 +32,7 @@ Jika format berubah, perbarui dalam satu perubahan:
 Perubahan format butuh persetujuan pemilik proyek dan dicatat di `docs/DECISIONS.md`.
 
 ## Isi cerita
-- Cerita prototipe sudah ada: `gerong-dan-ora` (A), `timun-mas` (B), `malin-kundang` (C). Naskah yang mudah dibaca peninjau ada di `docs/konten/<id>.md`.
+- Daftar cerita prototipe ada di `assets/stories/index.json` dan `docs/konten/README.md` (8 cerita, D-013). Naskah yang mudah dibaca peninjau ada di `docs/konten/<id>.md`.
 - Jika teks, kuis, kamus, atau hotspot di `story.json`/`quiz.json` berubah, perbarui `docs/konten/<id>.md` dalam perubahan yang sama.
 - Jangan mengubah isi cerita yang sudah ada tanpa diminta. Perbaikan bug parser tidak boleh mengubah naskah.
 - Jangan mengarang fakta budaya. Jika sumber cerita tidak diberikan, tanyakan ke pemilik proyek.

@@ -44,7 +44,7 @@ Kode seperti `BCA-01` merujuk ke tabel kebutuhan di PRD bagian 6. Sebelum menger
 | Membaca | Narasi + sorotan kata, mode Dibacakan dan Baca sendiri, kamus sentuh, hotspot, cerita bercabang, ukuran huruf dan kecepatan narasi, simpan posisi | BCA-01 s.d. BCA-05, BCA-07, BCA-08 |
 | Mini-game | 1 template: urutkan kejadian | BCA-06 |
 | Setelah membaca | Kuis 3–5 soal tanpa tanda merah, kartu tokoh sekali per cerita | KUI-01 s.d. KUI-03, KOL-01 |
-| Konten | 3 cerita dari 3 provinsi (jenjang A, B, C), minimal 1 bercabang, dibundel di `assets/` | - |
+| Konten | 8 cerita draf dari 7 provinsi (2 jenjang A, 3 B, 3 C), 3 bercabang, dibundel di `assets/`. Daftar dan status tinjauannya di `docs/konten/README.md` (D-013). | - |
 | Platform | Android 8.0 (API 26) ke atas, HP dan tablet | - |
 
 ### Jangan kerjakan

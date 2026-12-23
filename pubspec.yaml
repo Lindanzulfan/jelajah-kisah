@@ -51,6 +51,30 @@ flutter:
     - assets/stories/malin-kundang/audio/
     - assets/stories/malin-kundang/img/
     - assets/stories/malin-kundang/img/dict/
+    - assets/stories/danau-toba/
+    - assets/stories/danau-toba/audio/
+    - assets/stories/danau-toba/img/
+    - assets/stories/danau-toba/img/dict/
+    - assets/stories/ande-ande-lumut/
+    - assets/stories/ande-ande-lumut/anim/
+    - assets/stories/ande-ande-lumut/audio/
+    - assets/stories/ande-ande-lumut/img/
+    - assets/stories/ande-ande-lumut/img/dict/
+    - assets/stories/roro-jonggrang/
+    - assets/stories/roro-jonggrang/audio/
+    - assets/stories/roro-jonggrang/img/
+    - assets/stories/roro-jonggrang/img/dict/
+    - assets/stories/roro-jonggrang/img/mg/
+    - assets/stories/tangkuban-perahu/
+    - assets/stories/tangkuban-perahu/audio/
+    - assets/stories/tangkuban-perahu/img/
+    - assets/stories/tangkuban-perahu/img/dict/
+    - assets/stories/rama-dan-sinta/
+    - assets/stories/rama-dan-sinta/anim/
+    - assets/stories/rama-dan-sinta/audio/
+    - assets/stories/rama-dan-sinta/img/
+    - assets/stories/rama-dan-sinta/img/dict/
+    - assets/stories/rama-dan-sinta/img/mg/
 
   fonts:
     - family: Andika

@@ -99,7 +99,7 @@ Tahap discovery (bagian 11) perlu memvalidasi hipotesis berikut sebelum pengemba
 
 | Area | Isi |
 |---|---|
-| Konten | 3 cerita contoh dari 3 provinsi, satu per jenjang (A, B, C). Minimal 1 cerita bercabang. |
+| Konten | 8 cerita draf dari 7 provinsi: 2 jenjang A, 3 jenjang B, 3 jenjang C. 3 cerita bercabang dan 3 cerita punya mini-game. Daftarnya di `docs/konten/README.md`. (Awalnya 3 cerita, ditambah atas permintaan pemilik proyek, D-013.) |
 | Profil | Profil lokal di perangkat: nama panggilan, avatar, dan kelas. Maksimal 6 profil. Jenjang awal dari kelas: TK → A, kelas 1–3 → B, kelas 4–6 → C. Tanpa login dan tanpa OTP. (PRO-01, PRO-02) |
 | Beranda | Peta Nusantara dengan 3 provinsi aktif, Rak Buku (Lanjutkan membaca, Sudah selesai), Koleksi kartu tokoh. Navigasi bawah 3 tab, tanpa Karyaku. (BRD-01, BRD-03, BRD-05) |
 | Membaca | BCA-01, BCA-02, BCA-03, BCA-04, BCA-05, BCA-07, BCA-08 |

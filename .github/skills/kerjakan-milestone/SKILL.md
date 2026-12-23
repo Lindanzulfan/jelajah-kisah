@@ -27,7 +27,7 @@ argument-hint: "[M0-M8] [catatan tambahan]"
 | Milestone | Kode PRD | Baca juga |
 |---|---|---|
 | M0 Setup | - | `docs/03-tech-stack.md` bagian 0, `.github/instructions/dependencies.instructions.md`, `.github/instructions/android.instructions.md`, blok `pubspec.yaml` di `docs/konten/README.md` |
-| M1 Format cerita | - | `docs/04-format-cerita.md` seluruhnya. Tiga cerita di `assets/stories/` harus lulus `dart run tool/validate_stories.dart --draft`. |
+| M1 Format cerita | - | `docs/04-format-cerita.md` seluruhnya. Semua cerita di `assets/stories/` harus lulus `dart run tool/validate_stories.dart --draft`. |
 | M2 Pembaca dasar | BCA-05, BCA-08 | Flow 3 di `docs/01-user-flow.md` |
 | M3 Narasi | BCA-01, BCA-02, BCA-07 | `.github/instructions/reader.instructions.md` |
 | M4 Kamus dan hotspot | BCA-03, BCA-04 | `.github/instructions/reader.instructions.md` |

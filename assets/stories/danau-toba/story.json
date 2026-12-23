@@ -1,0 +1,563 @@
+{
+  "schemaVersion": 1,
+  "id": "danau-toba",
+  "title": "Danau Toba",
+  "lang": "id",
+  "level": "A",
+  "startPage": "p01",
+  "characterCard": {
+    "id": "samosir",
+    "name": "Samosir",
+    "image": "img/card.webp"
+  },
+  "dictionary": {
+    "tempayan": {
+      "meaning": "Wadah besar dari tanah liat untuk menyimpan air.",
+      "image": "img/dict/tempayan.webp"
+    },
+    "bekal": {
+      "meaning": "Makanan yang dibawa untuk dimakan nanti.",
+      "image": "img/dict/bekal.webp"
+    },
+    "melanggar": {
+      "meaning": "Tidak menepati janji atau aturan.",
+      "image": "img/dict/melanggar.webp"
+    },
+    "lembah": {
+      "meaning": "Tanah rendah di antara bukit-bukit.",
+      "image": "img/dict/lembah.webp"
+    }
+  },
+  "pages": {
+    "p01": {
+      "image": "img/p01.webp",
+      "words": [
+        {
+          "t": "Dahulu"
+        },
+        {
+          "t": "kala,"
+        },
+        {
+          "t": "di"
+        },
+        {
+          "t": "Sumatera"
+        },
+        {
+          "t": "Utara,"
+        },
+        {
+          "t": "hiduplah"
+        },
+        {
+          "t": "petani"
+        },
+        {
+          "t": "bernama"
+        },
+        {
+          "t": "Toba."
+        }
+      ],
+      "next": "p02"
+    },
+    "p02": {
+      "image": "img/p02.webp",
+      "words": [
+        {
+          "t": "Suatu"
+        },
+        {
+          "t": "hari,"
+        },
+        {
+          "t": "Toba"
+        },
+        {
+          "t": "memancing"
+        },
+        {
+          "t": "dan"
+        },
+        {
+          "t": "mendapat"
+        },
+        {
+          "t": "ikan"
+        },
+        {
+          "t": "emas"
+        },
+        {
+          "t": "yang"
+        },
+        {
+          "t": "besar"
+        },
+        {
+          "t": "sekali."
+        }
+      ],
+      "hotspots": [
+        {
+          "x": 0.35,
+          "y": 0.25,
+          "w": 0.3,
+          "h": 0.4,
+          "sound": "audio/sfx-ciprat.m4a"
+        }
+      ],
+      "next": "p03"
+    },
+    "p03": {
+      "image": "img/p03.webp",
+      "words": [
+        {
+          "t": "Toba"
+        },
+        {
+          "t": "menaruh"
+        },
+        {
+          "t": "ikan"
+        },
+        {
+          "t": "itu"
+        },
+        {
+          "t": "di"
+        },
+        {
+          "t": "tempayan",
+          "dict": "tempayan"
+        },
+        {
+          "t": "di"
+        },
+        {
+          "t": "rumahnya,"
+        },
+        {
+          "t": "lalu"
+        },
+        {
+          "t": "pergi"
+        },
+        {
+          "t": "ke"
+        },
+        {
+          "t": "ladang."
+        }
+      ],
+      "next": "p04"
+    },
+    "p04": {
+      "image": "img/p04.webp",
+      "words": [
+        {
+          "t": "Sore"
+        },
+        {
+          "t": "harinya,"
+        },
+        {
+          "t": "Toba"
+        },
+        {
+          "t": "pulang."
+        },
+        {
+          "t": "Ikan"
+        },
+        {
+          "t": "itu"
+        },
+        {
+          "t": "hilang!"
+        },
+        {
+          "t": "Ada"
+        },
+        {
+          "t": "perempuan"
+        },
+        {
+          "t": "cantik"
+        },
+        {
+          "t": "di"
+        },
+        {
+          "t": "rumahnya."
+        }
+      ],
+      "next": "p05"
+    },
+    "p05": {
+      "image": "img/p05.webp",
+      "words": [
+        {
+          "t": "\"Akulah"
+        },
+        {
+          "t": "ikan"
+        },
+        {
+          "t": "emas"
+        },
+        {
+          "t": "itu,\""
+        },
+        {
+          "t": "kata"
+        },
+        {
+          "t": "perempuan"
+        },
+        {
+          "t": "itu."
+        },
+        {
+          "t": "Toba"
+        },
+        {
+          "t": "ingin"
+        },
+        {
+          "t": "menikahinya."
+        }
+      ],
+      "next": "p06"
+    },
+    "p06": {
+      "image": "img/p06.webp",
+      "words": [
+        {
+          "t": "Perempuan"
+        },
+        {
+          "t": "itu"
+        },
+        {
+          "t": "mau,"
+        },
+        {
+          "t": "asal"
+        },
+        {
+          "t": "Toba"
+        },
+        {
+          "t": "berjanji"
+        },
+        {
+          "t": "tidak"
+        },
+        {
+          "t": "bilang"
+        },
+        {
+          "t": "ia"
+        },
+        {
+          "t": "berasal"
+        },
+        {
+          "t": "dari"
+        },
+        {
+          "t": "ikan."
+        }
+      ],
+      "next": "p07"
+    },
+    "p07": {
+      "image": "img/p07.webp",
+      "words": [
+        {
+          "t": "Mereka"
+        },
+        {
+          "t": "menikah"
+        },
+        {
+          "t": "dan"
+        },
+        {
+          "t": "punya"
+        },
+        {
+          "t": "anak"
+        },
+        {
+          "t": "bernama"
+        },
+        {
+          "t": "Samosir."
+        },
+        {
+          "t": "Samosir"
+        },
+        {
+          "t": "suka"
+        },
+        {
+          "t": "sekali"
+        },
+        {
+          "t": "makan."
+        }
+      ],
+      "hotspots": [
+        {
+          "x": 0.35,
+          "y": 0.35,
+          "w": 0.3,
+          "h": 0.4,
+          "sound": "audio/sfx-kunyah.m4a"
+        }
+      ],
+      "next": "p08"
+    },
+    "p08": {
+      "image": "img/p08.webp",
+      "words": [
+        {
+          "t": "Suatu"
+        },
+        {
+          "t": "siang,"
+        },
+        {
+          "t": "Samosir"
+        },
+        {
+          "t": "mengantar"
+        },
+        {
+          "t": "bekal",
+          "dict": "bekal"
+        },
+        {
+          "t": "untuk"
+        },
+        {
+          "t": "ayahnya."
+        },
+        {
+          "t": "Di"
+        },
+        {
+          "t": "jalan,"
+        },
+        {
+          "t": "ia"
+        },
+        {
+          "t": "lapar"
+        },
+        {
+          "t": "sekali."
+        }
+      ],
+      "next": "p09"
+    },
+    "p09": {
+      "image": "img/p09.webp",
+      "words": [
+        {
+          "t": "Samosir"
+        },
+        {
+          "t": "memakan"
+        },
+        {
+          "t": "hampir"
+        },
+        {
+          "t": "semua"
+        },
+        {
+          "t": "bekal"
+        },
+        {
+          "t": "itu."
+        },
+        {
+          "t": "Toba"
+        },
+        {
+          "t": "marah."
+        },
+        {
+          "t": "\"Dasar"
+        },
+        {
+          "t": "anak"
+        },
+        {
+          "t": "ikan!\""
+        },
+        {
+          "t": "teriaknya."
+        }
+      ],
+      "next": "p10"
+    },
+    "p10": {
+      "image": "img/p10.webp",
+      "words": [
+        {
+          "t": "Samosir"
+        },
+        {
+          "t": "pulang"
+        },
+        {
+          "t": "sambil"
+        },
+        {
+          "t": "menangis."
+        },
+        {
+          "t": "Ibunya"
+        },
+        {
+          "t": "sedih"
+        },
+        {
+          "t": "karena"
+        },
+        {
+          "t": "Toba"
+        },
+        {
+          "t": "melanggar",
+          "dict": "melanggar"
+        },
+        {
+          "t": "janjinya."
+        }
+      ],
+      "next": "p11"
+    },
+    "p11": {
+      "image": "img/p11.webp",
+      "words": [
+        {
+          "t": "Ibu"
+        },
+        {
+          "t": "menyuruh"
+        },
+        {
+          "t": "Samosir"
+        },
+        {
+          "t": "naik"
+        },
+        {
+          "t": "ke"
+        },
+        {
+          "t": "bukit."
+        },
+        {
+          "t": "Hujan"
+        },
+        {
+          "t": "deras"
+        },
+        {
+          "t": "turun,"
+        },
+        {
+          "t": "dan"
+        },
+        {
+          "t": "air"
+        },
+        {
+          "t": "memenuhi"
+        },
+        {
+          "t": "lembah.",
+          "dict": "lembah"
+        }
+      ],
+      "hotspots": [
+        {
+          "x": 0.0,
+          "y": 0.0,
+          "w": 1.0,
+          "h": 0.3,
+          "sound": "audio/sfx-hujan.m4a"
+        }
+      ],
+      "next": "p12"
+    },
+    "p12": {
+      "image": "img/p12.webp",
+      "words": [
+        {
+          "t": "Lembah"
+        },
+        {
+          "t": "itu"
+        },
+        {
+          "t": "menjadi"
+        },
+        {
+          "t": "Danau"
+        },
+        {
+          "t": "Toba."
+        },
+        {
+          "t": "Bukitnya"
+        },
+        {
+          "t": "menjadi"
+        },
+        {
+          "t": "Pulau"
+        },
+        {
+          "t": "Samosir."
+        },
+        {
+          "t": "Ibu"
+        },
+        {
+          "t": "Samosir"
+        },
+        {
+          "t": "kembali"
+        },
+        {
+          "t": "ke"
+        },
+        {
+          "t": "air."
+        },
+        {
+          "t": "Tamat."
+        }
+      ],
+      "hotspots": [
+        {
+          "x": 0.1,
+          "y": 0.55,
+          "w": 0.8,
+          "h": 0.4,
+          "sound": "audio/sfx-air.m4a"
+        }
+      ],
+      "end": true
+    }
+  },
+  "minigames": []
+}

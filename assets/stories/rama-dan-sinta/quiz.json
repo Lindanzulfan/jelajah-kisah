@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "storyId": "rama-dan-sinta",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "literal",
+      "prompt": "Hewan apa yang membuat Sinta tertarik?",
+      "options": [
+        "Kijang Kencana",
+        "Burung Jatayu",
+        "Kera putih"
+      ],
+      "answer": 0,
+      "explanation": "Sinta melihat Kijang Kencana yang bulunya berkilauan seperti emas.",
+      "hintPage": "p03"
+    },
+    {
+      "id": "q2",
+      "type": "literal",
+      "prompt": "Siapa yang memberi tahu Rama bahwa Sinta dibawa ke Alengka?",
+      "options": [
+        "Jatayu",
+        "Laksmana",
+        "Sugriwa"
+      ],
+      "answer": 0,
+      "explanation": "Jatayu yang terluka memberi tahu Rama bahwa Rahwana membawa Sinta ke Alengka.",
+      "hintPage": "p08"
+    },
+    {
+      "id": "q3",
+      "type": "inferential",
+      "prompt": "Mengapa Rahwana menyamar menjadi pertapa tua?",
+      "options": [
+        "Agar Sinta mau keluar dari lingkaran sakti",
+        "Agar ia bisa beristirahat",
+        "Agar Rama tidak marah"
+      ],
+      "answer": 0,
+      "explanation": "Selama di dalam lingkaran sakti, Sinta aman. Rahwana menyamar supaya Sinta kasihan dan melangkah keluar.",
+      "hintPage": "p06"
+    },
+    {
+      "id": "q4",
+      "type": "inferential",
+      "prompt": "Bagaimana Rama dan pasukannya bisa sampai ke Alengka?",
+      "options": [
+        "Mereka menyeberangi jembatan batu yang mereka bangun",
+        "Mereka menumpang kapal Rahwana",
+        "Hanoman menggendong mereka semua"
+      ],
+      "answer": 0,
+      "explanation": "Pasukan kera membangun jembatan batu di atas laut, lalu menyeberanginya.",
+      "hintPage": "p12"
+    },
+    {
+      "id": "q5",
+      "type": "reflective",
+      "prompt": "Siapa tokoh yang paling kamu kagumi dalam cerita ini?",
+      "options": [
+        "Rama",
+        "Hanoman",
+        "Jatayu"
+      ]
+    }
+  ]
+}
