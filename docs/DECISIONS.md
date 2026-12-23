@@ -24,6 +24,7 @@ File ini mencatat keputusan pemilik proyek. Isinya mengalahkan dokumen lain jika
 | D-009 | Validator cerita menolak cerita yang punya lebih dari 3 halaman `end` (aturan 14 di `docs/04-format-cerita.md`). | Menegakkan batas maksimal 3 akhir per cerita di PRD BCA-05. | 2026-12-20 | Disetujui pemilik proyek |
 | D-012 | Validator cerita menolak cerita yang punya kurang dari 3 hotspot (aturan 15 di `docs/04-format-cerita.md`). | Menegakkan minimal 3 hotspot per cerita di PRD BCA-04. | 2026-12-20 | Disetujui pemilik proyek |
 | D-010 | Memakai `flutter_riverpod` 3.x (tanpa code generation) dan `go_router` versi stable terbaru. | Versi terbaru saat proyek dibuat. Kode sudah ditulis dengan API Riverpod 3. | 2026-12-20 | Disetujui pemilik proyek. Melengkapi D-003. |
+| D-013 | Konten prototipe ditambah dari 3 menjadi 8 cerita dari 7 provinsi: Danau Toba (A), Ande-Ande Lumut (B), Roro Jonggrang (B), Tangkuban Perahu (C), dan Rama dan Sinta (C). | Pemilik proyek meminta cerita Nusantara lain seperti Rama Sinta, Tangkuban Perahu, dan Roro Jonggrang. | 2026-12-23 | Diminta pemilik proyek. Isi, provinsi, dan bagian yang dihilangkan masih menunggu persetujuan (keputusan konten 5–9 di `docs/konten/README.md`). |
 | D-011 | Memakai package resmi `material_ui` sebagai pengganti `package:flutter/material.dart`. | Flutter 3.50 menandai `package:flutter/material.dart` deprecated. Tanpa `material_ui`, `flutter analyze` tidak bersih. | 2026-12-20 | Disetujui pemilik proyek |
 
 ---

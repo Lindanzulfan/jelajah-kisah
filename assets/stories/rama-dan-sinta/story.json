@@ -1,0 +1,3723 @@
+{
+  "schemaVersion": 1,
+  "id": "rama-dan-sinta",
+  "title": "Rama dan Sinta",
+  "lang": "id",
+  "level": "C",
+  "startPage": "p01",
+  "characterCard": {
+    "id": "hanoman",
+    "name": "Hanoman",
+    "image": "img/card.webp"
+  },
+  "dictionary": {
+    "kencana": {
+      "meaning": "Emas. Kijang Kencana berarti kijang emas.",
+      "image": "img/dict/kencana.webp"
+    },
+    "menculik": {
+      "meaning": "Membawa pergi seseorang secara paksa.",
+      "image": "img/dict/menculik.webp"
+    },
+    "mengutus": {
+      "meaning": "Menyuruh seseorang pergi untuk menjalankan tugas.",
+      "image": "img/dict/mengutus.webp"
+    },
+    "dinobatkan": {
+      "meaning": "Diangkat secara resmi menjadi raja.",
+      "image": "img/dict/dinobatkan.webp"
+    },
+    "relief": {
+      "meaning": "Gambar timbul yang dipahat pada dinding batu, misalnya di candi.",
+      "image": "img/dict/relief.webp"
+    }
+  },
+  "pages": {
+    "p01": {
+      "image": "img/p01.webp",
+      "words": [
+        {
+          "t": "Dahulu"
+        },
+        {
+          "t": "kala,"
+        },
+        {
+          "t": "di"
+        },
+        {
+          "t": "Kerajaan"
+        },
+        {
+          "t": "Ayodya,"
+        },
+        {
+          "t": "hiduplah"
+        },
+        {
+          "t": "seorang"
+        },
+        {
+          "t": "pangeran"
+        },
+        {
+          "t": "yang"
+        },
+        {
+          "t": "bijaksana"
+        },
+        {
+          "t": "bernama"
+        },
+        {
+          "t": "Rama."
+        },
+        {
+          "t": "Ia"
+        },
+        {
+          "t": "menikah"
+        },
+        {
+          "t": "dengan"
+        },
+        {
+          "t": "Dewi"
+        },
+        {
+          "t": "Sinta,"
+        },
+        {
+          "t": "seorang"
+        },
+        {
+          "t": "putri"
+        },
+        {
+          "t": "yang"
+        },
+        {
+          "t": "cantik"
+        },
+        {
+          "t": "dan"
+        },
+        {
+          "t": "baik"
+        },
+        {
+          "t": "hati."
+        },
+        {
+          "t": "Rakyat"
+        },
+        {
+          "t": "Ayodya"
+        },
+        {
+          "t": "sangat"
+        },
+        {
+          "t": "menyayangi"
+        },
+        {
+          "t": "mereka."
+        },
+        {
+          "t": "Rama"
+        },
+        {
+          "t": "memiliki"
+        },
+        {
+          "t": "seorang"
+        },
+        {
+          "t": "adik"
+        },
+        {
+          "t": "yang"
+        },
+        {
+          "t": "setia"
+        },
+        {
+          "t": "bernama"
+        },
+        {
+          "t": "Laksmana."
+        },
+        {
+          "t": "Karena"
+        },
+        {
+          "t": "sebuah"
+        },
+        {
+          "t": "janji"
+        },
+        {
+          "t": "yang"
+        },
+        {
+          "t": "pernah"
+        },
+        {
+          "t": "dibuat"
+        },
+        {
+          "t": "ayahnya,"
+        },
+        {
+          "t": "Rama"
+        },
+        {
+          "t": "harus"
+        },
+        {
+          "t": "meninggalkan"
+        },
+        {
+          "t": "istana"
+        },
+        {
+          "t": "dan"
+        },
+        {
+          "t": "tinggal"
+        },
+        {
+          "t": "di"
+        },
+        {
+          "t": "hutan"
+        },
+        {
+          "t": "selama"
+        },
+        {
+          "t": "empat"
+        },
+        {
+          "t": "belas"
+        },
+        {
+          "t": "tahun."
+        },
+        {
+          "t": "Sinta"
+        },
+        {
+          "t": "dan"
+        },
+        {
+          "t": "Laksmana"
+        },
+        {
+          "t": "memilih"
+        },
+        {
+          "t": "ikut"
+        },
+        {
+          "t": "menemaninya."
+        }
+      ],
+      "next": "p02"
+    },
+    "p02": {
+      "image": "img/p02.webp",
+      "words": [
+        {
+          "t": "Di"
+        },
+        {
+          "t": "hutan,"
+        },
+        {
+          "t": "mereka"
+        },
+        {
+          "t": "tinggal"
+        },
+        {
+          "t": "di"
+        },
+        {
+          "t": "sebuah"
+        },
+        {
+          "t": "pondok"
+        },
+        {
+          "t": "sederhana."
+        },
+        {
+          "t": "Mereka"
+        },
+        {
+          "t": "hidup"
+        },
+        {
+          "t": "tenang"
+        },
+        {
+          "t": "di"
+        },
+        {
+          "t": "antara"
+        },
+        {
+          "t": "pepohonan"
+        },
+        {
+          "t": "dan"
+        },
+        {
+          "t": "suara"
+        },
+        {
+          "t": "burung."
+        },
+        {
+          "t": "Sementara"
+        },
+        {
+          "t": "itu,"
+        },
+        {
+          "t": "di"
+        },
+        {
+          "t": "seberang"
+        },
+        {
+          "t": "lautan,"
+        },
+        {
+          "t": "ada"
+        },
+        {
+          "t": "sebuah"
+        },
+        {
+          "t": "kerajaan"
+        },
+        {
+          "t": "bernama"
+        },
+        {
+          "t": "Alengka."
+        },
+        {
+          "t": "Rajanya"
+        },
+        {
+          "t": "adalah"
+        },
+        {
+          "t": "Rahwana,"
+        },
+        {
+          "t": "raksasa"
+        },
+        {
+          "t": "sakti"
+        },
+        {
+          "t": "yang"
+        },
+        {
+          "t": "juga"
+        },
+        {
+          "t": "disebut"
+        },
+        {
+          "t": "Dasamuka"
+        },
+        {
+          "t": "karena"
+        },
+        {
+          "t": "memiliki"
+        },
+        {
+          "t": "sepuluh"
+        },
+        {
+          "t": "wajah."
+        },
+        {
+          "t": "Rahwana"
+        },
+        {
+          "t": "mendengar"
+        },
+        {
+          "t": "tentang"
+        },
+        {
+          "t": "kecantikan"
+        },
+        {
+          "t": "Sinta"
+        },
+        {
+          "t": "dan"
+        },
+        {
+          "t": "ingin"
+        },
+        {
+          "t": "menjadikannya"
+        },
+        {
+          "t": "istri."
+        },
+        {
+          "t": "Ia"
+        },
+        {
+          "t": "pun"
+        },
+        {
+          "t": "menyusun"
+        },
+        {
+          "t": "rencana"
+        },
+        {
+          "t": "jahat."
+        },
+        {
+          "t": "Ia"
+        },
+        {
+          "t": "menyuruh"
+        },
+        {
+          "t": "pengikutnya,"
+        },
+        {
+          "t": "raksasa"
+        },
+        {
+          "t": "bernama"
+        },
+        {
+          "t": "Marica,"
+        },
+        {
+          "t": "untuk"
+        },
+        {
+          "t": "menyamar"
+        },
+        {
+          "t": "menjadi"
+        },
+        {
+          "t": "seekor"
+        },
+        {
+          "t": "kijang."
+        }
+      ],
+      "next": "p03"
+    },
+    "p03": {
+      "image": "img/p03.webp",
+      "words": [
+        {
+          "t": "Suatu"
+        },
+        {
+          "t": "pagi,"
+        },
+        {
+          "t": "Sinta"
+        },
+        {
+          "t": "melihat"
+        },
+        {
+          "t": "seekor"
+        },
+        {
+          "t": "kijang"
+        },
+        {
+          "t": "yang"
+        },
+        {
+          "t": "sangat"
+        },
+        {
+          "t": "indah"
+        },
+        {
+          "t": "di"
+        },
+        {
+          "t": "dekat"
+        },
+        {
+          "t": "pondok."
+        },
+        {
+          "t": "Bulunya"
+        },
+        {
+          "t": "berkilauan"
+        },
+        {
+          "t": "seperti"
+        },
+        {
+          "t": "emas."
+        },
+        {
+          "t": "Kijang"
+        },
+        {
+          "t": "itu"
+        },
+        {
+          "t": "melompat-lompat"
+        },
+        {
+          "t": "dengan"
+        },
+        {
+          "t": "lincah"
+        },
+        {
+          "t": "di"
+        },
+        {
+          "t": "antara"
+        },
+        {
+          "t": "semak-semak."
+        },
+        {
+          "t": "Itulah"
+        },
+        {
+          "t": "Kijang"
+        },
+        {
+          "t": "Kencana,",
+          "dict": "kencana"
+        },
+        {
+          "t": "jelmaan"
+        },
+        {
+          "t": "Marica."
+        },
+        {
+          "t": "\"Kakanda"
+        },
+        {
+          "t": "Rama,"
+        },
+        {
+          "t": "tangkaplah"
+        },
+        {
+          "t": "kijang"
+        },
+        {
+          "t": "itu"
+        },
+        {
+          "t": "untukku,\""
+        },
+        {
+          "t": "pinta"
+        },
+        {
+          "t": "Sinta."
+        },
+        {
+          "t": "Rama"
+        },
+        {
+          "t": "tidak"
+        },
+        {
+          "t": "tega"
+        },
+        {
+          "t": "menolak"
+        },
+        {
+          "t": "permintaan"
+        },
+        {
+          "t": "istrinya."
+        },
+        {
+          "t": "Ia"
+        },
+        {
+          "t": "mengambil"
+        },
+        {
+          "t": "busur"
+        },
+        {
+          "t": "dan"
+        },
+        {
+          "t": "anak"
+        },
+        {
+          "t": "panahnya."
+        },
+        {
+          "t": "Sebelum"
+        },
+        {
+          "t": "pergi,"
+        },
+        {
+          "t": "ia"
+        },
+        {
+          "t": "berpesan"
+        },
+        {
+          "t": "kepada"
+        },
+        {
+          "t": "Laksmana,"
+        },
+        {
+          "t": "\"Jagalah"
+        },
+        {
+          "t": "Sinta"
+        },
+        {
+          "t": "baik-baik."
+        },
+        {
+          "t": "Jangan"
+        },
+        {
+          "t": "tinggalkan"
+        },
+        {
+          "t": "dia"
+        },
+        {
+          "t": "sendirian.\""
+        }
+      ],
+      "hotspots": [
+        {
+          "x": 0.35,
+          "y": 0.3,
+          "w": 0.3,
+          "h": 0.45,
+          "sound": "audio/sfx-kilau.m4a"
+        }
+      ],
+      "next": "p04"
+    },
+    "p04": {
+      "image": "img/p04.webp",
+      "words": [
+        {
+          "t": "Rama"
+        },
+        {
+          "t": "mengejar"
+        },
+        {
+          "t": "kijang"
+        },
+        {
+          "t": "itu"
+        },
+        {
+          "t": "jauh"
+        },
+        {
+          "t": "ke"
+        },
+        {
+          "t": "dalam"
+        },
+        {
+          "t": "hutan."
+        },
+        {
+          "t": "Kijang"
+        },
+        {
+          "t": "itu"
+        },
+        {
+          "t": "sangat"
+        },
+        {
+          "t": "lincah"
+        },
+        {
+          "t": "dan"
+        },
+        {
+          "t": "sulit"
+        },
+        {
+          "t": "ditangkap."
+        },
+        {
+          "t": "Setiap"
+        },
+        {
+          "t": "kali"
+        },
+        {
+          "t": "Rama"
+        },
+        {
+          "t": "mendekat,"
+        },
+        {
+          "t": "kijang"
+        },
+        {
+          "t": "itu"
+        },
+        {
+          "t": "melompat"
+        },
+        {
+          "t": "menjauh."
+        },
+        {
+          "t": "Akhirnya,"
+        },
+        {
+          "t": "Rama"
+        },
+        {
+          "t": "memanahnya."
+        },
+        {
+          "t": "Seketika,"
+        },
+        {
+          "t": "kijang"
+        },
+        {
+          "t": "itu"
+        },
+        {
+          "t": "berubah"
+        },
+        {
+          "t": "kembali"
+        },
+        {
+          "t": "menjadi"
+        },
+        {
+          "t": "raksasa."
+        },
+        {
+          "t": "Sebelum"
+        },
+        {
+          "t": "kalah,"
+        },
+        {
+          "t": "raksasa"
+        },
+        {
+          "t": "itu"
+        },
+        {
+          "t": "berteriak"
+        },
+        {
+          "t": "menirukan"
+        },
+        {
+          "t": "suara"
+        },
+        {
+          "t": "Rama,"
+        },
+        {
+          "t": "\"Tolong,"
+        },
+        {
+          "t": "Laksmana!"
+        },
+        {
+          "t": "Tolong"
+        },
+        {
+          "t": "aku!\""
+        },
+        {
+          "t": "Di"
+        },
+        {
+          "t": "pondok,"
+        },
+        {
+          "t": "Sinta"
+        },
+        {
+          "t": "mendengar"
+        },
+        {
+          "t": "teriakan"
+        },
+        {
+          "t": "itu"
+        },
+        {
+          "t": "dan"
+        },
+        {
+          "t": "sangat"
+        },
+        {
+          "t": "cemas."
+        },
+        {
+          "t": "Ia"
+        },
+        {
+          "t": "memaksa"
+        },
+        {
+          "t": "Laksmana"
+        },
+        {
+          "t": "untuk"
+        },
+        {
+          "t": "segera"
+        },
+        {
+          "t": "menolong"
+        },
+        {
+          "t": "Rama."
+        }
+      ],
+      "next": "p05"
+    },
+    "p05": {
+      "image": "img/p05.webp",
+      "words": [
+        {
+          "t": "Laksmana"
+        },
+        {
+          "t": "sebenarnya"
+        },
+        {
+          "t": "yakin"
+        },
+        {
+          "t": "bahwa"
+        },
+        {
+          "t": "Rama"
+        },
+        {
+          "t": "tidak"
+        },
+        {
+          "t": "mungkin"
+        },
+        {
+          "t": "kalah."
+        },
+        {
+          "t": "Namun,"
+        },
+        {
+          "t": "Sinta"
+        },
+        {
+          "t": "terus"
+        },
+        {
+          "t": "mendesaknya."
+        },
+        {
+          "t": "\"Cepatlah,"
+        },
+        {
+          "t": "Laksmana!"
+        },
+        {
+          "t": "Kakanda"
+        },
+        {
+          "t": "Rama"
+        },
+        {
+          "t": "dalam"
+        },
+        {
+          "t": "bahaya!\""
+        },
+        {
+          "t": "seru"
+        },
+        {
+          "t": "Sinta."
+        },
+        {
+          "t": "Sebelum"
+        },
+        {
+          "t": "pergi,"
+        },
+        {
+          "t": "Laksmana"
+        },
+        {
+          "t": "membuat"
+        },
+        {
+          "t": "sebuah"
+        },
+        {
+          "t": "lingkaran"
+        },
+        {
+          "t": "sakti"
+        },
+        {
+          "t": "di"
+        },
+        {
+          "t": "sekeliling"
+        },
+        {
+          "t": "pondok."
+        },
+        {
+          "t": "\"Kakak,"
+        },
+        {
+          "t": "jangan"
+        },
+        {
+          "t": "keluar"
+        },
+        {
+          "t": "dari"
+        },
+        {
+          "t": "lingkaran"
+        },
+        {
+          "t": "ini."
+        },
+        {
+          "t": "Selama"
+        },
+        {
+          "t": "berada"
+        },
+        {
+          "t": "di"
+        },
+        {
+          "t": "dalamnya,"
+        },
+        {
+          "t": "Kakak"
+        },
+        {
+          "t": "akan"
+        },
+        {
+          "t": "aman,\""
+        },
+        {
+          "t": "pesannya."
+        },
+        {
+          "t": "Setelah"
+        },
+        {
+          "t": "itu,"
+        },
+        {
+          "t": "Laksmana"
+        },
+        {
+          "t": "pergi"
+        },
+        {
+          "t": "mencari"
+        },
+        {
+          "t": "Rama."
+        },
+        {
+          "t": "Ia"
+        },
+        {
+          "t": "berlari"
+        },
+        {
+          "t": "secepat"
+        },
+        {
+          "t": "mungkin"
+        },
+        {
+          "t": "ke"
+        },
+        {
+          "t": "dalam"
+        },
+        {
+          "t": "hutan."
+        },
+        {
+          "t": "Kini"
+        },
+        {
+          "t": "Sinta"
+        },
+        {
+          "t": "tinggal"
+        },
+        {
+          "t": "sendirian"
+        },
+        {
+          "t": "di"
+        },
+        {
+          "t": "dalam"
+        },
+        {
+          "t": "pondok,"
+        },
+        {
+          "t": "dikelilingi"
+        },
+        {
+          "t": "hutan"
+        },
+        {
+          "t": "yang"
+        },
+        {
+          "t": "sunyi."
+        }
+      ],
+      "next": "p06"
+    },
+    "p06": {
+      "image": "img/p06.webp",
+      "words": [
+        {
+          "t": "Tak"
+        },
+        {
+          "t": "lama"
+        },
+        {
+          "t": "kemudian,"
+        },
+        {
+          "t": "datanglah"
+        },
+        {
+          "t": "seorang"
+        },
+        {
+          "t": "pertapa"
+        },
+        {
+          "t": "tua"
+        },
+        {
+          "t": "yang"
+        },
+        {
+          "t": "tampak"
+        },
+        {
+          "t": "lemah."
+        },
+        {
+          "t": "Ia"
+        },
+        {
+          "t": "berdiri"
+        },
+        {
+          "t": "di"
+        },
+        {
+          "t": "luar"
+        },
+        {
+          "t": "lingkaran"
+        },
+        {
+          "t": "dan"
+        },
+        {
+          "t": "meminta"
+        },
+        {
+          "t": "sedikit"
+        },
+        {
+          "t": "makanan."
+        },
+        {
+          "t": "Sinta"
+        },
+        {
+          "t": "merasa"
+        },
+        {
+          "t": "kasihan."
+        },
+        {
+          "t": "Pertapa"
+        },
+        {
+          "t": "itu"
+        },
+        {
+          "t": "tampak"
+        },
+        {
+          "t": "lapar"
+        },
+        {
+          "t": "dan"
+        },
+        {
+          "t": "sangat"
+        },
+        {
+          "t": "lelah."
+        },
+        {
+          "t": "Sinta"
+        },
+        {
+          "t": "lupa"
+        },
+        {
+          "t": "pada"
+        },
+        {
+          "t": "pesan"
+        },
+        {
+          "t": "Laksmana"
+        },
+        {
+          "t": "dan"
+        },
+        {
+          "t": "melangkah"
+        },
+        {
+          "t": "keluar"
+        },
+        {
+          "t": "lingkaran"
+        },
+        {
+          "t": "untuk"
+        },
+        {
+          "t": "memberinya"
+        },
+        {
+          "t": "makanan."
+        },
+        {
+          "t": "Seketika,"
+        },
+        {
+          "t": "pertapa"
+        },
+        {
+          "t": "itu"
+        },
+        {
+          "t": "berubah"
+        },
+        {
+          "t": "menjadi"
+        },
+        {
+          "t": "Rahwana!"
+        },
+        {
+          "t": "Rahwana"
+        },
+        {
+          "t": "langsung"
+        },
+        {
+          "t": "menculik",
+          "dict": "menculik"
+        },
+        {
+          "t": "Sinta"
+        },
+        {
+          "t": "dan"
+        },
+        {
+          "t": "membawanya"
+        },
+        {
+          "t": "terbang"
+        },
+        {
+          "t": "menuju"
+        },
+        {
+          "t": "Alengka."
+        },
+        {
+          "t": "Sinta"
+        },
+        {
+          "t": "menjerit"
+        },
+        {
+          "t": "meminta"
+        },
+        {
+          "t": "tolong."
+        },
+        {
+          "t": "Jeritannya"
+        },
+        {
+          "t": "terdengar"
+        },
+        {
+          "t": "sampai"
+        },
+        {
+          "t": "jauh."
+        }
+      ],
+      "next": "p07"
+    },
+    "p07": {
+      "image": "img/p07.webp",
+      "words": [
+        {
+          "t": "Di"
+        },
+        {
+          "t": "angkasa,"
+        },
+        {
+          "t": "seekor"
+        },
+        {
+          "t": "burung"
+        },
+        {
+          "t": "tua"
+        },
+        {
+          "t": "yang"
+        },
+        {
+          "t": "gagah"
+        },
+        {
+          "t": "bernama"
+        },
+        {
+          "t": "Jatayu"
+        },
+        {
+          "t": "mendengar"
+        },
+        {
+          "t": "jeritan"
+        },
+        {
+          "t": "Sinta."
+        },
+        {
+          "t": "Jatayu"
+        },
+        {
+          "t": "adalah"
+        },
+        {
+          "t": "sahabat"
+        },
+        {
+          "t": "ayah"
+        },
+        {
+          "t": "Rama."
+        },
+        {
+          "t": "Ia"
+        },
+        {
+          "t": "segera"
+        },
+        {
+          "t": "terbang"
+        },
+        {
+          "t": "mengejar"
+        },
+        {
+          "t": "Rahwana"
+        },
+        {
+          "t": "dan"
+        },
+        {
+          "t": "menyerangnya"
+        },
+        {
+          "t": "dengan"
+        },
+        {
+          "t": "paruh"
+        },
+        {
+          "t": "dan"
+        },
+        {
+          "t": "cakarnya"
+        },
+        {
+          "t": "yang"
+        },
+        {
+          "t": "tajam."
+        },
+        {
+          "t": "Mereka"
+        },
+        {
+          "t": "bertarung"
+        },
+        {
+          "t": "dengan"
+        },
+        {
+          "t": "sengit"
+        },
+        {
+          "t": "di"
+        },
+        {
+          "t": "udara."
+        },
+        {
+          "t": "Bulu-bulu"
+        },
+        {
+          "t": "Jatayu"
+        },
+        {
+          "t": "berhamburan,"
+        },
+        {
+          "t": "tetapi"
+        },
+        {
+          "t": "ia"
+        },
+        {
+          "t": "terus"
+        },
+        {
+          "t": "melawan."
+        },
+        {
+          "t": "Namun,"
+        },
+        {
+          "t": "Rahwana"
+        },
+        {
+          "t": "terlalu"
+        },
+        {
+          "t": "kuat."
+        },
+        {
+          "t": "Jatayu"
+        },
+        {
+          "t": "terluka"
+        },
+        {
+          "t": "parah"
+        },
+        {
+          "t": "dan"
+        },
+        {
+          "t": "jatuh"
+        },
+        {
+          "t": "ke"
+        },
+        {
+          "t": "tanah."
+        },
+        {
+          "t": "Rahwana"
+        },
+        {
+          "t": "pun"
+        },
+        {
+          "t": "melanjutkan"
+        },
+        {
+          "t": "perjalanannya"
+        },
+        {
+          "t": "ke"
+        },
+        {
+          "t": "Alengka."
+        },
+        {
+          "t": "Sinta"
+        },
+        {
+          "t": "hanya"
+        },
+        {
+          "t": "bisa"
+        },
+        {
+          "t": "menangis."
+        }
+      ],
+      "hotspots": [
+        {
+          "x": 0.5,
+          "y": 0.0,
+          "w": 0.45,
+          "h": 0.45,
+          "sound": "audio/sfx-elang.m4a"
+        }
+      ],
+      "next": "p08"
+    },
+    "p08": {
+      "image": "img/p08.webp",
+      "words": [
+        {
+          "t": "Rama"
+        },
+        {
+          "t": "dan"
+        },
+        {
+          "t": "Laksmana"
+        },
+        {
+          "t": "kembali"
+        },
+        {
+          "t": "ke"
+        },
+        {
+          "t": "pondok,"
+        },
+        {
+          "t": "tetapi"
+        },
+        {
+          "t": "Sinta"
+        },
+        {
+          "t": "sudah"
+        },
+        {
+          "t": "tidak"
+        },
+        {
+          "t": "ada."
+        },
+        {
+          "t": "Mereka"
+        },
+        {
+          "t": "sangat"
+        },
+        {
+          "t": "sedih"
+        },
+        {
+          "t": "dan"
+        },
+        {
+          "t": "mencarinya"
+        },
+        {
+          "t": "ke"
+        },
+        {
+          "t": "mana-mana."
+        },
+        {
+          "t": "Rama"
+        },
+        {
+          "t": "memanggil"
+        },
+        {
+          "t": "nama"
+        },
+        {
+          "t": "Sinta"
+        },
+        {
+          "t": "berkali-kali,"
+        },
+        {
+          "t": "tetapi"
+        },
+        {
+          "t": "tidak"
+        },
+        {
+          "t": "ada"
+        },
+        {
+          "t": "jawaban."
+        },
+        {
+          "t": "Di"
+        },
+        {
+          "t": "tengah"
+        },
+        {
+          "t": "hutan,"
+        },
+        {
+          "t": "mereka"
+        },
+        {
+          "t": "menemukan"
+        },
+        {
+          "t": "Jatayu"
+        },
+        {
+          "t": "yang"
+        },
+        {
+          "t": "terluka"
+        },
+        {
+          "t": "parah."
+        },
+        {
+          "t": "Dengan"
+        },
+        {
+          "t": "suara"
+        },
+        {
+          "t": "lemah,"
+        },
+        {
+          "t": "Jatayu"
+        },
+        {
+          "t": "bercerita,"
+        },
+        {
+          "t": "\"Rahwana"
+        },
+        {
+          "t": "membawa"
+        },
+        {
+          "t": "Sinta"
+        },
+        {
+          "t": "ke"
+        },
+        {
+          "t": "Alengka.\""
+        },
+        {
+          "t": "Setelah"
+        },
+        {
+          "t": "menyampaikan"
+        },
+        {
+          "t": "pesan"
+        },
+        {
+          "t": "itu,"
+        },
+        {
+          "t": "Jatayu"
+        },
+        {
+          "t": "mengembuskan"
+        },
+        {
+          "t": "napas"
+        },
+        {
+          "t": "terakhirnya."
+        },
+        {
+          "t": "Rama"
+        },
+        {
+          "t": "sangat"
+        },
+        {
+          "t": "berterima"
+        },
+        {
+          "t": "kasih"
+        },
+        {
+          "t": "atas"
+        },
+        {
+          "t": "keberanian"
+        },
+        {
+          "t": "Jatayu."
+        },
+        {
+          "t": "Ia"
+        },
+        {
+          "t": "tidak"
+        },
+        {
+          "t": "akan"
+        },
+        {
+          "t": "pernah"
+        },
+        {
+          "t": "melupakan"
+        },
+        {
+          "t": "jasanya."
+        }
+      ],
+      "next": "p09"
+    },
+    "p09": {
+      "image": "img/p09.webp",
+      "words": [
+        {
+          "t": "Dalam"
+        },
+        {
+          "t": "perjalanan"
+        },
+        {
+          "t": "mencari"
+        },
+        {
+          "t": "Sinta,"
+        },
+        {
+          "t": "Rama"
+        },
+        {
+          "t": "bertemu"
+        },
+        {
+          "t": "dengan"
+        },
+        {
+          "t": "Sugriwa,"
+        },
+        {
+          "t": "raja"
+        },
+        {
+          "t": "bangsa"
+        },
+        {
+          "t": "kera."
+        },
+        {
+          "t": "Rama"
+        },
+        {
+          "t": "menolong"
+        },
+        {
+          "t": "Sugriwa"
+        },
+        {
+          "t": "merebut"
+        },
+        {
+          "t": "kembali"
+        },
+        {
+          "t": "kerajaannya."
+        },
+        {
+          "t": "Sebagai"
+        },
+        {
+          "t": "balasan,"
+        },
+        {
+          "t": "Sugriwa"
+        },
+        {
+          "t": "dan"
+        },
+        {
+          "t": "pasukan"
+        },
+        {
+          "t": "keranya"
+        },
+        {
+          "t": "berjanji"
+        },
+        {
+          "t": "membantu"
+        },
+        {
+          "t": "Rama."
+        },
+        {
+          "t": "Ribuan"
+        },
+        {
+          "t": "kera"
+        },
+        {
+          "t": "siap"
+        },
+        {
+          "t": "berangkat"
+        },
+        {
+          "t": "bersama"
+        },
+        {
+          "t": "Rama."
+        },
+        {
+          "t": "Salah"
+        },
+        {
+          "t": "satu"
+        },
+        {
+          "t": "anggota"
+        },
+        {
+          "t": "pasukan"
+        },
+        {
+          "t": "itu"
+        },
+        {
+          "t": "adalah"
+        },
+        {
+          "t": "Hanoman,"
+        },
+        {
+          "t": "kera"
+        },
+        {
+          "t": "putih"
+        },
+        {
+          "t": "yang"
+        },
+        {
+          "t": "sangat"
+        },
+        {
+          "t": "sakti."
+        },
+        {
+          "t": "Hanoman"
+        },
+        {
+          "t": "bisa"
+        },
+        {
+          "t": "melompat"
+        },
+        {
+          "t": "sangat"
+        },
+        {
+          "t": "jauh,"
+        },
+        {
+          "t": "bahkan"
+        },
+        {
+          "t": "terbang."
+        },
+        {
+          "t": "Rama"
+        },
+        {
+          "t": "mengutus",
+          "dict": "mengutus"
+        },
+        {
+          "t": "Hanoman"
+        },
+        {
+          "t": "pergi"
+        },
+        {
+          "t": "ke"
+        },
+        {
+          "t": "Alengka"
+        },
+        {
+          "t": "untuk"
+        },
+        {
+          "t": "mencari"
+        },
+        {
+          "t": "Sinta."
+        },
+        {
+          "t": "Sementara"
+        },
+        {
+          "t": "itu,"
+        },
+        {
+          "t": "Rama"
+        },
+        {
+          "t": "dan"
+        },
+        {
+          "t": "pasukan"
+        },
+        {
+          "t": "kera"
+        },
+        {
+          "t": "berangkat"
+        },
+        {
+          "t": "menuju"
+        },
+        {
+          "t": "pantai."
+        }
+      ],
+      "choice": {
+        "prompt": "Siapa yang ingin kamu ikuti?",
+        "options": [
+          {
+            "label": "Hanoman ke Alengka",
+            "next": "p10a"
+          },
+          {
+            "label": "Rama dan pasukan kera",
+            "next": "p10b"
+          }
+        ]
+      }
+    },
+    "p10a": {
+      "image": "img/p10a.webp",
+      "words": [
+        {
+          "t": "Hanoman"
+        },
+        {
+          "t": "melompat"
+        },
+        {
+          "t": "tinggi"
+        },
+        {
+          "t": "dan"
+        },
+        {
+          "t": "terbang"
+        },
+        {
+          "t": "melintasi"
+        },
+        {
+          "t": "lautan"
+        },
+        {
+          "t": "yang"
+        },
+        {
+          "t": "luas."
+        },
+        {
+          "t": "Ia"
+        },
+        {
+          "t": "tiba"
+        },
+        {
+          "t": "di"
+        },
+        {
+          "t": "Alengka"
+        },
+        {
+          "t": "saat"
+        },
+        {
+          "t": "malam"
+        },
+        {
+          "t": "hari."
+        },
+        {
+          "t": "Istana"
+        },
+        {
+          "t": "Alengka"
+        },
+        {
+          "t": "sangat"
+        },
+        {
+          "t": "megah"
+        },
+        {
+          "t": "dan"
+        },
+        {
+          "t": "dijaga"
+        },
+        {
+          "t": "banyak"
+        },
+        {
+          "t": "prajurit."
+        },
+        {
+          "t": "Diam-diam,"
+        },
+        {
+          "t": "ia"
+        },
+        {
+          "t": "mencari"
+        },
+        {
+          "t": "Sinta"
+        },
+        {
+          "t": "di"
+        },
+        {
+          "t": "setiap"
+        },
+        {
+          "t": "sudut"
+        },
+        {
+          "t": "istana."
+        },
+        {
+          "t": "Akhirnya,"
+        },
+        {
+          "t": "ia"
+        },
+        {
+          "t": "menemukan"
+        },
+        {
+          "t": "Sinta"
+        },
+        {
+          "t": "di"
+        },
+        {
+          "t": "sebuah"
+        },
+        {
+          "t": "taman"
+        },
+        {
+          "t": "bernama"
+        },
+        {
+          "t": "Taman"
+        },
+        {
+          "t": "Argasoka."
+        },
+        {
+          "t": "Sinta"
+        },
+        {
+          "t": "tampak"
+        },
+        {
+          "t": "sedih,"
+        },
+        {
+          "t": "tetapi"
+        },
+        {
+          "t": "ia"
+        },
+        {
+          "t": "tetap"
+        },
+        {
+          "t": "setia"
+        },
+        {
+          "t": "menunggu"
+        },
+        {
+          "t": "Rama."
+        },
+        {
+          "t": "Hanoman"
+        },
+        {
+          "t": "memperlihatkan"
+        },
+        {
+          "t": "cincin"
+        },
+        {
+          "t": "pemberian"
+        },
+        {
+          "t": "Rama"
+        },
+        {
+          "t": "sebagai"
+        },
+        {
+          "t": "tanda"
+        },
+        {
+          "t": "bahwa"
+        },
+        {
+          "t": "ia"
+        },
+        {
+          "t": "adalah"
+        },
+        {
+          "t": "utusan"
+        },
+        {
+          "t": "Rama."
+        }
+      ],
+      "hotspots": [
+        {
+          "x": 0.55,
+          "y": 0.1,
+          "w": 0.4,
+          "h": 0.55,
+          "rive": "anim/hanoman.riv",
+          "stateMachine": "main",
+          "trigger": "tap"
+        }
+      ],
+      "next": "p11a"
+    },
+    "p11a": {
+      "image": "img/p11a.webp",
+      "words": [
+        {
+          "t": "Sinta"
+        },
+        {
+          "t": "sangat"
+        },
+        {
+          "t": "gembira"
+        },
+        {
+          "t": "mendengar"
+        },
+        {
+          "t": "kabar"
+        },
+        {
+          "t": "dari"
+        },
+        {
+          "t": "Rama."
+        },
+        {
+          "t": "Namun,"
+        },
+        {
+          "t": "sebelum"
+        },
+        {
+          "t": "Hanoman"
+        },
+        {
+          "t": "pergi,"
+        },
+        {
+          "t": "para"
+        },
+        {
+          "t": "prajurit"
+        },
+        {
+          "t": "Alengka"
+        },
+        {
+          "t": "menangkapnya."
+        },
+        {
+          "t": "Rahwana"
+        },
+        {
+          "t": "memerintahkan"
+        },
+        {
+          "t": "agar"
+        },
+        {
+          "t": "ekor"
+        },
+        {
+          "t": "Hanoman"
+        },
+        {
+          "t": "dibakar."
+        },
+        {
+          "t": "Para"
+        },
+        {
+          "t": "prajurit"
+        },
+        {
+          "t": "pun"
+        },
+        {
+          "t": "menyalakan"
+        },
+        {
+          "t": "api"
+        },
+        {
+          "t": "di"
+        },
+        {
+          "t": "ujung"
+        },
+        {
+          "t": "ekornya."
+        },
+        {
+          "t": "Bukannya"
+        },
+        {
+          "t": "takut,"
+        },
+        {
+          "t": "Hanoman"
+        },
+        {
+          "t": "justru"
+        },
+        {
+          "t": "melompat"
+        },
+        {
+          "t": "dari"
+        },
+        {
+          "t": "satu"
+        },
+        {
+          "t": "atap"
+        },
+        {
+          "t": "ke"
+        },
+        {
+          "t": "atap"
+        },
+        {
+          "t": "lain"
+        },
+        {
+          "t": "dengan"
+        },
+        {
+          "t": "ekornya"
+        },
+        {
+          "t": "yang"
+        },
+        {
+          "t": "menyala."
+        },
+        {
+          "t": "Api"
+        },
+        {
+          "t": "pun"
+        },
+        {
+          "t": "menyebar"
+        },
+        {
+          "t": "ke"
+        },
+        {
+          "t": "banyak"
+        },
+        {
+          "t": "bangunan"
+        },
+        {
+          "t": "di"
+        },
+        {
+          "t": "Alengka."
+        },
+        {
+          "t": "Para"
+        },
+        {
+          "t": "raksasa"
+        },
+        {
+          "t": "berlarian"
+        },
+        {
+          "t": "memadamkan"
+        },
+        {
+          "t": "api."
+        },
+        {
+          "t": "Setelah"
+        },
+        {
+          "t": "itu,"
+        },
+        {
+          "t": "Hanoman"
+        },
+        {
+          "t": "terbang"
+        },
+        {
+          "t": "kembali"
+        },
+        {
+          "t": "untuk"
+        },
+        {
+          "t": "melaporkan"
+        },
+        {
+          "t": "semuanya"
+        },
+        {
+          "t": "kepada"
+        },
+        {
+          "t": "Rama."
+        }
+      ],
+      "hotspots": [
+        {
+          "x": 0.25,
+          "y": 0.15,
+          "w": 0.5,
+          "h": 0.5,
+          "sound": "audio/sfx-api.m4a"
+        }
+      ],
+      "next": "p12"
+    },
+    "p10b": {
+      "image": "img/p10b.webp",
+      "words": [
+        {
+          "t": "Rama"
+        },
+        {
+          "t": "dan"
+        },
+        {
+          "t": "pasukan"
+        },
+        {
+          "t": "kera"
+        },
+        {
+          "t": "tiba"
+        },
+        {
+          "t": "di"
+        },
+        {
+          "t": "tepi"
+        },
+        {
+          "t": "laut."
+        },
+        {
+          "t": "Di"
+        },
+        {
+          "t": "seberang"
+        },
+        {
+          "t": "laut"
+        },
+        {
+          "t": "itulah"
+        },
+        {
+          "t": "Kerajaan"
+        },
+        {
+          "t": "Alengka"
+        },
+        {
+          "t": "berada."
+        },
+        {
+          "t": "Namun,"
+        },
+        {
+          "t": "tidak"
+        },
+        {
+          "t": "ada"
+        },
+        {
+          "t": "perahu"
+        },
+        {
+          "t": "yang"
+        },
+        {
+          "t": "cukup"
+        },
+        {
+          "t": "untuk"
+        },
+        {
+          "t": "membawa"
+        },
+        {
+          "t": "semua"
+        },
+        {
+          "t": "pasukan."
+        },
+        {
+          "t": "Rama"
+        },
+        {
+          "t": "lalu"
+        },
+        {
+          "t": "memerintahkan"
+        },
+        {
+          "t": "pasukan"
+        },
+        {
+          "t": "kera"
+        },
+        {
+          "t": "untuk"
+        },
+        {
+          "t": "membangun"
+        },
+        {
+          "t": "sebuah"
+        },
+        {
+          "t": "jembatan."
+        },
+        {
+          "t": "Ribuan"
+        },
+        {
+          "t": "kera"
+        },
+        {
+          "t": "bekerja"
+        },
+        {
+          "t": "bersama-sama."
+        },
+        {
+          "t": "Tidak"
+        },
+        {
+          "t": "ada"
+        },
+        {
+          "t": "yang"
+        },
+        {
+          "t": "mengeluh,"
+        },
+        {
+          "t": "walaupun"
+        },
+        {
+          "t": "pekerjaan"
+        },
+        {
+          "t": "itu"
+        },
+        {
+          "t": "sangat"
+        },
+        {
+          "t": "berat."
+        },
+        {
+          "t": "Mereka"
+        },
+        {
+          "t": "mengangkat"
+        },
+        {
+          "t": "batu-batu"
+        },
+        {
+          "t": "besar"
+        },
+        {
+          "t": "dan"
+        },
+        {
+          "t": "menyusunnya"
+        },
+        {
+          "t": "di"
+        },
+        {
+          "t": "atas"
+        },
+        {
+          "t": "laut,"
+        },
+        {
+          "t": "satu"
+        },
+        {
+          "t": "demi"
+        },
+        {
+          "t": "satu,"
+        },
+        {
+          "t": "siang"
+        },
+        {
+          "t": "dan"
+        },
+        {
+          "t": "malam."
+        }
+      ],
+      "hotspots": [
+        {
+          "x": 0.45,
+          "y": 0.4,
+          "w": 0.5,
+          "h": 0.5,
+          "sound": "audio/sfx-batu-air.m4a"
+        }
+      ],
+      "next": "p11b"
+    },
+    "p11b": {
+      "image": "img/p11b.webp",
+      "words": [
+        {
+          "t": "Jembatan"
+        },
+        {
+          "t": "batu"
+        },
+        {
+          "t": "itu"
+        },
+        {
+          "t": "semakin"
+        },
+        {
+          "t": "panjang"
+        },
+        {
+          "t": "hingga"
+        },
+        {
+          "t": "mencapai"
+        },
+        {
+          "t": "Alengka."
+        },
+        {
+          "t": "Pasukan"
+        },
+        {
+          "t": "kera"
+        },
+        {
+          "t": "bersorak"
+        },
+        {
+          "t": "gembira"
+        },
+        {
+          "t": "melihat"
+        },
+        {
+          "t": "hasil"
+        },
+        {
+          "t": "kerja"
+        },
+        {
+          "t": "mereka."
+        },
+        {
+          "t": "Sementara"
+        },
+        {
+          "t": "itu,"
+        },
+        {
+          "t": "Hanoman"
+        },
+        {
+          "t": "kembali"
+        },
+        {
+          "t": "dari"
+        },
+        {
+          "t": "Alengka."
+        },
+        {
+          "t": "Ia"
+        },
+        {
+          "t": "melapor"
+        },
+        {
+          "t": "bahwa"
+        },
+        {
+          "t": "Sinta"
+        },
+        {
+          "t": "selamat"
+        },
+        {
+          "t": "dan"
+        },
+        {
+          "t": "tetap"
+        },
+        {
+          "t": "setia"
+        },
+        {
+          "t": "menunggu."
+        },
+        {
+          "t": "Hanoman"
+        },
+        {
+          "t": "juga"
+        },
+        {
+          "t": "bercerita"
+        },
+        {
+          "t": "bahwa"
+        },
+        {
+          "t": "ia"
+        },
+        {
+          "t": "telah"
+        },
+        {
+          "t": "membakar"
+        },
+        {
+          "t": "sebagian"
+        },
+        {
+          "t": "Alengka"
+        },
+        {
+          "t": "setelah"
+        },
+        {
+          "t": "ekornya"
+        },
+        {
+          "t": "dibakar"
+        },
+        {
+          "t": "oleh"
+        },
+        {
+          "t": "prajurit"
+        },
+        {
+          "t": "Rahwana."
+        },
+        {
+          "t": "Rama"
+        },
+        {
+          "t": "lega"
+        },
+        {
+          "t": "mendengarnya."
+        },
+        {
+          "t": "Ia"
+        },
+        {
+          "t": "memuji"
+        },
+        {
+          "t": "keberanian"
+        },
+        {
+          "t": "dan"
+        },
+        {
+          "t": "kecerdikan"
+        },
+        {
+          "t": "Hanoman."
+        },
+        {
+          "t": "\"Saatnya"
+        },
+        {
+          "t": "kita"
+        },
+        {
+          "t": "menjemput"
+        },
+        {
+          "t": "Sinta,\""
+        },
+        {
+          "t": "katanya"
+        },
+        {
+          "t": "kepada"
+        },
+        {
+          "t": "seluruh"
+        },
+        {
+          "t": "pasukan."
+        }
+      ],
+      "next": "p12"
+    },
+    "p12": {
+      "image": "img/p12.webp",
+      "words": [
+        {
+          "t": "Rama"
+        },
+        {
+          "t": "dan"
+        },
+        {
+          "t": "pasukan"
+        },
+        {
+          "t": "kera"
+        },
+        {
+          "t": "menyeberangi"
+        },
+        {
+          "t": "jembatan"
+        },
+        {
+          "t": "batu"
+        },
+        {
+          "t": "yang"
+        },
+        {
+          "t": "mereka"
+        },
+        {
+          "t": "bangun"
+        },
+        {
+          "t": "di"
+        },
+        {
+          "t": "atas"
+        },
+        {
+          "t": "laut."
+        },
+        {
+          "t": "Akhirnya,"
+        },
+        {
+          "t": "mereka"
+        },
+        {
+          "t": "tiba"
+        },
+        {
+          "t": "di"
+        },
+        {
+          "t": "Alengka."
+        },
+        {
+          "t": "Rahwana"
+        },
+        {
+          "t": "mengerahkan"
+        },
+        {
+          "t": "seluruh"
+        },
+        {
+          "t": "prajurit"
+        },
+        {
+          "t": "raksasanya."
+        },
+        {
+          "t": "Suara"
+        },
+        {
+          "t": "genderang"
+        },
+        {
+          "t": "perang"
+        },
+        {
+          "t": "terdengar"
+        },
+        {
+          "t": "di"
+        },
+        {
+          "t": "mana-mana."
+        },
+        {
+          "t": "Perang"
+        },
+        {
+          "t": "besar"
+        },
+        {
+          "t": "pun"
+        },
+        {
+          "t": "terjadi."
+        },
+        {
+          "t": "Pasukan"
+        },
+        {
+          "t": "kera"
+        },
+        {
+          "t": "bertempur"
+        },
+        {
+          "t": "dengan"
+        },
+        {
+          "t": "gagah"
+        },
+        {
+          "t": "berani"
+        },
+        {
+          "t": "melawan"
+        },
+        {
+          "t": "para"
+        },
+        {
+          "t": "raksasa."
+        },
+        {
+          "t": "Hanoman,"
+        },
+        {
+          "t": "Sugriwa,"
+        },
+        {
+          "t": "dan"
+        },
+        {
+          "t": "Laksmana"
+        },
+        {
+          "t": "berada"
+        },
+        {
+          "t": "di"
+        },
+        {
+          "t": "barisan"
+        },
+        {
+          "t": "terdepan."
+        },
+        {
+          "t": "Mereka"
+        },
+        {
+          "t": "saling"
+        },
+        {
+          "t": "melindungi"
+        },
+        {
+          "t": "satu"
+        },
+        {
+          "t": "sama"
+        },
+        {
+          "t": "lain."
+        },
+        {
+          "t": "Pertempuran"
+        },
+        {
+          "t": "berlangsung"
+        },
+        {
+          "t": "berhari-hari,"
+        },
+        {
+          "t": "dan"
+        },
+        {
+          "t": "kedua"
+        },
+        {
+          "t": "pihak"
+        },
+        {
+          "t": "tidak"
+        },
+        {
+          "t": "mau"
+        },
+        {
+          "t": "menyerah."
+        }
+      ],
+      "next": "p13"
+    },
+    "p13": {
+      "image": "img/p13.webp",
+      "words": [
+        {
+          "t": "Akhirnya,"
+        },
+        {
+          "t": "Rama"
+        },
+        {
+          "t": "berhadapan"
+        },
+        {
+          "t": "langsung"
+        },
+        {
+          "t": "dengan"
+        },
+        {
+          "t": "Rahwana."
+        },
+        {
+          "t": "Rahwana"
+        },
+        {
+          "t": "sangat"
+        },
+        {
+          "t": "sakti,"
+        },
+        {
+          "t": "dan"
+        },
+        {
+          "t": "pertarungan"
+        },
+        {
+          "t": "mereka"
+        },
+        {
+          "t": "berlangsung"
+        },
+        {
+          "t": "lama."
+        },
+        {
+          "t": "Keduanya"
+        },
+        {
+          "t": "saling"
+        },
+        {
+          "t": "menyerang"
+        },
+        {
+          "t": "tanpa"
+        },
+        {
+          "t": "henti."
+        },
+        {
+          "t": "Rama"
+        },
+        {
+          "t": "tidak"
+        },
+        {
+          "t": "menyerah."
+        },
+        {
+          "t": "Ia"
+        },
+        {
+          "t": "teringat"
+        },
+        {
+          "t": "pada"
+        },
+        {
+          "t": "Sinta"
+        },
+        {
+          "t": "yang"
+        },
+        {
+          "t": "sedang"
+        },
+        {
+          "t": "menunggunya."
+        },
+        {
+          "t": "Ia"
+        },
+        {
+          "t": "memusatkan"
+        },
+        {
+          "t": "pikirannya,"
+        },
+        {
+          "t": "lalu"
+        },
+        {
+          "t": "melepaskan"
+        },
+        {
+          "t": "panah"
+        },
+        {
+          "t": "saktinya."
+        },
+        {
+          "t": "Panah"
+        },
+        {
+          "t": "itu"
+        },
+        {
+          "t": "melesat"
+        },
+        {
+          "t": "dan"
+        },
+        {
+          "t": "mengenai"
+        },
+        {
+          "t": "Rahwana."
+        },
+        {
+          "t": "Cahaya"
+        },
+        {
+          "t": "terang"
+        },
+        {
+          "t": "memenuhi"
+        },
+        {
+          "t": "medan"
+        },
+        {
+          "t": "perang."
+        },
+        {
+          "t": "Raja"
+        },
+        {
+          "t": "raksasa"
+        },
+        {
+          "t": "yang"
+        },
+        {
+          "t": "sombong"
+        },
+        {
+          "t": "itu"
+        },
+        {
+          "t": "pun"
+        },
+        {
+          "t": "kalah."
+        },
+        {
+          "t": "Para"
+        },
+        {
+          "t": "raksasa"
+        },
+        {
+          "t": "yang"
+        },
+        {
+          "t": "tersisa"
+        },
+        {
+          "t": "menyerah,"
+        },
+        {
+          "t": "dan"
+        },
+        {
+          "t": "perang"
+        },
+        {
+          "t": "yang"
+        },
+        {
+          "t": "panjang"
+        },
+        {
+          "t": "itu"
+        },
+        {
+          "t": "akhirnya"
+        },
+        {
+          "t": "berakhir."
+        }
+      ],
+      "next": "p14"
+    },
+    "p14": {
+      "image": "img/p14.webp",
+      "words": [
+        {
+          "t": "Rama"
+        },
+        {
+          "t": "bergegas"
+        },
+        {
+          "t": "ke"
+        },
+        {
+          "t": "Taman"
+        },
+        {
+          "t": "Argasoka."
+        },
+        {
+          "t": "Di"
+        },
+        {
+          "t": "sana,"
+        },
+        {
+          "t": "Sinta"
+        },
+        {
+          "t": "sudah"
+        },
+        {
+          "t": "menunggu."
+        },
+        {
+          "t": "Mereka"
+        },
+        {
+          "t": "berpelukan"
+        },
+        {
+          "t": "dengan"
+        },
+        {
+          "t": "bahagia"
+        },
+        {
+          "t": "setelah"
+        },
+        {
+          "t": "sekian"
+        },
+        {
+          "t": "lama"
+        },
+        {
+          "t": "berpisah."
+        },
+        {
+          "t": "Air"
+        },
+        {
+          "t": "mata"
+        },
+        {
+          "t": "bahagia"
+        },
+        {
+          "t": "mengalir"
+        },
+        {
+          "t": "di"
+        },
+        {
+          "t": "pipi"
+        },
+        {
+          "t": "Sinta."
+        },
+        {
+          "t": "Sinta"
+        },
+        {
+          "t": "berterima"
+        },
+        {
+          "t": "kasih"
+        },
+        {
+          "t": "kepada"
+        },
+        {
+          "t": "Hanoman,"
+        },
+        {
+          "t": "Sugriwa,"
+        },
+        {
+          "t": "Laksmana,"
+        },
+        {
+          "t": "dan"
+        },
+        {
+          "t": "seluruh"
+        },
+        {
+          "t": "pasukan"
+        },
+        {
+          "t": "kera."
+        },
+        {
+          "t": "\"Tanpa"
+        },
+        {
+          "t": "bantuan"
+        },
+        {
+          "t": "kalian,"
+        },
+        {
+          "t": "aku"
+        },
+        {
+          "t": "tidak"
+        },
+        {
+          "t": "akan"
+        },
+        {
+          "t": "bisa"
+        },
+        {
+          "t": "bertemu"
+        },
+        {
+          "t": "Kakanda"
+        },
+        {
+          "t": "Rama"
+        },
+        {
+          "t": "lagi,\""
+        },
+        {
+          "t": "katanya."
+        },
+        {
+          "t": "Hanoman"
+        },
+        {
+          "t": "membungkuk"
+        },
+        {
+          "t": "dengan"
+        },
+        {
+          "t": "hormat."
+        },
+        {
+          "t": "Rama"
+        },
+        {
+          "t": "juga"
+        },
+        {
+          "t": "mengenang"
+        },
+        {
+          "t": "jasa"
+        },
+        {
+          "t": "Jatayu"
+        },
+        {
+          "t": "yang"
+        },
+        {
+          "t": "telah"
+        },
+        {
+          "t": "berkorban"
+        },
+        {
+          "t": "demi"
+        },
+        {
+          "t": "menolong"
+        },
+        {
+          "t": "Sinta."
+        }
+      ],
+      "next": "p15"
+    },
+    "p15": {
+      "image": "img/p15.webp",
+      "words": [
+        {
+          "t": "Masa"
+        },
+        {
+          "t": "empat"
+        },
+        {
+          "t": "belas"
+        },
+        {
+          "t": "tahun"
+        },
+        {
+          "t": "di"
+        },
+        {
+          "t": "hutan"
+        },
+        {
+          "t": "pun"
+        },
+        {
+          "t": "berakhir."
+        },
+        {
+          "t": "Mereka"
+        },
+        {
+          "t": "meninggalkan"
+        },
+        {
+          "t": "hutan"
+        },
+        {
+          "t": "yang"
+        },
+        {
+          "t": "selama"
+        },
+        {
+          "t": "ini"
+        },
+        {
+          "t": "menjadi"
+        },
+        {
+          "t": "rumah"
+        },
+        {
+          "t": "mereka."
+        },
+        {
+          "t": "Rama,"
+        },
+        {
+          "t": "Sinta,"
+        },
+        {
+          "t": "dan"
+        },
+        {
+          "t": "Laksmana"
+        },
+        {
+          "t": "pulang"
+        },
+        {
+          "t": "ke"
+        },
+        {
+          "t": "Ayodya"
+        },
+        {
+          "t": "bersama"
+        },
+        {
+          "t": "sahabat-sahabat"
+        },
+        {
+          "t": "mereka."
+        },
+        {
+          "t": "Rakyat"
+        },
+        {
+          "t": "menyambut"
+        },
+        {
+          "t": "dengan"
+        },
+        {
+          "t": "sukacita."
+        },
+        {
+          "t": "Mereka"
+        },
+        {
+          "t": "sudah"
+        },
+        {
+          "t": "lama"
+        },
+        {
+          "t": "menunggu"
+        },
+        {
+          "t": "kepulangan"
+        },
+        {
+          "t": "Rama."
+        },
+        {
+          "t": "Jalan-jalan"
+        },
+        {
+          "t": "dihiasi"
+        },
+        {
+          "t": "bunga,"
+        },
+        {
+          "t": "dan"
+        },
+        {
+          "t": "pesta"
+        },
+        {
+          "t": "digelar"
+        },
+        {
+          "t": "di"
+        },
+        {
+          "t": "mana-mana."
+        },
+        {
+          "t": "Rama"
+        },
+        {
+          "t": "kemudian"
+        },
+        {
+          "t": "dinobatkan",
+          "dict": "dinobatkan"
+        },
+        {
+          "t": "menjadi"
+        },
+        {
+          "t": "raja"
+        },
+        {
+          "t": "Ayodya."
+        },
+        {
+          "t": "Ia"
+        },
+        {
+          "t": "memimpin"
+        },
+        {
+          "t": "dengan"
+        },
+        {
+          "t": "adil"
+        },
+        {
+          "t": "dan"
+        },
+        {
+          "t": "bijaksana,"
+        },
+        {
+          "t": "dan"
+        },
+        {
+          "t": "rakyatnya"
+        },
+        {
+          "t": "hidup"
+        },
+        {
+          "t": "makmur"
+        },
+        {
+          "t": "dan"
+        },
+        {
+          "t": "bahagia."
+        }
+      ],
+      "next": "p16"
+    },
+    "p16": {
+      "image": "img/p16.webp",
+      "words": [
+        {
+          "t": "Kisah"
+        },
+        {
+          "t": "Rama"
+        },
+        {
+          "t": "dan"
+        },
+        {
+          "t": "Sinta"
+        },
+        {
+          "t": "disebut"
+        },
+        {
+          "t": "Ramayana."
+        },
+        {
+          "t": "Kisah"
+        },
+        {
+          "t": "ini"
+        },
+        {
+          "t": "berasal"
+        },
+        {
+          "t": "dari"
+        },
+        {
+          "t": "India,"
+        },
+        {
+          "t": "lalu"
+        },
+        {
+          "t": "dikenal"
+        },
+        {
+          "t": "di"
+        },
+        {
+          "t": "Nusantara"
+        },
+        {
+          "t": "sejak"
+        },
+        {
+          "t": "lebih"
+        },
+        {
+          "t": "dari"
+        },
+        {
+          "t": "seribu"
+        },
+        {
+          "t": "tahun"
+        },
+        {
+          "t": "lalu."
+        },
+        {
+          "t": "Di"
+        },
+        {
+          "t": "Jawa,"
+        },
+        {
+          "t": "kisahnya"
+        },
+        {
+          "t": "ditulis"
+        },
+        {
+          "t": "ulang"
+        },
+        {
+          "t": "dalam"
+        },
+        {
+          "t": "bahasa"
+        },
+        {
+          "t": "Jawa"
+        },
+        {
+          "t": "Kuno"
+        },
+        {
+          "t": "dan"
+        },
+        {
+          "t": "dipahat"
+        },
+        {
+          "t": "sebagai"
+        },
+        {
+          "t": "relief",
+          "dict": "relief"
+        },
+        {
+          "t": "di"
+        },
+        {
+          "t": "dinding"
+        },
+        {
+          "t": "Candi"
+        },
+        {
+          "t": "Prambanan."
+        },
+        {
+          "t": "Di"
+        },
+        {
+          "t": "Bali,"
+        },
+        {
+          "t": "kisah"
+        },
+        {
+          "t": "ini"
+        },
+        {
+          "t": "dipentaskan"
+        },
+        {
+          "t": "dalam"
+        },
+        {
+          "t": "Tari"
+        },
+        {
+          "t": "Kecak"
+        },
+        {
+          "t": "dan"
+        },
+        {
+          "t": "wayang"
+        },
+        {
+          "t": "kulit."
+        },
+        {
+          "t": "Sampai"
+        },
+        {
+          "t": "sekarang,"
+        },
+        {
+          "t": "banyak"
+        },
+        {
+          "t": "orang"
+        },
+        {
+          "t": "masih"
+        },
+        {
+          "t": "menonton"
+        },
+        {
+          "t": "dan"
+        },
+        {
+          "t": "mempelajarinya."
+        },
+        {
+          "t": "Kisah"
+        },
+        {
+          "t": "ini"
+        },
+        {
+          "t": "mengajarkan"
+        },
+        {
+          "t": "kesetiaan,"
+        },
+        {
+          "t": "keberanian,"
+        },
+        {
+          "t": "dan"
+        },
+        {
+          "t": "persahabatan."
+        },
+        {
+          "t": "Tamat."
+        }
+      ],
+      "end": true
+    }
+  },
+  "minigames": [
+    {
+      "afterPage": "p15",
+      "template": "sequence",
+      "params": {
+        "prompt": "Urutkan kejadian dalam kisah Rama dan Sinta!",
+        "items": [
+          {
+            "id": "jatayu",
+            "label": "Jatayu memberi kabar kepada Rama",
+            "image": "img/mg/jatayu.webp"
+          },
+          {
+            "id": "menang",
+            "label": "Rama mengalahkan Rahwana",
+            "image": "img/mg/menang.webp"
+          },
+          {
+            "id": "kijang",
+            "label": "Kijang Kencana muncul",
+            "image": "img/mg/kijang.webp"
+          },
+          {
+            "id": "culik",
+            "label": "Rahwana menculik Sinta",
+            "image": "img/mg/culik.webp"
+          }
+        ],
+        "correctOrder": [
+          "kijang",
+          "culik",
+          "jatayu",
+          "menang"
+        ]
+      }
+    }
+  ]
+}

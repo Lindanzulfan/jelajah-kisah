@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "storyId": "ande-ande-lumut",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "literal",
+      "prompt": "Apa syarat Yuyu Kangkang untuk menyeberangkan para gadis?",
+      "options": [
+        "Mereka harus menciumnya",
+        "Mereka harus membayar",
+        "Mereka harus menyanyi"
+      ],
+      "answer": 0,
+      "explanation": "Yuyu Kangkang mau menyeberangkan para gadis asal mereka menciumnya.",
+      "hintPage": "p08"
+    },
+    {
+      "id": "q2",
+      "type": "literal",
+      "prompt": "Siapa yang memberi Klething Kuning sapu lidi?",
+      "options": [
+        "Burung bangau",
+        "Mbok Rondo Dadapan",
+        "Yuyu Kangkang"
+      ],
+      "answer": 0,
+      "explanation": "Seekor burung bangau memberikan sapu lidi saat Klething Kuning mencuci di sungai.",
+      "hintPage": "p06"
+    },
+    {
+      "id": "q3",
+      "type": "inferential",
+      "prompt": "Mengapa Ande-Ande Lumut memilih Klething Kuning?",
+      "options": [
+        "Klething Kuning berani menolak Yuyu Kangkang",
+        "Baju Klething Kuning paling bagus",
+        "Klething Kuning datang paling awal"
+      ],
+      "answer": 0,
+      "explanation": "Klething Kuning tidak mau menuruti Yuyu Kangkang. Ande-Ande Lumut menyukai keberaniannya.",
+      "hintPage": "p13"
+    },
+    {
+      "id": "q4",
+      "type": "inferential",
+      "prompt": "Bagaimana sifat Klething Kuning?",
+      "options": [
+        "Rajin dan berani",
+        "Malas dan sombong",
+        "Penakut"
+      ],
+      "answer": 0,
+      "explanation": "Klething Kuning rajin mengerjakan pekerjaan rumah dan berani menolak Yuyu Kangkang.",
+      "hintPage": "p02"
+    },
+    {
+      "id": "q5",
+      "type": "reflective",
+      "prompt": "Jika kamu jadi Klething Kuning, apa yang kamu rasakan saat diejek kakak-kakakmu?",
+      "options": [
+        "Sedih",
+        "Tetap sabar",
+        "Ingin menjelaskan"
+      ]
+    }
+  ]
+}

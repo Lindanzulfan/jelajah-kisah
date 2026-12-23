@@ -9,8 +9,8 @@ Status yang dipakai: `belum`, `dikerjakan`, `selesai`, `terhambat`.
 ## Status Sekarang
 
 - **Milestone aktif:** M8 (M3 dan M4 tinggal dicek di HP dengan audio dan file Rive sungguhan)
-- **Terakhir diperbarui:** 2026-12-21
-- **Langkah berikutnya:** commit M7 dan M8. Sisa M8 di luar kode: setujui keputusan konten di `docs/konten/README.md`, buat 81 file aset, tinjauan pedagogi dan budaya, cek di HP RAM 2 GB dan tablet, uji dengan 5–10 anak.
+- **Terakhir diperbarui:** 2026-12-23
+- **Langkah berikutnya:** commit M7 dan M8. Sisa M8 di luar kode: putuskan cara menangani pin peta yang bertumpuk (Masalah Terbuka 2026-12-23), setujui keputusan konten 1–9 di `docs/konten/README.md`, buat 220 file aset, tinjauan pedagogi dan budaya, cek di HP RAM 2 GB dan tablet, uji dengan 5–10 anak.
 
 ---
 
@@ -26,7 +26,7 @@ Status yang dipakai: `belum`, `dikerjakan`, `selesai`, `terhambat`.
 | M5 | Kuis, layar hadiah, Koleksi | KUI-01, KUI-02, KUI-03, KOL-01 | Aturan kuis dan kartu terpenuhi | selesai (penyimpanan kartu di aplikasi menunggu profil di M6) |
 | M6 | Profil lokal, Peta, layar provinsi, detail cerita, Rak Buku | BRD-01, BRD-03, BRD-05, PRO-01, PRO-02 | Alur dari buka aplikasi sampai membaca berjalan tanpa jalan pintas debug | selesai (widget test `core_flow_widget_test.dart` di HP dan tablet; dicek di emulator Pixel 4) |
 | M7 | Mini-game urutkan kejadian | BCA-06 | Mini-game muncul setelah `afterPage` dan cerita berlanjut | selesai (widget test di HP, HP lanskap, dan tablet; dicek di emulator Pixel 4) |
-| M8 | Rapikan: tata letak tablet, performa, integration test, 3 cerita asli | PRD bagian 5.1 dan 7 | Kriteria selesai prototipe di PRD bagian 5.1 terpenuhi, `core_flow_test` lulus | dikerjakan (kode selesai: tata letak tablet, APK ≤ 40 MB, 3 cerita draf di `assets/stories/`, `core_flow_test` lulus di emulator untuk ketiganya. Belum: 81 file aset, tinjauan konten, cek di HP RAM 2 GB dan tablet, uji dengan 5–10 anak) |
+| M8 | Rapikan: tata letak tablet, performa, integration test, 3 cerita asli | PRD bagian 5.1 dan 7 | Kriteria selesai prototipe di PRD bagian 5.1 terpenuhi, `core_flow_test` lulus | dikerjakan (kode selesai: tata letak tablet, APK ≤ 40 MB, 3 cerita draf di `assets/stories/`, `core_flow_test` lulus di emulator untuk ketiganya. 2026-12-23: 5 cerita tambahan masuk (D-013), belum dicoba di emulator. Belum: 220 file aset, tinjauan konten, cek di HP RAM 2 GB dan tablet, uji dengan 5–10 anak) |
 
 Jangan mulai milestone berikutnya sebelum kriteria "Selesai jika" terpenuhi, kecuali pemilik proyek memintanya.
 
@@ -68,8 +68,13 @@ Kode `PRO-xx` khusus prototipe dan tidak ada di PRD.
 | Gerong dan Ora (`gerong-dan-ora`) | Nusa Tenggara Timur | A | Tidak | draf (12 halaman, 8–12 kata) | belum | TTS | belum | belum |
 | Timun Mas (`timun-mas`), ada mini-game | Jawa Tengah | B | Tidak | draf (13 halaman, 21–35 kata) | belum | TTS | belum | belum |
 | Malin Kundang (`malin-kundang`) | Sumatera Barat | C | Ya, di p11, 2 akhir | draf (18 halaman, 61–70 kata) | belum | TTS | belum | belum |
+| Danau Toba (`danau-toba`) | Sumatera Utara | A | Tidak | draf (12 halaman, 9–15 kata) | belum | TTS | belum | belum |
+| Ande-Ande Lumut (`ande-ande-lumut`) | Jawa Timur | B | Tidak | draf (14 halaman, 26–36 kata) | belum | TTS | belum | belum |
+| Roro Jonggrang (`roro-jonggrang`), ada mini-game | Jawa Tengah | B | Ya, di p06, cabang sudut pandang, 1 akhir | draf (14 halaman, 24–35 kata) | belum | TTS | belum | belum |
+| Tangkuban Perahu (`tangkuban-perahu`) | Jawa Barat | C | Tidak | draf (16 halaman, 62–70 kata) | belum | TTS | belum | belum |
+| Rama dan Sinta (`rama-dan-sinta`), ada mini-game | Bali | C | Ya, di p09, cabang sudut pandang, 1 akhir | draf (18 halaman, 61–68 kata) | belum | TTS | belum | belum |
 
-Naskah, brief ilustrasi, dan daftar 81 file aset per cerita ada di `docs/konten/`. Keputusan konten di `docs/konten/README.md` (pilihan cerita, akhir khayalan Malin Kundang, pelunakan untuk jenjang A dan B, nama dan versi) masih menunggu persetujuan pemilik proyek.
+Naskah, brief ilustrasi, dan daftar 220 file aset per cerita ada di `docs/konten/`. Keputusan konten 1–9 di `docs/konten/README.md` masih menunggu persetujuan pemilik proyek. Untuk cerita tambahan, yang terpenting: Rama dan Sinta berasal dari India, provinsi Roro Jonggrang dan Rama dan Sinta, serta bagian yang dihilangkan dari Tangkuban Perahu dan Ramayana.
 
 ---
 
@@ -92,6 +97,7 @@ Naskah, brief ilustrasi, dan daftar 81 file aset per cerita ada di `docs/konten/
 | 2026-12-21 | Di HP potret, peta lebih lebar dari layar dan dibuka di tengah, jadi dari 3 pin hanya Nusa Tenggara Timur yang langsung terlihat. Sumatera Barat dan Jawa Tengah baru terlihat setelah peta digeser. Belum ada petunjuk bahwa peta bisa digeser. | Anak bisa mengira hanya ada satu cerita | perlu keputusan pemilik proyek (misalnya buka peta dalam keadaan muat satu layar di HP, atau beri petunjuk geser) |
 | 2026-12-21 | Waktu buka aplikasi release di emulator naik dari 1,6–2,4 detik (katalog kosong, laptop lebih lowong) menjadi 2,9–3,9 detik setelah 3 cerita masuk. Saat diukur ulang, laptop sedang menjalankan aplikasi lain dan load emulator 3–10. `TotalTime` diukur sampai frame pertama, sebelum katalog dibaca (katalog diparse di isolate), jadi kenaikan ini kemungkinan dari beban laptop. Pengukuran pembanding dengan katalog kosong gagal dipasang (version code lebih rendah). Satu ANR "Application does not have a focused window" muncul saat build debug dibuka tepat setelah integration test. | Target ≤ 3 detik belum terbukti | perlu dicek pemilik proyek di HP RAM 2 GB dengan APK release |
 | 2026-12-21 | Setelah `flutter test integration_test`, `flutter build apk --release` gagal karena `GeneratedPluginRegistrant.java` masih memuat plugin `integration_test`. | Build release gagal sampai `flutter pub get` dijalankan lagi | terbuka (jalankan `flutter pub get` sebelum build release) |
+| 2026-12-23 | Dengan 7 provinsi, pin Jawa Barat, Jawa Tengah, Jawa Timur, dan Bali berjarak sekitar 45 dp di tablet potret (lebar 800 dp), padahal area sentuh pin selebar 120 dp. Test sementara dengan katalog asli: di 800×1280, ketukan pin Jawa Barat membuka Jawa Tengah, Jawa Tengah membuka Jawa Timur, dan Jawa Timur membuka Bali. Di HP lanskap (640×360) peta hanya setinggi ~200 dp, jadi 5 pin salah buka, termasuk Sumatera Utara yang membuka Sumatera Barat. Di 360×640, 393×830, dan 1280×800 semua pin benar. | Anak di tablet potret atau HP lanskap bisa membuka provinsi yang salah | perlu keputusan pemilik proyek: misalnya peta bisa digeser dan dicubit juga di tablet potret dan HP lanskap, atau label pin disembunyikan sampai peta diperbesar. Pilihan pertama mengubah aturan "di tablet seluruh peta muat dalam satu layar" (`ui-anak.instructions.md`) |
 | 2026-12-19 | `just_audio` (media3) menambah izin `ACCESS_NETWORK_STATE` di manifest gabungan. Izin `INTERNET` hanya ada di manifest debug dan profile. | Tidak melanggar D-002, tetapi bisa dihapus lewat `tools:node="remove"` jika diinginkan | terbuka |
 
 ---
@@ -99,6 +105,13 @@ Naskah, brief ilustrasi, dan daftar 81 file aset per cerita ada di `docs/konten/
 ## Log Sesi
 
 Entri terbaru di paling atas. Simpan 15 entri terakhir. Ringkas entri yang lebih lama menjadi satu baris di bagian bawah.
+
+### [2026-12-23] Konten: 5 cerita tambahan (draf), D-013
+- Dikerjakan: Danau Toba (A, Sumatera Utara), Ande-Ande Lumut (B, Jawa Timur), Roro Jonggrang (B, Jawa Tengah, cabang sudut pandang dan mini-game), Tangkuban Perahu (C, Jawa Barat), Rama dan Sinta (C, Bali, cabang sudut pandang, mini-game, hotspot Rive). `index.json` mendapat 4 provinsi baru, pin Jawa Tengah digeser dari 0,33 ke 0,32. 24 folder aset baru didaftarkan di `pubspec.yaml`. Naskah dan brief ilustrasi di `docs/konten/`. `docs/04-format-cerita.md` sekarang menyebut bahwa jalur cabang boleh bergabung lagi.
+- Kode PRD yang terpenuhi: tidak ada perubahan kode.
+- Hasil perintah: validate_stories `--draft` (8 cerita, 0 error, 220 peringatan file belum ada), flutter analyze (No issues found), flutter test (semua lulus). Test sementara (tidak di-commit) dengan katalog asli: setiap cerita dibaca lewat setiap pilihan cabang sampai layar hadiah dan Koleksi tanpa error; pin peta benar di 360×640, 393×830, dan 1280×800, salah di 800×1280 dan 640×360 (Masalah Terbuka 2026-12-23).
+- Belum selesai / masalah: pin peta bertumpuk, keputusan konten 5–9, aset, tinjauan, `flutter test integration_test` di emulator untuk 8 cerita.
+- Langkah berikutnya: putuskan cara menangani pin peta, lalu jalankan integration test di emulator.
 
 ### [2026-12-21] M8: 3 cerita draf masuk aplikasi
 - Dikerjakan: `assets/stories/` (index.json, story.json, quiz.json untuk `gerong-dan-ora`, `timun-mas`, `malin-kundang`) dan `docs/konten/` diambil dari commit `27c4f08` di `origin/setup/dokumen-ai`. Isi cerita tidak diubah. Bagian lain commit itu (aturan isi cerita di `story-data.instructions.md`, langkah 10 di skill `tambah-cerita`, baris `docs/konten/` di `AGENTS.md`) ditempel manual; `PROGRESS.md`, `README.md`, dan skill `kerjakan-milestone` dari commit itu tidak diambil karena sudah usang (masih M0). Folder cerita didaftarkan di `pubspec.yaml`. Folder `assets/map/`, `assets/images/`, `assets/sfx/` belum didaftarkan karena belum ada di repo lokal.

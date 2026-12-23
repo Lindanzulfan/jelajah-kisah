@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "storyId": "tangkuban-perahu",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "literal",
+      "prompt": "Bagaimana Dayang Sumbi tahu bahwa pemuda itu adalah Sangkuriang?",
+      "options": [
+        "Dari bekas luka di kepalanya",
+        "Dari suaranya",
+        "Dari pakaiannya"
+      ],
+      "answer": 0,
+      "explanation": "Saat merapikan ikat kepala Sangkuriang, Dayang Sumbi melihat bekas luka akibat pukulan centong.",
+      "hintPage": "p10"
+    },
+    {
+      "id": "q2",
+      "type": "literal",
+      "prompt": "Apa syarat yang diajukan Dayang Sumbi?",
+      "options": [
+        "Membuat danau dan perahu dalam satu malam",
+        "Membangun seribu candi",
+        "Menangkap seekor rusa"
+      ],
+      "answer": 0,
+      "explanation": "Dayang Sumbi meminta Sangkuriang membendung Sungai Citarum menjadi danau dan membuat perahu dalam satu malam.",
+      "hintPage": "p12"
+    },
+    {
+      "id": "q3",
+      "type": "inferential",
+      "prompt": "Mengapa Dayang Sumbi membentangkan kain putih di sebelah timur?",
+      "options": [
+        "Agar langit terlihat seperti fajar sudah datang",
+        "Agar kainnya cepat kering",
+        "Agar Sangkuriang tersesat"
+      ],
+      "answer": 0,
+      "explanation": "Kain putih membuat langit timur tampak terang, sehingga makhluk halus mengira pagi sudah datang.",
+      "hintPage": "p14"
+    },
+    {
+      "id": "q4",
+      "type": "inferential",
+      "prompt": "Mengapa gunung itu diberi nama Tangkuban Perahu?",
+      "options": [
+        "Bentuknya mirip perahu terbalik",
+        "Ada banyak perahu di sana",
+        "Gunung itu ada di tengah laut"
+      ],
+      "answer": 0,
+      "explanation": "Tangkuban Perahu berarti perahu yang tertelungkup. Dari kejauhan, bentuk gunungnya mirip perahu terbalik.",
+      "hintPage": "p16"
+    },
+    {
+      "id": "q5",
+      "type": "reflective",
+      "prompt": "Apa yang sebaiknya Sangkuriang lakukan saat Tumang tidak mau mengejar rusa?",
+      "options": [
+        "Bersabar",
+        "Mencari rusa lain",
+        "Pulang dan berterus terang"
+      ]
+    }
+  ]
+}

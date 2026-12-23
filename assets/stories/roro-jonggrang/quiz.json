@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "storyId": "roro-jonggrang",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "literal",
+      "prompt": "Apa syarat Roro Jonggrang?",
+      "options": [
+        "Membangun seribu candi dalam satu malam",
+        "Membawa seribu ekor ayam",
+        "Membuat danau dalam satu hari"
+      ],
+      "answer": 0,
+      "explanation": "Roro Jonggrang meminta seribu candi yang selesai sebelum ayam berkokok.",
+      "hintPage": "p05"
+    },
+    {
+      "id": "q2",
+      "type": "literal",
+      "prompt": "Siapa yang membantu Bandung Bondowoso membangun candi?",
+      "options": [
+        "Para jin",
+        "Para petani",
+        "Para prajurit"
+      ],
+      "answer": 0,
+      "explanation": "Bandung Bondowoso memanggil ribuan jin untuk membangun candi.",
+      "hintPage": "p06"
+    },
+    {
+      "id": "q3",
+      "type": "inferential",
+      "prompt": "Mengapa Bandung Bondowoso marah kepada Roro Jonggrang?",
+      "options": [
+        "Roro Jonggrang membuat ayam berkokok sebelum pagi",
+        "Candinya terlalu banyak",
+        "Para jin tertidur"
+      ],
+      "answer": 0,
+      "explanation": "Pagi belum datang, tetapi Roro Jonggrang membuat ayam berkokok sehingga para jin lari.",
+      "hintPage": "p10"
+    },
+    {
+      "id": "q4",
+      "type": "inferential",
+      "prompt": "Mengapa Roro Jonggrang memberi syarat yang sangat berat?",
+      "options": [
+        "Ia tidak mau menikah dengan Bandung Bondowoso",
+        "Ia suka sekali candi",
+        "Ia ingin bermain"
+      ],
+      "answer": 0,
+      "explanation": "Roro Jonggrang tidak mau menikah, tetapi takut menolak secara langsung.",
+      "hintPage": "p04"
+    },
+    {
+      "id": "q5",
+      "type": "reflective",
+      "prompt": "Menurutmu, apakah cara Roro Jonggrang menolak sudah benar?",
+      "options": [
+        "Sudah benar",
+        "Kurang benar",
+        "Aku belum yakin"
+      ]
+    }
+  ]
+}
